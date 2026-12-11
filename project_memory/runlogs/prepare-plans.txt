@@ -1,0 +1,4 @@
+stage1-A-E: 24 active / 96 planned; all unrun
+stage1-E-D: 24 active / 96 planned; all unrun
+stage2-A-E: 288 active / 288 planned; all unrun
+stage2-E-D: 288 active / 288 planned; all unrun

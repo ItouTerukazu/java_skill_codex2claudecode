@@ -1,0 +1,14 @@
+{
+  "conditions": {
+    "model": "gpt-5.6-sol",
+    "host": "codex exec 0.154.0 / Linux x86_64 / Ubuntu 22.04 on WSL 2",
+    "evaluator": "claude -p 2.1.274 / claude-sonnet-5 / grading.md sha256:c2b7074174df0a7494ec3dc81925250050cd18903a56b1339743790735d6dbee",
+    "budget": "answer effort=medium, grader effort=medium",
+    "external_access": "model inference only; no external retrieval or user integrations",
+    "prompt_template": "exact UTF-8 case prompt, no wrapper"
+  },
+  "trials": 1,
+  "cost_unit": null,
+  "baseline_revision": "A@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:1e599a67151d03f2b92bf27b67c75d54f49d401e2b3753129e2c618ecd4aada9",
+  "candidate_revision": "E@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:b134a7a8f1d372c6855bfddcc1ccbae532f7a6f981abb346863292d26a2c3342"
+}

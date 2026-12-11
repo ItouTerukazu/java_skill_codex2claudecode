@@ -1,0 +1,13 @@
+{
+  "arm": "A",
+  "source_revision": "64d09501f75d0cd734a6e63e6ea9089474416181",
+  "tree_sha256": "1e599a67151d03f2b92bf27b67c75d54f49d401e2b3753129e2c618ecd4aada9",
+  "file_count": 1,
+  "removed_or_replaced_from_D": [],
+  "files": [
+    {
+      "path": ".gitkeep",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ]
+}

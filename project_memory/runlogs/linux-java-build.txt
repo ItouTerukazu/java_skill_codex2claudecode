@@ -1,0 +1,51 @@
+{"tests_passed":70,"java_runtime":{"vendor":"Ubuntu","runtime_version":"17.0.21.1+2-1-22.04.1-Ubuntu","java_version":"17.0.21.1","java_home":"/usr/lib/jvm/java-17-openjdk-amd64","java_path":"/usr/lib/jvm/java-17-openjdk-amd64/bin/java","javac_path":"/usr/lib/jvm/java-17-openjdk-amd64/bin/javac","javac_exists":true,"os":"Linux","arch":"amd64","environment_java_home":null},"status":"passed","minimum_source_release":17}
+{"status":"valid","ontology_version":"0.6.0","module_count":51,"rule_count":188,"source_count":88,"technology_count":31,"source_reviews":88,"core_category_count":13,"rule_history":{"live_rules":188,"historical_ids":188,"retired_rules":0,"transitions":3,"scope":"ID lifecycle only; source revisions are recorded, not fetched or authenticated"},"rule_content_history":{"live_fingerprints":188,"changed":5,"added":2,"retired":0,"transitions":1,"scope":"content fingerprints only; historical revisions and change reasons are not authenticated"},"validation_scope":"referential and structural only; does not execute Java product tests"}
+{"status":"passed","module_count":51,"rule_count":188,"source_count":87,"adapter_state_cases":112,"scope":"synthetic contexts against supplied catalog; not product integration or performance evidence"}
+PASS legacy: java17-exclusions
+PASS legacy: unknown-version
+PASS legacy: version-prerelease
+PASS legacy: compiler-target-runtime
+PASS legacy: three-valued-logic
+PASS legacy: profile-does-not-infer
+PASS legacy: unknown-module-lazy-load
+PASS legacy: native-isolation
+PASS legacy: spring-candidate
+PASS legacy: experimental-opt-in
+PASS legacy: reject-legacy-context
+PASS legacy: optional-comparison
+PASS legacy: policy-v2-scoped
+PASS legacy: unused-adapters
+PASS legacy: spring-transaction-isolation
+PASS legacy: opa-candidate
+PASS legacy: resilience4j-version
+PASS legacy: plain-java
+PASS legacy: catalog-counts-and-integrity
+PASS legacy: reject-legacy-manifest
+PASS legacy: reject-invalid-evidence-reference
+PASS legacy: reject-broken-review-or-technology
+PASS legacy: actual-cli-subprocess
+{"status":"passed","selection_cases":18,"full_cases":5,"total_cases":23,"scope":"legacy expected values against the supplied actual catalog; no product build or host activation"}
+RefinedKnowledgeTest passed=50
+{"result":"passed","assertions":27,"language_release":17,"runtime":{"vendor":"Ubuntu","runtime_version":"17.0.21.1+2-1-22.04.1-Ubuntu","java_version":"17.0.21.1","java_home":"/usr/lib/jvm/java-17-openjdk-amd64","java_path":"/usr/lib/jvm/java-17-openjdk-amd64/bin/java","javac_path":"/usr/lib/jvm/java-17-openjdk-amd64/bin/javac","javac_exists":true,"os":"Linux","arch":"amd64","environment_java_home":null}}
+PASS: ApplicabilityScopeTest assertions=19
+PASS: ScopedSelectionTest assertions=12
+PASS: ContextScanDiagnosticsTest assertions=28
+PASS: ContextScanIntegrationTest assertions=15
+PASS: ProjectSourceCoverageTest assertions=19 symlink_fixture=true
+PASS: ContextAnalysisCoverageTest assertions=33
+PASS: ContextScopeRecoveryTest assertions=16 full=211/200/11 narrow=3/3/0
+PASS: ContextDiscoveryTest assertions=67
+FileKnowledgeRepositoryTest passed=13
+KnowledgeIndexValidatorTest passed=16
+RuleHistoryValidatorTest passed=21
+PolicyConflictTest passed=39
+RuleShowTest passed=14
+ComparisonEvidenceContractTest passed=49
+LocalJsonInputTest passed=11
+RuleContentHistoryTest passed=24
+InputContractTest passed=31
+OntologyContentIntegrationTest passed=8
+EvidenceReadBudgetTest passed=14
+PASS: offline Java CLI built at /mnt/g/project/java_skill_codex2claudecode/.eval-build/java-implementation/java-cli/build/java-skill.jar
+JDK: openjdk version "17.0.21.1" 2026-11-17
+Java classfile target: 17 (--release 17)

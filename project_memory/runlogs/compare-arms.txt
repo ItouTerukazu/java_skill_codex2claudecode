@@ -1,0 +1,3 @@
+A 1 matched files, CRLF-only differences: 0
+D 184 matched files, CRLF-only differences: 76
+E 30 matched files, CRLF-only differences: 1

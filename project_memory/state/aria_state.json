@@ -1,0 +1,10 @@
+{
+  "loop_id": 1,
+  "stage": "stage0_preparation_verified",
+  "change_type": "evaluation_setup",
+  "source_revision": "64d09501f75d0cd734a6e63e6ea9089474416181",
+  "last_run": {"result":"pass","scope":"preparation only","audit_report_path":"project_memory/audit/reports/stage0.json"},
+  "model_answers": 0,
+  "model_grades": 0,
+  "open_issues": ["confirm host models and efforts", "verify isolated inference and actual skill invocation on each host"]
+}

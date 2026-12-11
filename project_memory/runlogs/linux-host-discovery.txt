@@ -1,0 +1,9 @@
+{"arm": "A", "codex_skills": ["imagegen", "openai-docs", "plugin-creator", "review-agent", "skill-creator", "skill-installer"]}
+{"arm": "D", "codex_skills": ["imagegen", "java-implementation", "openai-docs", "plugin-creator", "review-agent", "skill-creator", "skill-installer"]}
+Validating plugin manifest: /plugin/.claude-plugin/plugin.json
+
+✔ Validation passed
+{"arm": "E", "codex_skills": ["imagegen", "java-implementation", "openai-docs", "plugin-creator", "review-agent", "skill-creator", "skill-installer"]}
+Validating plugin manifest: /plugin/.claude-plugin/plugin.json
+
+✔ Validation passed

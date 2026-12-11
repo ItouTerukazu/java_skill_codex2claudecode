@@ -1,0 +1,106 @@
+TAP version 13
+# Subtest: all unrun remains explicit and never creates observed effect
+ok 1 - all unrun remains explicit and never creates observed effect
+  ---
+  duration_ms: 3.449236
+  type: 'test'
+  ...
+# Subtest: verified pairs and invalid trial preserve actual counts
+ok 2 - verified pairs and invalid trial preserve actual counts
+  ---
+  duration_ms: 3.111449
+  type: 'test'
+  ...
+# Subtest: reject absent or changed evidence
+ok 3 - reject absent or changed evidence
+  ---
+  duration_ms: 2.034301
+  type: 'test'
+  ...
+# Subtest: reject mismatch of each recorded identity and measurement
+ok 4 - reject mismatch of each recorded identity and measurement
+  ---
+  duration_ms: 3.747507
+  type: 'test'
+  ...
+# Subtest: reject reused sessions and evidence filenames
+ok 5 - reject reused sessions and evidence filenames
+  ---
+  duration_ms: 1.413631
+  type: 'test'
+  ...
+# Subtest: reject traversal, symlink and oversize files
+ok 6 - reject traversal, symlink and oversize files
+  ---
+  duration_ms: 1.229575
+  type: 'test'
+  ...
+# Subtest: reject unknown schema and absent substantive record
+ok 7 - reject unknown schema and absent substantive record
+  ---
+  duration_ms: 1.591985
+  type: 'test'
+  ...
+# Subtest: reject unrun carrying observation and incomplete planned pairs
+ok 8 - reject unrun carrying observation and incomplete planned pairs
+  ---
+  duration_ms: 0.937905
+  type: 'test'
+  ...
+# Subtest: reject placeholder comparison settings
+ok 9 - reject placeholder comparison settings
+  ---
+  duration_ms: 0.744512
+  type: 'test'
+  ...
+# Subtest: CLI emits audit JSON and fails closed
+ok 10 - CLI emits audit JSON and fails closed
+  ---
+  duration_ms: 95.207061
+  type: 'test'
+  ...
+# Subtest: plan includes all pairs, alternates arm order, and omits rubric
+ok 11 - plan includes all pairs, alternates arm order, and omits rubric
+  ---
+  duration_ms: 1.646338
+  type: 'test'
+  ...
+# Subtest: explicitly unrun is retained without a fabricated effect
+ok 12 - explicitly unrun is retained without a fabricated effect
+  ---
+  duration_ms: 0.747137
+  type: 'test'
+  ...
+# Subtest: positive gains and negative-case regression are reported separately
+ok 13 - positive gains and negative-case regression are reported separately
+  ---
+  duration_ms: 0.324323
+  type: 'test'
+  ...
+# Subtest: reject missing, duplicate and unplanned rows
+ok 14 - reject missing, duplicate and unplanned rows
+  ---
+  duration_ms: 0.989869
+  type: 'test'
+  ...
+# Subtest: reject changed case bytes, conditions or revisions
+ok 15 - reject changed case bytes, conditions or revisions
+  ---
+  duration_ms: 0.357685
+  type: 'test'
+  ...
+# Subtest: reject invalid cases/settings and dishonest results
+ok 16 - reject invalid cases/settings and dishonest results
+  ---
+  duration_ms: 0.245336
+  type: 'test'
+  ...
+1..16
+# tests 16
+# suites 0
+# pass 16
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 190.174374

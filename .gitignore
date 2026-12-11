@@ -1,0 +1,8 @@
+.eval-upstream/
+.eval-build/
+runs/
+blind/
+grades/
+human/
+results/private/
+__pycache__/

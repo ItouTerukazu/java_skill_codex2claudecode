@@ -1,0 +1,43 @@
+{
+  "preparation": "pass",
+  "configurations": {
+    "A": {
+      "files": 1,
+      "sha256": "1e599a67151d03f2b92bf27b67c75d54f49d401e2b3753129e2c618ecd4aada9"
+    },
+    "D": {
+      "files": 184,
+      "sha256": "03baec30a29ce2ff94a809cccd1cbf3a4863702e1aebb66ee0d95e0c93ef9478"
+    },
+    "E": {
+      "files": 30,
+      "sha256": "b134a7a8f1d372c6855bfddcc1ccbae532f7a6f981abb346863292d26a2c3342"
+    }
+  },
+  "schedules": {
+    "stage1-A-E": {
+      "active": 24,
+      "verified_observations": 0,
+      "unrun_observations": 96,
+      "planned_observations": 96
+    },
+    "stage1-E-D": {
+      "active": 24,
+      "verified_observations": 0,
+      "unrun_observations": 96,
+      "planned_observations": 96
+    },
+    "stage2-A-E": {
+      "active": 288,
+      "verified_observations": 0,
+      "unrun_observations": 288,
+      "planned_observations": 288
+    },
+    "stage2-E-D": {
+      "active": 288,
+      "verified_observations": 0,
+      "unrun_observations": 288,
+      "planned_observations": 288
+    }
+  }
+}

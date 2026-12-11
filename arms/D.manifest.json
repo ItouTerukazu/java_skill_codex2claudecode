@@ -1,0 +1,745 @@
+{
+  "arm": "D",
+  "source_revision": "64d09501f75d0cd734a6e63e6ea9089474416181",
+  "tree_sha256": "03baec30a29ce2ff94a809cccd1cbf3a4863702e1aebb66ee0d95e0c93ef9478",
+  "file_count": 184,
+  "removed_or_replaced_from_D": [],
+  "files": [
+    {
+      "path": "java-implementation/.claude-plugin/plugin.json",
+      "sha256": "57d33a584bfc353b6db607a45c8224f470fc340ce164c7b4e5133f190551735b"
+    },
+    {
+      "path": "java-implementation/.cursor-plugin/plugin.json",
+      "sha256": "e0387db601b07a329a2c1822e0229e818875a785c5b6b3aec79516e36552744f"
+    },
+    {
+      "path": "java-implementation/CHANGELOG.md",
+      "sha256": "4d119f4a5033e34523835ba130ed2dbec40d67aa0d98431f3c46affa5f4a00b2"
+    },
+    {
+      "path": "java-implementation/README.md",
+      "sha256": "faa93fd31ceaa524142ff190a0b2ecff502abd2e38eca410a17d3ae2d6d18dec"
+    },
+    {
+      "path": "java-implementation/plugin.json",
+      "sha256": "be537059036d4aabe33a53a87d5d42f513d840bf8810fb19bd886829c0c04141"
+    },
+    {
+      "path": "java-implementation/skills/java-implementation/SKILL.md",
+      "sha256": "ee332a62cb1e27496d1e39881fa0b9c0098d98d2d231b382729c8e40e946722b"
+    },
+    {
+      "path": "java-implementation/skills/java-implementation/agents/openai.yaml",
+      "sha256": "62e70b83935603f901fc043b5b5c87449d4743a3df57bc3da8b5e5f1d6583a83"
+    },
+    {
+      "path": "java-implementation/skills/java-implementation/assets/context.example.json",
+      "sha256": "0e83b704b70128d3b8b50ab2a5b2cbcdf5d468d2232690d9105e6b109aa71974"
+    },
+    {
+      "path": "java-implementation/skills/java-implementation/assets/evidence-report.schema.json",
+      "sha256": "c7ba0f12a01a922a5d84e46b08ed67ad8c96e6a08e070be52c9fea3c3db89016"
+    },
+    {
+      "path": "java-implementation/skills/java-implementation/assets/library-assessment.example.json",
+      "sha256": "f0a719072b22e662acfa60106de9dcd290e3165b0f62f6a3b2720d1a01193859"
+    },
+    {
+      "path": "java-implementation/skills/java-implementation/assets/library-assessment.schema.json",
+      "sha256": "e2738bc81c91e9e07913660c17c8be9ee5f58d579da0c2fc5c52bd50a786cee9"
+    },
+    {
+      "path": "java-implementation/skills/java-implementation/assets/policy.example.json",
+      "sha256": "fa574f8fcbb511c7948221e793afb1ba7256db209900e9ee3746e135eabff9f5"
+    },
+    {
+      "path": "java-implementation/skills/java-implementation/assets/policy.schema.json",
+      "sha256": "63eb4ea1c109b17045019874a2861c07607b312fd655e5f528883200c393eee3"
+    },
+    {
+      "path": "java-implementation/skills/java-implementation/java-cli/SOLID_ARCHITECTURE.md",
+      "sha256": "94221de55a00bd6d2a0d519d7f1d19731bc85bcdcf21ac69b1d858f9e02d8ad7"
+    },
+    {
+      "path": "java-implementation/skills/java-implementation/java-cli/distribution/temurin-artifacts.lock.json",
+      "sha256": "d710a61a9dccca29afbbcbe16adb77967843ac8eafff31a5969ee304612da224"
+    },
+    {
+      "path": "java-implementation/skills/java-implementation/java-cli/packaging/DISTRIBUTION.md",
+      "sha256": "a945c2df75336c3845caae2a5a8ef9d611928db30e5593e7961c0832385565bb"
+    },
+    {
+      "path": "java-implementation/skills/java-implementation/java-cli/packaging/assemble.ps1",
+      "sha256": "ba8caddcced39af1be11569601beab6c6f93fb4586a9df781cfffc5081b268a8"
+    },
+    {
+      "path": "java-implementation/skills/java-implementation/java-cli/packaging/license-approval.example.json",
+      "sha256": "858bdaa1a2efbe94c3b64d1017c5b37382a3437d73e532245908377c7d4dd863"
+    },
+    {
+      "path": "java-implementation/skills/java-implementation/java-cli/packaging/run-offline.ps1",
+      "sha256": "3ce75227f248fe3a92bf11dfa9d7d332a7b9c7e1651430cb9dd97e34adb2f53f"
+    },
+    {
+      "path": "java-implementation/skills/java-implementation/java-cli/packaging/run-offline.sh",
+      "sha256": "9702d395506f99e0298654b51434b4420fb44520b0c9436bc4ae6eaf8fdec6ea"
+    },
+    {
+      "path": "java-implementation/skills/java-implementation/java-cli/scripts/build.ps1",
+      "sha256": "51428dd47c7305b85162eeeeb884927705b550957ba8b5ac98369c4b31beb241"
+    },
+    {
+      "path": "java-implementation/skills/java-implementation/java-cli/scripts/build.sh",
+      "sha256": "6a4c88cac2f8c409690099026517e6bd93302b0a2a75b6bd5c5f2171c1e2b4a8"
+    },
+    {
+      "path": "java-implementation/skills/java-implementation/java-cli/src/main/java/jp/automation/javaskill/ApplicabilityScope.java",
+      "sha256": "81fd581c5dfda68063f1d8c7d3ac4a8d27eb7a17331c4af4cdb53383481429bc"
+    },
+    {
+      "path": "java-implementation/skills/java-implementation/java-cli/src/main/java/jp/automation/javaskill/CatalogContract.java",
+      "sha256": "534cc3b1929382a7d7aed7e51ac42d8f66565942cbc138e9cd35d2fca2815119"
+    },
+    {
+      "path": "java-implementation/skills/java-implementation/java-cli/src/main/java/jp/automation/javaskill/CiJavaVersionSignal.java",
+      "sha256": "eaf90327186390c95d25f2c774ff23daf688e4ab4fcb5a429f65a171a9e73820"
+    },
+    {
+      "path": "java-implementation/skills/java-implementation/java-cli/src/main/java/jp/automation/javaskill/Cli.java",
+      "sha256": "9cf45badd3bd2d2381cfb943b7f27b3e7696cba2f21f43c4bd1f92e5f093e9e0"
+    },
+    {
+      "path": "java-implementation/skills/java-implementation/java-cli/src/main/java/jp/automation/javaskill/CliApplication.java",
+      "sha256": "7e3fb495a78968ddc8109cf74b037b226c377fb2f6e551172d89b5f10da076b5"
+    },
+    {
+      "path": "java-implementation/skills/java-implementation/java-cli/src/main/java/jp/automation/javaskill/CliComposition.java",
+      "sha256": "1abf379fd512df5bfced3809366cdbd7f0b7b853dd7e9c431979b18a30eecf44"
+    },
+    {
+      "path": "java-implementation/skills/java-implementation/java-cli/src/main/java/jp/automation/javaskill/CliOptions.java",
+      "sha256": "e99ae78a2ce99f61eb26fc6c53607585c3068da0a99118090509899b7a661109"
+    },
+    {
+      "path": "java-implementation/skills/java-implementation/java-cli/src/main/java/jp/automation/javaskill/ContextDiscoveryService.java",
+      "sha256": "00765454159bb290d83469503b78cb72e3db94816664f070f0fc708f78b32d53"
+    },
+    {
+      "path": "java-implementation/skills/java-implementation/java-cli/src/main/java/jp/automation/javaskill/ContextObservationBudget.java",
+      "sha256": "62155c720290e184f6414e9959a8d8f8c092d7112f97221787b736c18c489fe4"
+    },
+    {
+      "path": "java-implementation/skills/java-implementation/java-cli/src/main/java/jp/automation/javaskill/ContextValidator.java",
+      "sha256": "dd65b07329d62657410d68b8381add9fed97a97214f7a54367d4c3b246dfe6a9"
+    },
+    {
+      "path": "java-implementation/skills/java-implementation/java-cli/src/main/java/jp/automation/javaskill/ContractFields.java",
+      "sha256": "b976fb4b7f661a0bb1d8c5f8ce2fa5fb880796a6ec2b206708639ee562371af2"
+    },
+    {
+      "path": "java-implementation/skills/java-implementation/java-cli/src/main/java/jp/automation/javaskill/DefaultTechnologySignalCatalog.java",
+      "sha256": "763397c8c512e33a6b8a8d8b29f03042c98eadb2ca49446ec06630d361be7ad5"
+    },
+    {
+      "path": "java-implementation/skills/java-implementation/java-cli/src/main/java/jp/automation/javaskill/EvidenceFileIntegrity.java",
+      "sha256": "bb023e79269b09f8f1d32f0a3137305f16eb41f0697ddb683df983fb9e13d4ad"
+    },
+    {
+      "path": "java-implementation/skills/java-implementation/java-cli/src/main/java/jp/automation/javaskill/EvidenceReadBudget.java",
+      "sha256": "668b53a571c81542fb6755ca9d90905fcec7ba140401b5f27caed7178afa0ade"
+    },
+    {
+      "path": "java-implementation/skills/java-implementation/java-cli/src/main/java/jp/automation/javaskill/EvidenceVerificationService.java",
+      "sha256": "f4714a696cee5c75391df691c301c61eddafb83580bfcc8e5c2c2d5eddfdf0c6"
+    },
+    {
+      "path": "java-implementation/skills/java-implementation/java-cli/src/main/java/jp/automation/javaskill/FileKnowledgeRepository.java",
+      "sha256": "cbe58faa1a565153a1da2ac5b9082273f15e3a2c289ca3a8ddec80bef03477a5"
+    },
+    {
+      "path": "java-implementation/skills/java-implementation/java-cli/src/main/java/jp/automation/javaskill/Json.java",
+      "sha256": "195ce01c286c0a61bbc18c29f3a394fd8d52d2bae318b016610cc819db8aab82"
+    },
+    {
+      "path": "java-implementation/skills/java-implementation/java-cli/src/main/java/jp/automation/javaskill/JsonInput.java",
+      "sha256": "b6c44463a0208a5748257a977da48054aa472bfe5cd577f382795361b33e579b"
+    },
+    {
+      "path": "java-implementation/skills/java-implementation/java-cli/src/main/java/jp/automation/javaskill/JsonValues.java",
+      "sha256": "80765d946b0a532544e18c1ff8b36afaddf9affdf8ebeee55a84f4f2db51bdd6"
+    },
+    {
+      "path": "java-implementation/skills/java-implementation/java-cli/src/main/java/jp/automation/javaskill/KnowledgeIndexValidator.java",
+      "sha256": "7b93fa00fb976c63b7e5d963a4198288bdf972776c8fad57711b6ea81765d790"
+    },
+    {
+      "path": "java-implementation/skills/java-implementation/java-cli/src/main/java/jp/automation/javaskill/KnowledgeRepository.java",
+      "sha256": "de2765a62b5a8a3bca717fd2868a9898042fc1e3d53609ee48546096e95b5c13"
+    },
+    {
+      "path": "java-implementation/skills/java-implementation/java-cli/src/main/java/jp/automation/javaskill/LibraryComparisonService.java",
+      "sha256": "bd2ddd3124531b908c0b664c4f2ee23ad7f0cdecf26c73dbaa0e788106ba780e"
+    },
+    {
+      "path": "java-implementation/skills/java-implementation/java-cli/src/main/java/jp/automation/javaskill/LocalJsonInput.java",
+      "sha256": "c22e44cb398897201cc5d8acb662c3508523e23eb6ccdd28af39e679a3b7f26e"
+    },
+    {
+      "path": "java-implementation/skills/java-implementation/java-cli/src/main/java/jp/automation/javaskill/LocalProjectSourceCatalog.java",
+      "sha256": "24a79c4b5915f85f3388835b709d62a07ed4dca0df3eadb2d85967c9c7e7ce16"
+    },
+    {
+      "path": "java-implementation/skills/java-implementation/java-cli/src/main/java/jp/automation/javaskill/ModulePlanner.java",
+      "sha256": "1b1575dd2d6bcc94c3f37d40046ddb78c646a4379cf96a5bdf64a7351b0b3f8d"
+    },
+    {
+      "path": "java-implementation/skills/java-implementation/java-cli/src/main/java/jp/automation/javaskill/NumericVersionComparator.java",
+      "sha256": "1963c9ea3d7eafe475dc2b0d93f23104ef634390384ef4d414a75ce37ab7d333"
+    },
+    {
+      "path": "java-implementation/skills/java-implementation/java-cli/src/main/java/jp/automation/javaskill/OntologyValidator.java",
+      "sha256": "e48230486f8b7c69b555efec1de37eb9c9be30c9a89b39da5759f20e2df75465"
+    },
+    {
+      "path": "java-implementation/skills/java-implementation/java-cli/src/main/java/jp/automation/javaskill/PolicyConflictService.java",
+      "sha256": "cccdeed4216be24b858771416ec9b869b19c334acbd0b1d333d062d5622e8b9c"
+    },
+    {
+      "path": "java-implementation/skills/java-implementation/java-cli/src/main/java/jp/automation/javaskill/ProjectEvidenceSignals.java",
+      "sha256": "a7341f5382da38ca67d7b9b72dd00c631a7c45e9ec5d09b1cb500b479527d179"
+    },
+    {
+      "path": "java-implementation/skills/java-implementation/java-cli/src/main/java/jp/automation/javaskill/ProjectPolicyService.java",
+      "sha256": "ca6aaccef21f375ae6a50296d498011713189a648c427ab17b5f7704c56b975d"
+    },
+    {
+      "path": "java-implementation/skills/java-implementation/java-cli/src/main/java/jp/automation/javaskill/ProjectSource.java",
+      "sha256": "baa04088a5af8cacc0898edd32bd24aeae27a0a153a7c1ecfb8c3e2493882380"
+    },
+    {
+      "path": "java-implementation/skills/java-implementation/java-cli/src/main/java/jp/automation/javaskill/ProjectSourceCatalog.java",
+      "sha256": "1ff563dfc243890d3f8cb2d917a11c759380456e4ed07eccb8fbef7dcc594cb2"
+    },
+    {
+      "path": "java-implementation/skills/java-implementation/java-cli/src/main/java/jp/automation/javaskill/RuleConditionEvaluator.java",
+      "sha256": "7e51bbe92b5669f67df9cf3c3a719be4b150510f829f585c2e1ef88bff10af8f"
+    },
+    {
+      "path": "java-implementation/skills/java-implementation/java-cli/src/main/java/jp/automation/javaskill/RuleContentHistory.java",
+      "sha256": "50849ecf3a5ef877199dea084ded5b1fa06f395c5dd212a301350d47db7496c3"
+    },
+    {
+      "path": "java-implementation/skills/java-implementation/java-cli/src/main/java/jp/automation/javaskill/RuleHistoryValidator.java",
+      "sha256": "380d3cf870b7676e9e0dcfb588ae6609743cbb61edfa909fd345ee8daf04469c"
+    },
+    {
+      "path": "java-implementation/skills/java-implementation/java-cli/src/main/java/jp/automation/javaskill/RuleSelectionService.java",
+      "sha256": "dbdb128ce46ee4d4aeb11726ee482b4e7e0dd9c2ae0cac7967f4e39b44f051e8"
+    },
+    {
+      "path": "java-implementation/skills/java-implementation/java-cli/src/main/java/jp/automation/javaskill/RuntimeEnvironment.java",
+      "sha256": "33611f4fff7932471c703290b0b306a791605da79f450cc40a5d27f0c9921e51"
+    },
+    {
+      "path": "java-implementation/skills/java-implementation/java-cli/src/main/java/jp/automation/javaskill/Sha256EvidenceFileIntegrity.java",
+      "sha256": "864f83706fb46d361e6eeeceb21ab41be0deb80691b11301c0b2e9c43a7b4367"
+    },
+    {
+      "path": "java-implementation/skills/java-implementation/java-cli/src/main/java/jp/automation/javaskill/TechnologySignalCatalog.java",
+      "sha256": "44280d7105246a81c8a814415e2bdfdb04e53ec2b29310a5d783dd14e1e0ea2f"
+    },
+    {
+      "path": "java-implementation/skills/java-implementation/java-cli/src/main/java/jp/automation/javaskill/TrivalentRuleConditionEvaluator.java",
+      "sha256": "133a98f6eb330fdbe1cc4aeb0c58222e01737ed039777e58c0933bd8b0bd13b6"
+    },
+    {
+      "path": "java-implementation/skills/java-implementation/java-cli/src/main/java/jp/automation/javaskill/Truth.java",
+      "sha256": "7e28ffd31a0771125484472f7ca000e2808677ad5499c276ebdb26530040c902"
+    },
+    {
+      "path": "java-implementation/skills/java-implementation/java-cli/src/main/java/jp/automation/javaskill/VersionComparator.java",
+      "sha256": "9337e301cba810328c6f0575d390c8f31c5fe99891f2a552ca15dce3b535ec3d"
+    },
+    {
+      "path": "java-implementation/skills/java-implementation/java-cli/src/test/java/jp/automation/javaskill/ApplicabilityScopeTest.java",
+      "sha256": "03f3aca9f415a5a93eea73f6e1fe9044d80c1c1b2959c81d5b47055700c08465"
+    },
+    {
+      "path": "java-implementation/skills/java-implementation/java-cli/src/test/java/jp/automation/javaskill/CatalogContractTest.java",
+      "sha256": "fbed3a08b615fc1623fbf77b5aba2aa5aa91574bdde17f45531509476e9ffe4e"
+    },
+    {
+      "path": "java-implementation/skills/java-implementation/java-cli/src/test/java/jp/automation/javaskill/CliTest.java",
+      "sha256": "8e15ee08834840dd036dd2b5ca0985e2cc3b6e80105b68bd91f53ff0b1fd59c6"
+    },
+    {
+      "path": "java-implementation/skills/java-implementation/java-cli/src/test/java/jp/automation/javaskill/ComparisonEvidenceContractTest.java",
+      "sha256": "c0982ae25e6d0ad5a88493ea7850e8770913f3a417928c54fb7c5d2d0e340af4"
+    },
+    {
+      "path": "java-implementation/skills/java-implementation/java-cli/src/test/java/jp/automation/javaskill/ContextAnalysisCoverageTest.java",
+      "sha256": "d96b5a1884412e04bda262cc051521230d627bcd071dc358c41bf3b80d1750f7"
+    },
+    {
+      "path": "java-implementation/skills/java-implementation/java-cli/src/test/java/jp/automation/javaskill/ContextDiscoveryTest.java",
+      "sha256": "8c935fb508d14f7cc1f4be421d85d482171e4746381dc90212bd70b9edc60a3a"
+    },
+    {
+      "path": "java-implementation/skills/java-implementation/java-cli/src/test/java/jp/automation/javaskill/ContextScanDiagnosticsTest.java",
+      "sha256": "adfaf2228cac1a66c2d1866db1eb94a221dddbed402e578cdfa4c77068da7dbd"
+    },
+    {
+      "path": "java-implementation/skills/java-implementation/java-cli/src/test/java/jp/automation/javaskill/ContextScanIntegrationTest.java",
+      "sha256": "5f7e6c1ab8b978c94a2649190ee3674960d3dda6b26373c4cdec81f06e1b47a3"
+    },
+    {
+      "path": "java-implementation/skills/java-implementation/java-cli/src/test/java/jp/automation/javaskill/ContextScopeRecoveryTest.java",
+      "sha256": "cf9e1d58bcb93b11eeab7df7537f04e8097ff2d33fc666cf1c6eea9569ecbceb"
+    },
+    {
+      "path": "java-implementation/skills/java-implementation/java-cli/src/test/java/jp/automation/javaskill/EvidenceReadBudgetTest.java",
+      "sha256": "25f84a765bf2d5e94e767425a329ad295dd36189811b44387a04c5fdff6a3bf1"
+    },
+    {
+      "path": "java-implementation/skills/java-implementation/java-cli/src/test/java/jp/automation/javaskill/FileKnowledgeRepositoryTest.java",
+      "sha256": "5618b4048a999cf7cdffe8cdbcba354104d4c8f7bcf0c3ef2bd1d4646550d4df"
+    },
+    {
+      "path": "java-implementation/skills/java-implementation/java-cli/src/test/java/jp/automation/javaskill/HoldoutCliAcceptance.java",
+      "sha256": "a56e1acf1fd116a9034d85e03daf9e8f5434913f273333e80c3b82c9821921d2"
+    },
+    {
+      "path": "java-implementation/skills/java-implementation/java-cli/src/test/java/jp/automation/javaskill/InputContractTest.java",
+      "sha256": "42600919b26b6282dd881dd47c4d024dff8edde455bb556c189760b7247aca1a"
+    },
+    {
+      "path": "java-implementation/skills/java-implementation/java-cli/src/test/java/jp/automation/javaskill/KnowledgeCoverageTest.java",
+      "sha256": "cc947850906890634f6969afa9d1d8aabc0f580af3c4cfe0e1719184fd35e811"
+    },
+    {
+      "path": "java-implementation/skills/java-implementation/java-cli/src/test/java/jp/automation/javaskill/KnowledgeIndexValidatorTest.java",
+      "sha256": "e981fd6ceba12acc9e3c6269783ecdc7440aef92108f65cea5af81a91a6d6cd8"
+    },
+    {
+      "path": "java-implementation/skills/java-implementation/java-cli/src/test/java/jp/automation/javaskill/LegacyCatalogContractTest.java",
+      "sha256": "f0ad1a659bd00e53c5125be93b81a8a8f26e9680137386edc2129c6cb231bd1d"
+    },
+    {
+      "path": "java-implementation/skills/java-implementation/java-cli/src/test/java/jp/automation/javaskill/LocalJsonInputTest.java",
+      "sha256": "530800734c01226dd7dbee7ef68c37a0799a72f221c140bcfcba3b4a1833502b"
+    },
+    {
+      "path": "java-implementation/skills/java-implementation/java-cli/src/test/java/jp/automation/javaskill/OntologyContentIntegrationTest.java",
+      "sha256": "6004455f93acbdd7e0f5846b1b62facf796ce4e24df2aa7a76208cb4118fad3d"
+    },
+    {
+      "path": "java-implementation/skills/java-implementation/java-cli/src/test/java/jp/automation/javaskill/PolicyConflictTest.java",
+      "sha256": "ef8caa2ee569e3c4a33d857d1e421c01dbd9e201c0e1ecb4bdc645c0fdf72d4b"
+    },
+    {
+      "path": "java-implementation/skills/java-implementation/java-cli/src/test/java/jp/automation/javaskill/ProductRuleEvaluation.java",
+      "sha256": "780c952db09c38a2e3b5994ba6f52d97425fadf923bbcaed322f509a96f5b465"
+    },
+    {
+      "path": "java-implementation/skills/java-implementation/java-cli/src/test/java/jp/automation/javaskill/ProductRuleEvaluationTest.java",
+      "sha256": "15bc15b1d846264606fa4c857dc3dbd49f179b35f0c3b5fc0430b70ff767eca2"
+    },
+    {
+      "path": "java-implementation/skills/java-implementation/java-cli/src/test/java/jp/automation/javaskill/ProjectSourceCoverageTest.java",
+      "sha256": "03d9394244f1536c0485e6ccb5869eeb826b67945f038c03e320442a5e00f321"
+    },
+    {
+      "path": "java-implementation/skills/java-implementation/java-cli/src/test/java/jp/automation/javaskill/RefinedKnowledgeTest.java",
+      "sha256": "1cb83e6e93ce32b110c15f3c7532b423377999d85c1f58e07ecd0c39b5b8a4f0"
+    },
+    {
+      "path": "java-implementation/skills/java-implementation/java-cli/src/test/java/jp/automation/javaskill/RuleContentHistoryTest.java",
+      "sha256": "842f33e5b99300b25a2019e6c37c86f46cf93191a7b7ec53bb06e0c01d0a1dea"
+    },
+    {
+      "path": "java-implementation/skills/java-implementation/java-cli/src/test/java/jp/automation/javaskill/RuleHistoryValidatorTest.java",
+      "sha256": "8de18be4c2f6eebe238e08504763162c8dfc34bc09a2092fd59323aac07af02e"
+    },
+    {
+      "path": "java-implementation/skills/java-implementation/java-cli/src/test/java/jp/automation/javaskill/RuleShowTest.java",
+      "sha256": "db7a835c0d8da1a4037fab50ee61a6fda17fdda95ac070f024632edaec91e28a"
+    },
+    {
+      "path": "java-implementation/skills/java-implementation/java-cli/src/test/java/jp/automation/javaskill/ScopedSelectionTest.java",
+      "sha256": "55d4b62857b4f0152e18939383d89873576dee70b2b744ff7591443c18434793"
+    },
+    {
+      "path": "java-implementation/skills/java-implementation/java-cli/src/test/java/jp/automation/javaskill/SolidArchitectureTest.java",
+      "sha256": "74460274e3a360925f5577cc5486f6444c1e05752c0e1514e9dd34afaa0d0993"
+    },
+    {
+      "path": "java-implementation/skills/java-implementation/references/architecture.md",
+      "sha256": "233f1726cb2f354818978fb681fbcda3c78c41b26d5fb51038e064318449b1e2"
+    },
+    {
+      "path": "java-implementation/skills/java-implementation/references/build-verification.md",
+      "sha256": "70d9e0d53c6d7c6f9bdb1ec5557c764f98eaaf0f61db808840096fab704916d8"
+    },
+    {
+      "path": "java-implementation/skills/java-implementation/references/cko-core-crosswalk-v0.6.0.json",
+      "sha256": "2805137aa1a087c8f80aea492f861dc0f0c3ce4132237be248ef59570faea337"
+    },
+    {
+      "path": "java-implementation/skills/java-implementation/references/cli.md",
+      "sha256": "3731ad7ee5f2ee816bf97f0f9ea4e85393f55607b7fd70a8b383adb3049d7659"
+    },
+    {
+      "path": "java-implementation/skills/java-implementation/references/context.md",
+      "sha256": "d88482934ac0fc814f9f43352ba59c5009ab6272b26fe5c1d4e6e7e7b85d019f"
+    },
+    {
+      "path": "java-implementation/skills/java-implementation/references/context.schema.json",
+      "sha256": "c2fad658bbba3607fc9426e1fdb89c0df83cd54f9761ca09c078863b0bdcd696"
+    },
+    {
+      "path": "java-implementation/skills/java-implementation/references/contracts.md",
+      "sha256": "69e89ab4dff5b55ceab9129cf39629e866eaf2ee63d4dd62e5177c89e9ccb03c"
+    },
+    {
+      "path": "java-implementation/skills/java-implementation/references/domain-async.md",
+      "sha256": "d08b5140db2deb82108b7bb7fa6720e391a604d42a42946285f5574d40f98b34"
+    },
+    {
+      "path": "java-implementation/skills/java-implementation/references/domain-decimal.md",
+      "sha256": "f9889d3c9c2592b42ed3e09956711ee35a385d528cfbe95b43736b9e5fb147d6"
+    },
+    {
+      "path": "java-implementation/skills/java-implementation/references/domain-jackson.md",
+      "sha256": "5f9c4ed958e712758bb36977379b2aa0b766ed5308ed28cf85f86046ba184190"
+    },
+    {
+      "path": "java-implementation/skills/java-implementation/references/domain-jdbc.md",
+      "sha256": "c2d2ae01b83bf2009aa1d648a9c20a04568bdd4353de7fb59a14e299081add10"
+    },
+    {
+      "path": "java-implementation/skills/java-implementation/references/domain-testing.md",
+      "sha256": "6f22212b312fcbb943a8873cc15c53e5e71f84cb2642e7ace33c95752e0daba0"
+    },
+    {
+      "path": "java-implementation/skills/java-implementation/references/evidence-ledger.md",
+      "sha256": "b3611d037d98e312e1bb073f4a964d7535df517068c257981b9185ba32bf5e78"
+    },
+    {
+      "path": "java-implementation/skills/java-implementation/references/evidence-sources.json",
+      "sha256": "2492a45d03f35999962a5ed4ddb351bc57a69c247f11a48027636e5f842ebba2"
+    },
+    {
+      "path": "java-implementation/skills/java-implementation/references/implementation-deltas/README.md",
+      "sha256": "13c047f2d89f89f26200152e7fce4c0cea214468edc682d746d8d7def8174460"
+    },
+    {
+      "path": "java-implementation/skills/java-implementation/references/implementation-deltas/gradle.md",
+      "sha256": "752c536ad837812a23c89673e4d394f834a23e6c71a9ee3f91c86e32fe80f743"
+    },
+    {
+      "path": "java-implementation/skills/java-implementation/references/implementation-deltas/hibernate-orm.md",
+      "sha256": "a5601f3599991912055be55d5ef67e3208cc33d93a442e50fe61e831bcf766bd"
+    },
+    {
+      "path": "java-implementation/skills/java-implementation/references/implementation-deltas/jackson.md",
+      "sha256": "0d62d9dbfdad6ac60a9fe515fceba4f5d6569b602dc4f32af7f2d1b1b7c42804"
+    },
+    {
+      "path": "java-implementation/skills/java-implementation/references/implementation-deltas/jdk26-http.md",
+      "sha256": "e8f10be0d74471d06ecf164e19502fb872453823a5d4058d4fe7244dbd39ad70"
+    },
+    {
+      "path": "java-implementation/skills/java-implementation/references/implementation-deltas/jdk27.md",
+      "sha256": "e72fbcc01b08d59928d55f82938da165e50e51810e163d07fd81a6cbdd50fc88"
+    },
+    {
+      "path": "java-implementation/skills/java-implementation/references/implementation-deltas/kafka-streams.md",
+      "sha256": "d959c54f20236861315f3c744643c7f03d96a4fae60e9056dc3ef5aacabf0554"
+    },
+    {
+      "path": "java-implementation/skills/java-implementation/references/implementation-deltas/pgjdbc.md",
+      "sha256": "a4d967f9d37bb5498d7888233b81ff4147dc74ef4134c32799089942be91d15b"
+    },
+    {
+      "path": "java-implementation/skills/java-implementation/references/implementation-deltas/spring-batch.md",
+      "sha256": "b75f8ecd154cf71652612c430538a2a4983989a58dea1f2c49ac277baf23dccd"
+    },
+    {
+      "path": "java-implementation/skills/java-implementation/references/implementation-deltas/spring-framework.md",
+      "sha256": "d733656b3fc334acaa68cb117fe3706e36daf92ae9d2ae3e4f32c4cb3fb81f95"
+    },
+    {
+      "path": "java-implementation/skills/java-implementation/references/java-jvm.md",
+      "sha256": "d4588e01723f0eb27065126a5afef4aa3945e3c6e6b5e1cce6e97e592fd7d08b"
+    },
+    {
+      "path": "java-implementation/skills/java-implementation/references/library-selection.md",
+      "sha256": "1f10b3e762bfa1ba6306c415634654ae778f31f136ba0f8056dc0597759657d9"
+    },
+    {
+      "path": "java-implementation/skills/java-implementation/references/module-index.md",
+      "sha256": "edfe8851f907352a77a13b8a324d87ab08a0a6fcc1bae1ced043f5c6afe5ec26"
+    },
+    {
+      "path": "java-implementation/skills/java-implementation/references/module.schema.json",
+      "sha256": "f964bd553a4294b82b31c2f408abbc0741e335e5a4119e6299b7edae59fa05d1"
+    },
+    {
+      "path": "java-implementation/skills/java-implementation/references/modules/adapter-archunit.json",
+      "sha256": "d3b29295bb5bad2e0586f9f7c806e6e4092888b48fdd8b4e984f3a293616a69e"
+    },
+    {
+      "path": "java-implementation/skills/java-implementation/references/modules/adapter-caffeine.json",
+      "sha256": "9c3c32ae7a2532217dac078ea2621d376abfcb51cc113d54c145c08d3a52316d"
+    },
+    {
+      "path": "java-implementation/skills/java-implementation/references/modules/adapter-graalvm-native-image.json",
+      "sha256": "7e418b208f63cd02d09318551c6f74fef396a6305caa2d7f7640495ba16525ce"
+    },
+    {
+      "path": "java-implementation/skills/java-implementation/references/modules/adapter-gradle.json",
+      "sha256": "4a2a4163123facf0e9863e2a943f918f863cd10e298d1f23ed85d9cd93156c21"
+    },
+    {
+      "path": "java-implementation/skills/java-implementation/references/modules/adapter-hibernate-orm.json",
+      "sha256": "a75a38e3b7d51ed68ba1790af1a78b2b227a1f366040d6bbdab7be71128bbb33"
+    },
+    {
+      "path": "java-implementation/skills/java-implementation/references/modules/adapter-jakarta-persistence.json",
+      "sha256": "bb0fc835b15a4d94e75e0e9c8db21481e50865f9e8c79e6f442cda34f336df67"
+    },
+    {
+      "path": "java-implementation/skills/java-implementation/references/modules/adapter-jooq.json",
+      "sha256": "db53b97164848142382939a2b5fd2f5f9cb885a02cc30676544789824d1f36d7"
+    },
+    {
+      "path": "java-implementation/skills/java-implementation/references/modules/adapter-jspecify.json",
+      "sha256": "6f663c951927d84f28b67a434659788c203b46f59135bde9b4d9497fb9cc7ca5"
+    },
+    {
+      "path": "java-implementation/skills/java-implementation/references/modules/adapter-kafka.json",
+      "sha256": "321ed9cd99862e06dd730f0eb969a458612f91027a41356b1a4911d8900c3442"
+    },
+    {
+      "path": "java-implementation/skills/java-implementation/references/modules/adapter-mapstruct.json",
+      "sha256": "56a505151508ae3754f9c17675d9af4463c3ddf0c8327a311347d4d0c4cbce60"
+    },
+    {
+      "path": "java-implementation/skills/java-implementation/references/modules/adapter-maven.json",
+      "sha256": "1ef398a34a5596d3cbcc2be700e8497035226f67ba1a6001b48fd5eff0ae6136"
+    },
+    {
+      "path": "java-implementation/skills/java-implementation/references/modules/adapter-micronaut.json",
+      "sha256": "72744e29158695a878e7e603b3a160351c9e85f794e8c11ee440702c66ce351b"
+    },
+    {
+      "path": "java-implementation/skills/java-implementation/references/modules/adapter-mysql.json",
+      "sha256": "ac8127b846794691f71b88f2fa5c676db175f47e412e762eae14159164c29469"
+    },
+    {
+      "path": "java-implementation/skills/java-implementation/references/modules/adapter-opa.json",
+      "sha256": "b6214f3040ded69a3aa65dd760b5ab19a25bcef5a204eb2d6bbe4b8ee7072da1"
+    },
+    {
+      "path": "java-implementation/skills/java-implementation/references/modules/adapter-openrewrite.json",
+      "sha256": "ec82174b5d86ce998f7f338ac9b8c1411ab5f278b3d4d2fa0c0285630b5122d1"
+    },
+    {
+      "path": "java-implementation/skills/java-implementation/references/modules/adapter-opentelemetry.json",
+      "sha256": "f92e287fda27c410d41ce91eb0b0e3753777f438b79a88b5756d893497e969ed"
+    },
+    {
+      "path": "java-implementation/skills/java-implementation/references/modules/adapter-picocli.json",
+      "sha256": "8f853c3e4680efebb67c384d4702ac75ddd5c9f6bed0bd6c69a414faf08869ff"
+    },
+    {
+      "path": "java-implementation/skills/java-implementation/references/modules/adapter-quarkus.json",
+      "sha256": "451d0670814e9003c8932df8d2d8b4bebece3715677da7b227c13b485c6ad4ac"
+    },
+    {
+      "path": "java-implementation/skills/java-implementation/references/modules/adapter-rabbitmq.json",
+      "sha256": "7280f04d45ad7168b5a829d04681ab5dff04c4a10361767234dfe39eb7e1d181"
+    },
+    {
+      "path": "java-implementation/skills/java-implementation/references/modules/adapter-resilience4j.json",
+      "sha256": "47402019a6d8a4e62f9ae1ed69f5e90be01586056fb25ee16b4a692eca0fb1af"
+    },
+    {
+      "path": "java-implementation/skills/java-implementation/references/modules/adapter-spring-batch.json",
+      "sha256": "b3eebb179acdbdaf3648830c6559c1a3b9184aff166b1ba1cf984587c41838b9"
+    },
+    {
+      "path": "java-implementation/skills/java-implementation/references/modules/adapter-spring-boot.json",
+      "sha256": "a99984292c15351d8cdb41a47e79772cd0b3a5018ea924c4769e89b99dfefdae"
+    },
+    {
+      "path": "java-implementation/skills/java-implementation/references/modules/adapter-spring-data-jpa.json",
+      "sha256": "a1c1232d31a7e367a6a5c36be0467651472464e402880f80b177fded9ac07e53"
+    },
+    {
+      "path": "java-implementation/skills/java-implementation/references/modules/adapter-spring-framework.json",
+      "sha256": "1e87095c9696ac915201689b2bd8125d517d6f2a5df31d843525b0ca7768118c"
+    },
+    {
+      "path": "java-implementation/skills/java-implementation/references/modules/adapter-spring-kafka.json",
+      "sha256": "d4eef681c6e90231ed1763f0da0bb81dc7fc848ff8168e8a2dc5b376ca235065"
+    },
+    {
+      "path": "java-implementation/skills/java-implementation/references/modules/adapter-spring-modulith.json",
+      "sha256": "eabbdf2fe41959a65b492f112a1a257344fc41eb02b076f1d6252efc32b0ae27"
+    },
+    {
+      "path": "java-implementation/skills/java-implementation/references/modules/adapter-spring-security.json",
+      "sha256": "e14449093f90003d8a410dec2ad83e0962ef7b99d84036357eb9e93d9a7e7ef1"
+    },
+    {
+      "path": "java-implementation/skills/java-implementation/references/modules/adapter-testcontainers.json",
+      "sha256": "3e44ea377b8c90ed00b2e02946a0c1094dd88df252cd429564d6aa901b9cec57"
+    },
+    {
+      "path": "java-implementation/skills/java-implementation/references/modules/cap-async.json",
+      "sha256": "19658cc1ca24f293d9c72580487df302033bcb8755cfae823e4a9c6085d947cc"
+    },
+    {
+      "path": "java-implementation/skills/java-implementation/references/modules/cap-cache.json",
+      "sha256": "5effa83688f3acdef5e02f29673db1feab1599b34806c6126074bcf6e879d1fe"
+    },
+    {
+      "path": "java-implementation/skills/java-implementation/references/modules/cap-distributed.json",
+      "sha256": "778d3fa7ef86a5067caafab3a272ad429a1742011113ce0040e3b477f1a4036c"
+    },
+    {
+      "path": "java-implementation/skills/java-implementation/references/modules/cap-events.json",
+      "sha256": "080a52b9604fb9c79bd58a7f26b4b6a14bbe62da9f45ce1ca0a2dfa675ef79ff"
+    },
+    {
+      "path": "java-implementation/skills/java-implementation/references/modules/cap-generation.json",
+      "sha256": "74fff2012cf36fc547621755ba0f7e57560f305da1c512ba5bd16be02557b5ae"
+    },
+    {
+      "path": "java-implementation/skills/java-implementation/references/modules/cap-interface.json",
+      "sha256": "43c78505986f07c295afc3ea8b31d2395dba80810b8260575e2d36dffcade1cd"
+    },
+    {
+      "path": "java-implementation/skills/java-implementation/references/modules/cap-native.json",
+      "sha256": "982eb588c0ce7c0fe091d1dd740bce89db24d41c347e8df948ac8780dfb2f0f3"
+    },
+    {
+      "path": "java-implementation/skills/java-implementation/references/modules/cap-observability.json",
+      "sha256": "3ce8e85b8ca0929ee681a7769ec069fc39f40124ed811eac8714ee1a4adef29d"
+    },
+    {
+      "path": "java-implementation/skills/java-implementation/references/modules/cap-persistence.json",
+      "sha256": "4bbb3d1ba3b72fa92ae4ee2f014ff8c2ffa6b0e09fc0a7a87bcd4e527ba5599c"
+    },
+    {
+      "path": "java-implementation/skills/java-implementation/references/modules/cap-transactions.json",
+      "sha256": "cfec832ecdf4e586a319b43b0e4d4f3bb7321c834479602870e178b090adb7b1"
+    },
+    {
+      "path": "java-implementation/skills/java-implementation/references/modules/java-language.json",
+      "sha256": "36098ccea692456a48dffb62673ba37d0dbcd9ff1e401aa81311f24cb7e5b37f"
+    },
+    {
+      "path": "java-implementation/skills/java-implementation/references/modules/java-runtime.json",
+      "sha256": "d2fd1acbaced424d2a4042794e7ebe4748ab109be7916334efa2d559473be455"
+    },
+    {
+      "path": "java-implementation/skills/java-implementation/references/modules/java-serialization.json",
+      "sha256": "6349e2b4a8f2ee8e85517bc9d7768844704a37715ed332ef26d41fbd6a28d112"
+    },
+    {
+      "path": "java-implementation/skills/java-implementation/references/modules/jdk-migration.json",
+      "sha256": "a30a60fc9623272946b846f9fc356d23e3cacb0406fd22c0b6ceac49399d2457"
+    },
+    {
+      "path": "java-implementation/skills/java-implementation/references/modules/jdk-preview.json",
+      "sha256": "5d1bece17036480da4dc5bcd53e6e172790a6f89daaedbf3549aed03fc95a0d5"
+    },
+    {
+      "path": "java-implementation/skills/java-implementation/references/modules/jdk-virtual-threads.json",
+      "sha256": "d200f55dbf54d0268ba75c108b7d3ea049124f6fe76d1b1730ee29a07665d3d9"
+    },
+    {
+      "path": "java-implementation/skills/java-implementation/references/modules/jdk23-annotation-processing.json",
+      "sha256": "4247df32fbb6abf0d9df0023bf647c74aa173422af9b46e49257dc36514fa147"
+    },
+    {
+      "path": "java-implementation/skills/java-implementation/references/modules/jdk24-security-manager.json",
+      "sha256": "6ae9a42497073b94413ed155a44b9e6c04d298283c44f120578a19da4c073819"
+    },
+    {
+      "path": "java-implementation/skills/java-implementation/references/modules/jdk26-final-fields.json",
+      "sha256": "8efb532011138b7e8d9cbd836585c42e0dec747906740792483c4c99eaed7c12"
+    },
+    {
+      "path": "java-implementation/skills/java-implementation/references/modules/software-correctness.json",
+      "sha256": "be852b587525876fa77c378222ca97ff330f18d2fe799e7ba596f4116ded8f9d"
+    },
+    {
+      "path": "java-implementation/skills/java-implementation/references/modules/software-design.json",
+      "sha256": "f7a847b892feabf0c8105aa24d60c420e117f1b48e8a34746412618e0a19b97b"
+    },
+    {
+      "path": "java-implementation/skills/java-implementation/references/modules/software-governance.json",
+      "sha256": "f6c4272698cdd979f17c6397819af9da182a13c5c74195b782bc76f65be7c1b7"
+    },
+    {
+      "path": "java-implementation/skills/java-implementation/references/modules/software-verification.json",
+      "sha256": "ec4b6f78af086591f4e354dc788bec6c60ee804c204f027dcfe4aa0a738ee32c"
+    },
+    {
+      "path": "java-implementation/skills/java-implementation/references/ontology.json",
+      "sha256": "0a3f6403b04be0b5ca6e3bca562b68c41610b71f8abe2aecf0100db3bf6bad2c"
+    },
+    {
+      "path": "java-implementation/skills/java-implementation/references/ontology.schema.json",
+      "sha256": "83d4a519afb0bb321b5c3f1bbb9a94be3435101431faa3c15bc05a4c14350708"
+    },
+    {
+      "path": "java-implementation/skills/java-implementation/references/rule-content-history.json",
+      "sha256": "c534a1e59de101bee2cf965e66f4562012fe29fe0f3b9c947ed1ccee7f8cd19a"
+    },
+    {
+      "path": "java-implementation/skills/java-implementation/references/rule-content-history.schema.json",
+      "sha256": "cfcab01c9b6b5935490900f49cf61013b284394c591de899c87312d402987c42"
+    },
+    {
+      "path": "java-implementation/skills/java-implementation/references/rule-history.json",
+      "sha256": "d756ddadef211bfb8208f79822c83d0541640170f69630209aa643a896f9a5a3"
+    },
+    {
+      "path": "java-implementation/skills/java-implementation/references/rule-history.schema.json",
+      "sha256": "b3857b6b49d25b67e6b0784539ba41f604d0a098e9896b86ae2a1a9a2a934709"
+    },
+    {
+      "path": "java-implementation/skills/java-implementation/references/rule-index.md",
+      "sha256": "2ccea2e66cee8d800a03d6274758b75aa642343c602f1edef4bd8c0a480ced37"
+    },
+    {
+      "path": "java-implementation/skills/java-implementation/references/source-reviews.json",
+      "sha256": "3b4b8398201b71282e85614aba8bec68048e5d0a6377cd398c664a5417accdc8"
+    },
+    {
+      "path": "java-implementation/skills/java-implementation/references/source-reviews.schema.json",
+      "sha256": "399059e402c12acd8852e96796d6c5b01bf2037a059903fece3c4ded04e955c9"
+    },
+    {
+      "path": "java-implementation/skills/java-implementation/references/technology-catalog.json",
+      "sha256": "b97a9c4ec9bb705206c85face2c1c78257d0ed2e050dcab4556a0d10cddf7f25"
+    },
+    {
+      "path": "java-implementation/skills/java-implementation/references/technology-catalog.schema.json",
+      "sha256": "08a15b0cc30386bee1c4a2265251dbe8a322d0f82c7b0da712a8773da7a6c2a1"
+    },
+    {
+      "path": "java-implementation/skills/java-implementation/references/technology-knowledge.md",
+      "sha256": "e434c5c47ed93f9c525bdad627f13322426f44abb1e3c0ee1575588cc4df385c"
+    },
+    {
+      "path": "java-implementation/skills/java-implementation/references/validation-contracts.md",
+      "sha256": "565c11603cda690ae5476eead9b6157f570f30219d9a506609b5273e49b54050"
+    }
+  ]
+}

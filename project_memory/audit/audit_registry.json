@@ -1,0 +1,7 @@
+{
+  "rules": [
+    {"id":"fixed-arms-and-plans","command":"python tools/check_preparation.py .eval-upstream","evidence":"project_memory/audit/reports/stage0.json"},
+    {"id":"linux-discovery","command":"python3 tools/check_discovery.py","environment":"Linux; matching Codex, Claude Code and Node on PATH","evidence":"project_memory/runlogs/linux-host-discovery.txt"},
+    {"id":"evaluator-regression","command":"node --test .eval-upstream/scripts/java-evidence-delta-eval.test.mjs .eval-upstream/scripts/java-evidence-delta-audit.test.mjs","environment":"Linux","evidence":"project_memory/runlogs/linux-eval-tests.txt"}
+  ]
+}

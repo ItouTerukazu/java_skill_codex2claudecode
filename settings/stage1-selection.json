@@ -1,0 +1,20 @@
+{
+  "status": "proposal (not yet approved)",
+  "rule": "8 applicable + 4 non-applicable cases from implementation-deltas/cases.json at 64d0950. Applicable cases cover 8 of the 9 Evidence Delta areas (jdk26-http left out); non-applicable cases mix 'version unknown' and 'technology not used'. All other cases stay unrun in the stage-1 results.",
+  "applicable": [
+    "SF-61-PARAM",
+    "HIB-66-MERGE",
+    "JACKSON-30-DEFAULTS",
+    "PGJ-42713-BATCH",
+    "KSTREAM-40-TOPOLOGY",
+    "GRADLE-90-EMPTY-TEST",
+    "BATCH-60-REPOSITORY",
+    "JDK-27-GC"
+  ],
+  "non_applicable_or_unknown": [
+    "unknown-version",
+    "kafka-not-streams",
+    "boot40-no-jackson",
+    "pgjdbc-version-unknown"
+  ]
+}

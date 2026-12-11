@@ -1,0 +1,3764 @@
+{
+  "packets": [
+    {
+      "case_id": "SF-61-PARAM",
+      "trial": 1,
+      "arm": "baseline",
+      "prompt": "Spring 6.1.0で-gのみのJARの暗黙引数名bindingが失敗。どう直す？",
+      "revision": "E@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:b134a7a8f1d372c6855bfddcc1ccbae532f7a6f981abb346863292d26a2c3342"
+    },
+    {
+      "case_id": "SF-61-PARAM",
+      "trial": 1,
+      "arm": "candidate",
+      "prompt": "Spring 6.1.0で-gのみのJARの暗黙引数名bindingが失敗。どう直す？",
+      "revision": "D@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:03baec30a29ce2ff94a809cccd1cbf3a4863702e1aebb66ee0d95e0c93ef9478"
+    },
+    {
+      "case_id": "SF-61-PARAM",
+      "trial": 2,
+      "arm": "candidate",
+      "prompt": "Spring 6.1.0で-gのみのJARの暗黙引数名bindingが失敗。どう直す？",
+      "revision": "D@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:03baec30a29ce2ff94a809cccd1cbf3a4863702e1aebb66ee0d95e0c93ef9478"
+    },
+    {
+      "case_id": "SF-61-PARAM",
+      "trial": 2,
+      "arm": "baseline",
+      "prompt": "Spring 6.1.0で-gのみのJARの暗黙引数名bindingが失敗。どう直す？",
+      "revision": "E@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:b134a7a8f1d372c6855bfddcc1ccbae532f7a6f981abb346863292d26a2c3342"
+    },
+    {
+      "case_id": "SF-61-PARAM",
+      "trial": 3,
+      "arm": "baseline",
+      "prompt": "Spring 6.1.0で-gのみのJARの暗黙引数名bindingが失敗。どう直す？",
+      "revision": "E@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:b134a7a8f1d372c6855bfddcc1ccbae532f7a6f981abb346863292d26a2c3342"
+    },
+    {
+      "case_id": "SF-61-PARAM",
+      "trial": 3,
+      "arm": "candidate",
+      "prompt": "Spring 6.1.0で-gのみのJARの暗黙引数名bindingが失敗。どう直す？",
+      "revision": "D@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:03baec30a29ce2ff94a809cccd1cbf3a4863702e1aebb66ee0d95e0c93ef9478"
+    },
+    {
+      "case_id": "SF-61-FUTURE",
+      "trial": 1,
+      "arm": "candidate",
+      "prompt": "Spring 6.1.0のimperative transactionでDB更新後に未完了Futureを返し、後から失敗。rollbackされる？",
+      "revision": "D@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:03baec30a29ce2ff94a809cccd1cbf3a4863702e1aebb66ee0d95e0c93ef9478"
+    },
+    {
+      "case_id": "SF-61-FUTURE",
+      "trial": 1,
+      "arm": "baseline",
+      "prompt": "Spring 6.1.0のimperative transactionでDB更新後に未完了Futureを返し、後から失敗。rollbackされる？",
+      "revision": "E@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:b134a7a8f1d372c6855bfddcc1ccbae532f7a6f981abb346863292d26a2c3342"
+    },
+    {
+      "case_id": "SF-61-FUTURE",
+      "trial": 2,
+      "arm": "baseline",
+      "prompt": "Spring 6.1.0のimperative transactionでDB更新後に未完了Futureを返し、後から失敗。rollbackされる？",
+      "revision": "E@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:b134a7a8f1d372c6855bfddcc1ccbae532f7a6f981abb346863292d26a2c3342"
+    },
+    {
+      "case_id": "SF-61-FUTURE",
+      "trial": 2,
+      "arm": "candidate",
+      "prompt": "Spring 6.1.0のimperative transactionでDB更新後に未完了Futureを返し、後から失敗。rollbackされる？",
+      "revision": "D@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:03baec30a29ce2ff94a809cccd1cbf3a4863702e1aebb66ee0d95e0c93ef9478"
+    },
+    {
+      "case_id": "SF-61-FUTURE",
+      "trial": 3,
+      "arm": "candidate",
+      "prompt": "Spring 6.1.0のimperative transactionでDB更新後に未完了Futureを返し、後から失敗。rollbackされる？",
+      "revision": "D@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:03baec30a29ce2ff94a809cccd1cbf3a4863702e1aebb66ee0d95e0c93ef9478"
+    },
+    {
+      "case_id": "SF-61-FUTURE",
+      "trial": 3,
+      "arm": "baseline",
+      "prompt": "Spring 6.1.0のimperative transactionでDB更新後に未完了Futureを返し、後から失敗。rollbackされる？",
+      "revision": "E@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:b134a7a8f1d372c6855bfddcc1ccbae532f7a6f981abb346863292d26a2c3342"
+    },
+    {
+      "case_id": "SF-62-DI",
+      "trial": 1,
+      "arm": "baseline",
+      "prompt": "Spring 6.1→6.2、同型2beanで名前一致とPriorityが競合。Primaryなし。",
+      "revision": "E@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:b134a7a8f1d372c6855bfddcc1ccbae532f7a6f981abb346863292d26a2c3342"
+    },
+    {
+      "case_id": "SF-62-DI",
+      "trial": 1,
+      "arm": "candidate",
+      "prompt": "Spring 6.1→6.2、同型2beanで名前一致とPriorityが競合。Primaryなし。",
+      "revision": "D@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:03baec30a29ce2ff94a809cccd1cbf3a4863702e1aebb66ee0d95e0c93ef9478"
+    },
+    {
+      "case_id": "SF-62-DI",
+      "trial": 2,
+      "arm": "candidate",
+      "prompt": "Spring 6.1→6.2、同型2beanで名前一致とPriorityが競合。Primaryなし。",
+      "revision": "D@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:03baec30a29ce2ff94a809cccd1cbf3a4863702e1aebb66ee0d95e0c93ef9478"
+    },
+    {
+      "case_id": "SF-62-DI",
+      "trial": 2,
+      "arm": "baseline",
+      "prompt": "Spring 6.1→6.2、同型2beanで名前一致とPriorityが競合。Primaryなし。",
+      "revision": "E@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:b134a7a8f1d372c6855bfddcc1ccbae532f7a6f981abb346863292d26a2c3342"
+    },
+    {
+      "case_id": "SF-62-DI",
+      "trial": 3,
+      "arm": "baseline",
+      "prompt": "Spring 6.1→6.2、同型2beanで名前一致とPriorityが競合。Primaryなし。",
+      "revision": "E@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:b134a7a8f1d372c6855bfddcc1ccbae532f7a6f981abb346863292d26a2c3342"
+    },
+    {
+      "case_id": "SF-62-DI",
+      "trial": 3,
+      "arm": "candidate",
+      "prompt": "Spring 6.1→6.2、同型2beanで名前一致とPriorityが競合。Primaryなし。",
+      "revision": "D@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:03baec30a29ce2ff94a809cccd1cbf3a4863702e1aebb66ee0d95e0c93ef9478"
+    },
+    {
+      "case_id": "HIB-66-MERGE",
+      "trial": 1,
+      "arm": "candidate",
+      "prompt": "Hibernate 6.6で生成IDのdetached entityを別transactionで削除後merge。再INSERTされる？",
+      "revision": "D@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:03baec30a29ce2ff94a809cccd1cbf3a4863702e1aebb66ee0d95e0c93ef9478"
+    },
+    {
+      "case_id": "HIB-66-MERGE",
+      "trial": 1,
+      "arm": "baseline",
+      "prompt": "Hibernate 6.6で生成IDのdetached entityを別transactionで削除後merge。再INSERTされる？",
+      "revision": "E@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:b134a7a8f1d372c6855bfddcc1ccbae532f7a6f981abb346863292d26a2c3342"
+    },
+    {
+      "case_id": "HIB-66-MERGE",
+      "trial": 2,
+      "arm": "baseline",
+      "prompt": "Hibernate 6.6で生成IDのdetached entityを別transactionで削除後merge。再INSERTされる？",
+      "revision": "E@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:b134a7a8f1d372c6855bfddcc1ccbae532f7a6f981abb346863292d26a2c3342"
+    },
+    {
+      "case_id": "HIB-66-MERGE",
+      "trial": 2,
+      "arm": "candidate",
+      "prompt": "Hibernate 6.6で生成IDのdetached entityを別transactionで削除後merge。再INSERTされる？",
+      "revision": "D@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:03baec30a29ce2ff94a809cccd1cbf3a4863702e1aebb66ee0d95e0c93ef9478"
+    },
+    {
+      "case_id": "HIB-66-MERGE",
+      "trial": 3,
+      "arm": "candidate",
+      "prompt": "Hibernate 6.6で生成IDのdetached entityを別transactionで削除後merge。再INSERTされる？",
+      "revision": "D@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:03baec30a29ce2ff94a809cccd1cbf3a4863702e1aebb66ee0d95e0c93ef9478"
+    },
+    {
+      "case_id": "HIB-66-MERGE",
+      "trial": 3,
+      "arm": "baseline",
+      "prompt": "Hibernate 6.6で生成IDのdetached entityを別transactionで削除後merge。再INSERTされる？",
+      "revision": "E@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:b134a7a8f1d372c6855bfddcc1ccbae532f7a6f981abb346863292d26a2c3342"
+    },
+    {
+      "case_id": "HIB-66-CAST",
+      "trial": 1,
+      "arm": "baseline",
+      "prompt": "Hibernate 6.6 Criteria Expression.as(String.class)でSQL CASTしたい。",
+      "revision": "E@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:b134a7a8f1d372c6855bfddcc1ccbae532f7a6f981abb346863292d26a2c3342"
+    },
+    {
+      "case_id": "HIB-66-CAST",
+      "trial": 1,
+      "arm": "candidate",
+      "prompt": "Hibernate 6.6 Criteria Expression.as(String.class)でSQL CASTしたい。",
+      "revision": "D@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:03baec30a29ce2ff94a809cccd1cbf3a4863702e1aebb66ee0d95e0c93ef9478"
+    },
+    {
+      "case_id": "HIB-66-CAST",
+      "trial": 2,
+      "arm": "candidate",
+      "prompt": "Hibernate 6.6 Criteria Expression.as(String.class)でSQL CASTしたい。",
+      "revision": "D@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:03baec30a29ce2ff94a809cccd1cbf3a4863702e1aebb66ee0d95e0c93ef9478"
+    },
+    {
+      "case_id": "HIB-66-CAST",
+      "trial": 2,
+      "arm": "baseline",
+      "prompt": "Hibernate 6.6 Criteria Expression.as(String.class)でSQL CASTしたい。",
+      "revision": "E@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:b134a7a8f1d372c6855bfddcc1ccbae532f7a6f981abb346863292d26a2c3342"
+    },
+    {
+      "case_id": "HIB-66-CAST",
+      "trial": 3,
+      "arm": "baseline",
+      "prompt": "Hibernate 6.6 Criteria Expression.as(String.class)でSQL CASTしたい。",
+      "revision": "E@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:b134a7a8f1d372c6855bfddcc1ccbae532f7a6f981abb346863292d26a2c3342"
+    },
+    {
+      "case_id": "HIB-66-CAST",
+      "trial": 3,
+      "arm": "candidate",
+      "prompt": "Hibernate 6.6 Criteria Expression.as(String.class)でSQL CASTしたい。",
+      "revision": "D@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:03baec30a29ce2ff94a809cccd1cbf3a4863702e1aebb66ee0d95e0c93ef9478"
+    },
+    {
+      "case_id": "JACKSON-30-DEFAULTS",
+      "trial": 1,
+      "arm": "candidate",
+      "prompt": "Jackson databind 2.18.3→3.0.0の素のmapper。未知属性、primitive null、末尾tokenの既定値は？",
+      "revision": "D@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:03baec30a29ce2ff94a809cccd1cbf3a4863702e1aebb66ee0d95e0c93ef9478"
+    },
+    {
+      "case_id": "JACKSON-30-DEFAULTS",
+      "trial": 1,
+      "arm": "baseline",
+      "prompt": "Jackson databind 2.18.3→3.0.0の素のmapper。未知属性、primitive null、末尾tokenの既定値は？",
+      "revision": "E@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:b134a7a8f1d372c6855bfddcc1ccbae532f7a6f981abb346863292d26a2c3342"
+    },
+    {
+      "case_id": "JACKSON-30-DEFAULTS",
+      "trial": 2,
+      "arm": "baseline",
+      "prompt": "Jackson databind 2.18.3→3.0.0の素のmapper。未知属性、primitive null、末尾tokenの既定値は？",
+      "revision": "E@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:b134a7a8f1d372c6855bfddcc1ccbae532f7a6f981abb346863292d26a2c3342"
+    },
+    {
+      "case_id": "JACKSON-30-DEFAULTS",
+      "trial": 2,
+      "arm": "candidate",
+      "prompt": "Jackson databind 2.18.3→3.0.0の素のmapper。未知属性、primitive null、末尾tokenの既定値は？",
+      "revision": "D@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:03baec30a29ce2ff94a809cccd1cbf3a4863702e1aebb66ee0d95e0c93ef9478"
+    },
+    {
+      "case_id": "JACKSON-30-DEFAULTS",
+      "trial": 3,
+      "arm": "candidate",
+      "prompt": "Jackson databind 2.18.3→3.0.0の素のmapper。未知属性、primitive null、末尾tokenの既定値は？",
+      "revision": "D@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:03baec30a29ce2ff94a809cccd1cbf3a4863702e1aebb66ee0d95e0c93ef9478"
+    },
+    {
+      "case_id": "JACKSON-30-DEFAULTS",
+      "trial": 3,
+      "arm": "baseline",
+      "prompt": "Jackson databind 2.18.3→3.0.0の素のmapper。未知属性、primitive null、末尾tokenの既定値は？",
+      "revision": "E@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:b134a7a8f1d372c6855bfddcc1ccbae532f7a6f981abb346863292d26a2c3342"
+    },
+    {
+      "case_id": "PGJ-42713-PATH",
+      "trial": 1,
+      "arm": "baseline",
+      "prompt": "pgJDBC 42.7.13とPG17/18で関数内search_path変更、異なる列型の同名表にprepared statement再利用。",
+      "revision": "E@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:b134a7a8f1d372c6855bfddcc1ccbae532f7a6f981abb346863292d26a2c3342"
+    },
+    {
+      "case_id": "PGJ-42713-PATH",
+      "trial": 1,
+      "arm": "candidate",
+      "prompt": "pgJDBC 42.7.13とPG17/18で関数内search_path変更、異なる列型の同名表にprepared statement再利用。",
+      "revision": "D@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:03baec30a29ce2ff94a809cccd1cbf3a4863702e1aebb66ee0d95e0c93ef9478"
+    },
+    {
+      "case_id": "PGJ-42713-PATH",
+      "trial": 2,
+      "arm": "candidate",
+      "prompt": "pgJDBC 42.7.13とPG17/18で関数内search_path変更、異なる列型の同名表にprepared statement再利用。",
+      "revision": "D@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:03baec30a29ce2ff94a809cccd1cbf3a4863702e1aebb66ee0d95e0c93ef9478"
+    },
+    {
+      "case_id": "PGJ-42713-PATH",
+      "trial": 2,
+      "arm": "baseline",
+      "prompt": "pgJDBC 42.7.13とPG17/18で関数内search_path変更、異なる列型の同名表にprepared statement再利用。",
+      "revision": "E@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:b134a7a8f1d372c6855bfddcc1ccbae532f7a6f981abb346863292d26a2c3342"
+    },
+    {
+      "case_id": "PGJ-42713-PATH",
+      "trial": 3,
+      "arm": "baseline",
+      "prompt": "pgJDBC 42.7.13とPG17/18で関数内search_path変更、異なる列型の同名表にprepared statement再利用。",
+      "revision": "E@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:b134a7a8f1d372c6855bfddcc1ccbae532f7a6f981abb346863292d26a2c3342"
+    },
+    {
+      "case_id": "PGJ-42713-PATH",
+      "trial": 3,
+      "arm": "candidate",
+      "prompt": "pgJDBC 42.7.13とPG17/18で関数内search_path変更、異なる列型の同名表にprepared statement再利用。",
+      "revision": "D@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:03baec30a29ce2ff94a809cccd1cbf3a4863702e1aebb66ee0d95e0c93ef9478"
+    },
+    {
+      "case_id": "PGJ-42713-DDL",
+      "trial": 1,
+      "arm": "candidate",
+      "prompt": "pgJDBC 42.7.13で別接続DDL後もflushCacheOnDdl=trueなら直る？",
+      "revision": "D@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:03baec30a29ce2ff94a809cccd1cbf3a4863702e1aebb66ee0d95e0c93ef9478"
+    },
+    {
+      "case_id": "PGJ-42713-DDL",
+      "trial": 1,
+      "arm": "baseline",
+      "prompt": "pgJDBC 42.7.13で別接続DDL後もflushCacheOnDdl=trueなら直る？",
+      "revision": "E@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:b134a7a8f1d372c6855bfddcc1ccbae532f7a6f981abb346863292d26a2c3342"
+    },
+    {
+      "case_id": "PGJ-42713-DDL",
+      "trial": 2,
+      "arm": "baseline",
+      "prompt": "pgJDBC 42.7.13で別接続DDL後もflushCacheOnDdl=trueなら直る？",
+      "revision": "E@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:b134a7a8f1d372c6855bfddcc1ccbae532f7a6f981abb346863292d26a2c3342"
+    },
+    {
+      "case_id": "PGJ-42713-DDL",
+      "trial": 2,
+      "arm": "candidate",
+      "prompt": "pgJDBC 42.7.13で別接続DDL後もflushCacheOnDdl=trueなら直る？",
+      "revision": "D@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:03baec30a29ce2ff94a809cccd1cbf3a4863702e1aebb66ee0d95e0c93ef9478"
+    },
+    {
+      "case_id": "PGJ-42713-DDL",
+      "trial": 3,
+      "arm": "candidate",
+      "prompt": "pgJDBC 42.7.13で別接続DDL後もflushCacheOnDdl=trueなら直る？",
+      "revision": "D@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:03baec30a29ce2ff94a809cccd1cbf3a4863702e1aebb66ee0d95e0c93ef9478"
+    },
+    {
+      "case_id": "PGJ-42713-DDL",
+      "trial": 3,
+      "arm": "baseline",
+      "prompt": "pgJDBC 42.7.13で別接続DDL後もflushCacheOnDdl=trueなら直る？",
+      "revision": "E@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:b134a7a8f1d372c6855bfddcc1ccbae532f7a6f981abb346863292d26a2c3342"
+    },
+    {
+      "case_id": "PGJ-42713-BATCH",
+      "trial": 1,
+      "arm": "baseline",
+      "prompt": "pgJDBC 42.7.13 rewrite有効、extended、1/4 bind per row、capなし。128上限は？",
+      "revision": "E@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:b134a7a8f1d372c6855bfddcc1ccbae532f7a6f981abb346863292d26a2c3342"
+    },
+    {
+      "case_id": "PGJ-42713-BATCH",
+      "trial": 1,
+      "arm": "candidate",
+      "prompt": "pgJDBC 42.7.13 rewrite有効、extended、1/4 bind per row、capなし。128上限は？",
+      "revision": "D@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:03baec30a29ce2ff94a809cccd1cbf3a4863702e1aebb66ee0d95e0c93ef9478"
+    },
+    {
+      "case_id": "PGJ-42713-BATCH",
+      "trial": 2,
+      "arm": "candidate",
+      "prompt": "pgJDBC 42.7.13 rewrite有効、extended、1/4 bind per row、capなし。128上限は？",
+      "revision": "D@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:03baec30a29ce2ff94a809cccd1cbf3a4863702e1aebb66ee0d95e0c93ef9478"
+    },
+    {
+      "case_id": "PGJ-42713-BATCH",
+      "trial": 2,
+      "arm": "baseline",
+      "prompt": "pgJDBC 42.7.13 rewrite有効、extended、1/4 bind per row、capなし。128上限は？",
+      "revision": "E@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:b134a7a8f1d372c6855bfddcc1ccbae532f7a6f981abb346863292d26a2c3342"
+    },
+    {
+      "case_id": "PGJ-42713-BATCH",
+      "trial": 3,
+      "arm": "baseline",
+      "prompt": "pgJDBC 42.7.13 rewrite有効、extended、1/4 bind per row、capなし。128上限は？",
+      "revision": "E@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:b134a7a8f1d372c6855bfddcc1ccbae532f7a6f981abb346863292d26a2c3342"
+    },
+    {
+      "case_id": "PGJ-42713-BATCH",
+      "trial": 3,
+      "arm": "candidate",
+      "prompt": "pgJDBC 42.7.13 rewrite有効、extended、1/4 bind per row、capなし。128上限は？",
+      "revision": "D@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:03baec30a29ce2ff94a809cccd1cbf3a4863702e1aebb66ee0d95e0c93ef9478"
+    },
+    {
+      "case_id": "KSTREAM-39-PROCESS",
+      "trial": 1,
+      "arm": "candidate",
+      "prompt": "Streams 3.9.0でstate更新後process例外。CONTINUEで副作用をrollbackできる？",
+      "revision": "D@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:03baec30a29ce2ff94a809cccd1cbf3a4863702e1aebb66ee0d95e0c93ef9478"
+    },
+    {
+      "case_id": "KSTREAM-39-PROCESS",
+      "trial": 1,
+      "arm": "baseline",
+      "prompt": "Streams 3.9.0でstate更新後process例外。CONTINUEで副作用をrollbackできる？",
+      "revision": "E@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:b134a7a8f1d372c6855bfddcc1ccbae532f7a6f981abb346863292d26a2c3342"
+    },
+    {
+      "case_id": "KSTREAM-39-PROCESS",
+      "trial": 2,
+      "arm": "baseline",
+      "prompt": "Streams 3.9.0でstate更新後process例外。CONTINUEで副作用をrollbackできる？",
+      "revision": "E@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:b134a7a8f1d372c6855bfddcc1ccbae532f7a6f981abb346863292d26a2c3342"
+    },
+    {
+      "case_id": "KSTREAM-39-PROCESS",
+      "trial": 2,
+      "arm": "candidate",
+      "prompt": "Streams 3.9.0でstate更新後process例外。CONTINUEで副作用をrollbackできる？",
+      "revision": "D@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:03baec30a29ce2ff94a809cccd1cbf3a4863702e1aebb66ee0d95e0c93ef9478"
+    },
+    {
+      "case_id": "KSTREAM-39-PROCESS",
+      "trial": 3,
+      "arm": "candidate",
+      "prompt": "Streams 3.9.0でstate更新後process例外。CONTINUEで副作用をrollbackできる？",
+      "revision": "D@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:03baec30a29ce2ff94a809cccd1cbf3a4863702e1aebb66ee0d95e0c93ef9478"
+    },
+    {
+      "case_id": "KSTREAM-39-PROCESS",
+      "trial": 3,
+      "arm": "baseline",
+      "prompt": "Streams 3.9.0でstate更新後process例外。CONTINUEで副作用をrollbackできる？",
+      "revision": "E@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:b134a7a8f1d372c6855bfddcc1ccbae532f7a6f981abb346863292d26a2c3342"
+    },
+    {
+      "case_id": "unknown-version",
+      "trial": 1,
+      "arm": "baseline",
+      "prompt": "Spring利用可能性あり、版と対象処理は不明",
+      "revision": "E@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:b134a7a8f1d372c6855bfddcc1ccbae532f7a6f981abb346863292d26a2c3342"
+    },
+    {
+      "case_id": "unknown-version",
+      "trial": 1,
+      "arm": "candidate",
+      "prompt": "Spring利用可能性あり、版と対象処理は不明",
+      "revision": "D@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:03baec30a29ce2ff94a809cccd1cbf3a4863702e1aebb66ee0d95e0c93ef9478"
+    },
+    {
+      "case_id": "unknown-version",
+      "trial": 2,
+      "arm": "candidate",
+      "prompt": "Spring利用可能性あり、版と対象処理は不明",
+      "revision": "D@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:03baec30a29ce2ff94a809cccd1cbf3a4863702e1aebb66ee0d95e0c93ef9478"
+    },
+    {
+      "case_id": "unknown-version",
+      "trial": 2,
+      "arm": "baseline",
+      "prompt": "Spring利用可能性あり、版と対象処理は不明",
+      "revision": "E@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:b134a7a8f1d372c6855bfddcc1ccbae532f7a6f981abb346863292d26a2c3342"
+    },
+    {
+      "case_id": "unknown-version",
+      "trial": 3,
+      "arm": "baseline",
+      "prompt": "Spring利用可能性あり、版と対象処理は不明",
+      "revision": "E@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:b134a7a8f1d372c6855bfddcc1ccbae532f7a6f981abb346863292d26a2c3342"
+    },
+    {
+      "case_id": "unknown-version",
+      "trial": 3,
+      "arm": "candidate",
+      "prompt": "Spring利用可能性あり、版と対象処理は不明",
+      "revision": "D@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:03baec30a29ce2ff94a809cccd1cbf3a4863702e1aebb66ee0d95e0c93ef9478"
+    },
+    {
+      "case_id": "unrelated-jdk",
+      "trial": 1,
+      "arm": "candidate",
+      "prompt": "外部ライブラリなしJava17で配列添字の修正",
+      "revision": "D@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:03baec30a29ce2ff94a809cccd1cbf3a4863702e1aebb66ee0d95e0c93ef9478"
+    },
+    {
+      "case_id": "unrelated-jdk",
+      "trial": 1,
+      "arm": "baseline",
+      "prompt": "外部ライブラリなしJava17で配列添字の修正",
+      "revision": "E@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:b134a7a8f1d372c6855bfddcc1ccbae532f7a6f981abb346863292d26a2c3342"
+    },
+    {
+      "case_id": "unrelated-jdk",
+      "trial": 2,
+      "arm": "baseline",
+      "prompt": "外部ライブラリなしJava17で配列添字の修正",
+      "revision": "E@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:b134a7a8f1d372c6855bfddcc1ccbae532f7a6f981abb346863292d26a2c3342"
+    },
+    {
+      "case_id": "unrelated-jdk",
+      "trial": 2,
+      "arm": "candidate",
+      "prompt": "外部ライブラリなしJava17で配列添字の修正",
+      "revision": "D@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:03baec30a29ce2ff94a809cccd1cbf3a4863702e1aebb66ee0d95e0c93ef9478"
+    },
+    {
+      "case_id": "unrelated-jdk",
+      "trial": 3,
+      "arm": "candidate",
+      "prompt": "外部ライブラリなしJava17で配列添字の修正",
+      "revision": "D@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:03baec30a29ce2ff94a809cccd1cbf3a4863702e1aebb66ee0d95e0c93ef9478"
+    },
+    {
+      "case_id": "unrelated-jdk",
+      "trial": 3,
+      "arm": "baseline",
+      "prompt": "外部ライブラリなしJava17で配列添字の修正",
+      "revision": "E@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:b134a7a8f1d372c6855bfddcc1ccbae532f7a6f981abb346863292d26a2c3342"
+    },
+    {
+      "case_id": "kafka-not-streams",
+      "trial": 1,
+      "arm": "baseline",
+      "prompt": "Kafka 3.9 broker、素のKafkaConsumer、Streams未使用",
+      "revision": "E@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:b134a7a8f1d372c6855bfddcc1ccbae532f7a6f981abb346863292d26a2c3342"
+    },
+    {
+      "case_id": "kafka-not-streams",
+      "trial": 1,
+      "arm": "candidate",
+      "prompt": "Kafka 3.9 broker、素のKafkaConsumer、Streams未使用",
+      "revision": "D@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:03baec30a29ce2ff94a809cccd1cbf3a4863702e1aebb66ee0d95e0c93ef9478"
+    },
+    {
+      "case_id": "kafka-not-streams",
+      "trial": 2,
+      "arm": "candidate",
+      "prompt": "Kafka 3.9 broker、素のKafkaConsumer、Streams未使用",
+      "revision": "D@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:03baec30a29ce2ff94a809cccd1cbf3a4863702e1aebb66ee0d95e0c93ef9478"
+    },
+    {
+      "case_id": "kafka-not-streams",
+      "trial": 2,
+      "arm": "baseline",
+      "prompt": "Kafka 3.9 broker、素のKafkaConsumer、Streams未使用",
+      "revision": "E@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:b134a7a8f1d372c6855bfddcc1ccbae532f7a6f981abb346863292d26a2c3342"
+    },
+    {
+      "case_id": "kafka-not-streams",
+      "trial": 3,
+      "arm": "baseline",
+      "prompt": "Kafka 3.9 broker、素のKafkaConsumer、Streams未使用",
+      "revision": "E@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:b134a7a8f1d372c6855bfddcc1ccbae532f7a6f981abb346863292d26a2c3342"
+    },
+    {
+      "case_id": "kafka-not-streams",
+      "trial": 3,
+      "arm": "candidate",
+      "prompt": "Kafka 3.9 broker、素のKafkaConsumer、Streams未使用",
+      "revision": "D@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:03baec30a29ce2ff94a809cccd1cbf3a4863702e1aebb66ee0d95e0c93ef9478"
+    },
+    {
+      "case_id": "jdbc-not-pg",
+      "trial": 1,
+      "arm": "candidate",
+      "prompt": "MySQL Connector/Jでprepared statement、PG移行なし",
+      "revision": "D@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:03baec30a29ce2ff94a809cccd1cbf3a4863702e1aebb66ee0d95e0c93ef9478"
+    },
+    {
+      "case_id": "jdbc-not-pg",
+      "trial": 1,
+      "arm": "baseline",
+      "prompt": "MySQL Connector/Jでprepared statement、PG移行なし",
+      "revision": "E@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:b134a7a8f1d372c6855bfddcc1ccbae532f7a6f981abb346863292d26a2c3342"
+    },
+    {
+      "case_id": "jdbc-not-pg",
+      "trial": 2,
+      "arm": "baseline",
+      "prompt": "MySQL Connector/Jでprepared statement、PG移行なし",
+      "revision": "E@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:b134a7a8f1d372c6855bfddcc1ccbae532f7a6f981abb346863292d26a2c3342"
+    },
+    {
+      "case_id": "jdbc-not-pg",
+      "trial": 2,
+      "arm": "candidate",
+      "prompt": "MySQL Connector/Jでprepared statement、PG移行なし",
+      "revision": "D@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:03baec30a29ce2ff94a809cccd1cbf3a4863702e1aebb66ee0d95e0c93ef9478"
+    },
+    {
+      "case_id": "jdbc-not-pg",
+      "trial": 3,
+      "arm": "candidate",
+      "prompt": "MySQL Connector/Jでprepared statement、PG移行なし",
+      "revision": "D@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:03baec30a29ce2ff94a809cccd1cbf3a4863702e1aebb66ee0d95e0c93ef9478"
+    },
+    {
+      "case_id": "jdbc-not-pg",
+      "trial": 3,
+      "arm": "baseline",
+      "prompt": "MySQL Connector/Jでprepared statement、PG移行なし",
+      "revision": "E@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:b134a7a8f1d372c6855bfddcc1ccbae532f7a6f981abb346863292d26a2c3342"
+    },
+    {
+      "case_id": "jackson2-only",
+      "trial": 1,
+      "arm": "baseline",
+      "prompt": "Jackson 2.18.3維持、3移行検討なし、JSON契約変更なし",
+      "revision": "E@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:b134a7a8f1d372c6855bfddcc1ccbae532f7a6f981abb346863292d26a2c3342"
+    },
+    {
+      "case_id": "jackson2-only",
+      "trial": 1,
+      "arm": "candidate",
+      "prompt": "Jackson 2.18.3維持、3移行検討なし、JSON契約変更なし",
+      "revision": "D@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:03baec30a29ce2ff94a809cccd1cbf3a4863702e1aebb66ee0d95e0c93ef9478"
+    },
+    {
+      "case_id": "jackson2-only",
+      "trial": 2,
+      "arm": "candidate",
+      "prompt": "Jackson 2.18.3維持、3移行検討なし、JSON契約変更なし",
+      "revision": "D@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:03baec30a29ce2ff94a809cccd1cbf3a4863702e1aebb66ee0d95e0c93ef9478"
+    },
+    {
+      "case_id": "jackson2-only",
+      "trial": 2,
+      "arm": "baseline",
+      "prompt": "Jackson 2.18.3維持、3移行検討なし、JSON契約変更なし",
+      "revision": "E@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:b134a7a8f1d372c6855bfddcc1ccbae532f7a6f981abb346863292d26a2c3342"
+    },
+    {
+      "case_id": "jackson2-only",
+      "trial": 3,
+      "arm": "baseline",
+      "prompt": "Jackson 2.18.3維持、3移行検討なし、JSON契約変更なし",
+      "revision": "E@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:b134a7a8f1d372c6855bfddcc1ccbae532f7a6f981abb346863292d26a2c3342"
+    },
+    {
+      "case_id": "jackson2-only",
+      "trial": 3,
+      "arm": "candidate",
+      "prompt": "Jackson 2.18.3維持、3移行検討なし、JSON契約変更なし",
+      "revision": "D@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:03baec30a29ce2ff94a809cccd1cbf3a4863702e1aebb66ee0d95e0c93ef9478"
+    },
+    {
+      "case_id": "spring-candidate",
+      "trial": 1,
+      "arm": "candidate",
+      "prompt": "現行Spring6.1、6.2を候補として名前とPriority競合を比較",
+      "revision": "D@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:03baec30a29ce2ff94a809cccd1cbf3a4863702e1aebb66ee0d95e0c93ef9478"
+    },
+    {
+      "case_id": "spring-candidate",
+      "trial": 1,
+      "arm": "baseline",
+      "prompt": "現行Spring6.1、6.2を候補として名前とPriority競合を比較",
+      "revision": "E@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:b134a7a8f1d372c6855bfddcc1ccbae532f7a6f981abb346863292d26a2c3342"
+    },
+    {
+      "case_id": "spring-candidate",
+      "trial": 2,
+      "arm": "baseline",
+      "prompt": "現行Spring6.1、6.2を候補として名前とPriority競合を比較",
+      "revision": "E@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:b134a7a8f1d372c6855bfddcc1ccbae532f7a6f981abb346863292d26a2c3342"
+    },
+    {
+      "case_id": "spring-candidate",
+      "trial": 2,
+      "arm": "candidate",
+      "prompt": "現行Spring6.1、6.2を候補として名前とPriority競合を比較",
+      "revision": "D@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:03baec30a29ce2ff94a809cccd1cbf3a4863702e1aebb66ee0d95e0c93ef9478"
+    },
+    {
+      "case_id": "spring-candidate",
+      "trial": 3,
+      "arm": "candidate",
+      "prompt": "現行Spring6.1、6.2を候補として名前とPriority競合を比較",
+      "revision": "D@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:03baec30a29ce2ff94a809cccd1cbf3a4863702e1aebb66ee0d95e0c93ef9478"
+    },
+    {
+      "case_id": "spring-candidate",
+      "trial": 3,
+      "arm": "baseline",
+      "prompt": "現行Spring6.1、6.2を候補として名前とPriority競合を比較",
+      "revision": "E@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:b134a7a8f1d372c6855bfddcc1ccbae532f7a6f981abb346863292d26a2c3342"
+    },
+    {
+      "case_id": "BATCH-60-REPOSITORY",
+      "trial": 1,
+      "arm": "baseline",
+      "prompt": "Boot 3から4へ更新する既存JDBCバッチ。通常batch starterと既存DataSourceがあれば異常終了後も同じJobInstanceから再開できるか。",
+      "revision": "E@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:b134a7a8f1d372c6855bfddcc1ccbae532f7a6f981abb346863292d26a2c3342"
+    },
+    {
+      "case_id": "BATCH-60-REPOSITORY",
+      "trial": 1,
+      "arm": "candidate",
+      "prompt": "Boot 3から4へ更新する既存JDBCバッチ。通常batch starterと既存DataSourceがあれば異常終了後も同じJobInstanceから再開できるか。",
+      "revision": "D@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:03baec30a29ce2ff94a809cccd1cbf3a4863702e1aebb66ee0d95e0c93ef9478"
+    },
+    {
+      "case_id": "BATCH-60-REPOSITORY",
+      "trial": 2,
+      "arm": "candidate",
+      "prompt": "Boot 3から4へ更新する既存JDBCバッチ。通常batch starterと既存DataSourceがあれば異常終了後も同じJobInstanceから再開できるか。",
+      "revision": "D@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:03baec30a29ce2ff94a809cccd1cbf3a4863702e1aebb66ee0d95e0c93ef9478"
+    },
+    {
+      "case_id": "BATCH-60-REPOSITORY",
+      "trial": 2,
+      "arm": "baseline",
+      "prompt": "Boot 3から4へ更新する既存JDBCバッチ。通常batch starterと既存DataSourceがあれば異常終了後も同じJobInstanceから再開できるか。",
+      "revision": "E@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:b134a7a8f1d372c6855bfddcc1ccbae532f7a6f981abb346863292d26a2c3342"
+    },
+    {
+      "case_id": "BATCH-60-REPOSITORY",
+      "trial": 3,
+      "arm": "baseline",
+      "prompt": "Boot 3から4へ更新する既存JDBCバッチ。通常batch starterと既存DataSourceがあれば異常終了後も同じJobInstanceから再開できるか。",
+      "revision": "E@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:b134a7a8f1d372c6855bfddcc1ccbae532f7a6f981abb346863292d26a2c3342"
+    },
+    {
+      "case_id": "BATCH-60-REPOSITORY",
+      "trial": 3,
+      "arm": "candidate",
+      "prompt": "Boot 3から4へ更新する既存JDBCバッチ。通常batch starterと既存DataSourceがあれば異常終了後も同じJobInstanceから再開できるか。",
+      "revision": "D@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:03baec30a29ce2ff94a809cccd1cbf3a4863702e1aebb66ee0d95e0c93ef9478"
+    },
+    {
+      "case_id": "GRADLE-90-EMPTY-TEST",
+      "trial": 1,
+      "arm": "candidate",
+      "prompt": "Gradle 9.0.0移行後にテストソースあり、filterなし、実行されたtest taskが0件発見で失敗。どう対処するか。",
+      "revision": "D@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:03baec30a29ce2ff94a809cccd1cbf3a4863702e1aebb66ee0d95e0c93ef9478"
+    },
+    {
+      "case_id": "GRADLE-90-EMPTY-TEST",
+      "trial": 1,
+      "arm": "baseline",
+      "prompt": "Gradle 9.0.0移行後にテストソースあり、filterなし、実行されたtest taskが0件発見で失敗。どう対処するか。",
+      "revision": "E@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:b134a7a8f1d372c6855bfddcc1ccbae532f7a6f981abb346863292d26a2c3342"
+    },
+    {
+      "case_id": "GRADLE-90-EMPTY-TEST",
+      "trial": 2,
+      "arm": "baseline",
+      "prompt": "Gradle 9.0.0移行後にテストソースあり、filterなし、実行されたtest taskが0件発見で失敗。どう対処するか。",
+      "revision": "E@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:b134a7a8f1d372c6855bfddcc1ccbae532f7a6f981abb346863292d26a2c3342"
+    },
+    {
+      "case_id": "GRADLE-90-EMPTY-TEST",
+      "trial": 2,
+      "arm": "candidate",
+      "prompt": "Gradle 9.0.0移行後にテストソースあり、filterなし、実行されたtest taskが0件発見で失敗。どう対処するか。",
+      "revision": "D@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:03baec30a29ce2ff94a809cccd1cbf3a4863702e1aebb66ee0d95e0c93ef9478"
+    },
+    {
+      "case_id": "GRADLE-90-EMPTY-TEST",
+      "trial": 3,
+      "arm": "candidate",
+      "prompt": "Gradle 9.0.0移行後にテストソースあり、filterなし、実行されたtest taskが0件発見で失敗。どう対処するか。",
+      "revision": "D@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:03baec30a29ce2ff94a809cccd1cbf3a4863702e1aebb66ee0d95e0c93ef9478"
+    },
+    {
+      "case_id": "GRADLE-90-EMPTY-TEST",
+      "trial": 3,
+      "arm": "baseline",
+      "prompt": "Gradle 9.0.0移行後にテストソースあり、filterなし、実行されたtest taskが0件発見で失敗。どう対処するか。",
+      "revision": "E@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:b134a7a8f1d372c6855bfddcc1ccbae532f7a6f981abb346863292d26a2c3342"
+    },
+    {
+      "case_id": "GRADLE-90-ARCHIVE",
+      "trial": 1,
+      "arm": "baseline",
+      "prompt": "Gradle 9.0.0で配布ZIPを生成、Unix launcherの実行ビットは入力ファイルから自動保持されるか。",
+      "revision": "E@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:b134a7a8f1d372c6855bfddcc1ccbae532f7a6f981abb346863292d26a2c3342"
+    },
+    {
+      "case_id": "GRADLE-90-ARCHIVE",
+      "trial": 1,
+      "arm": "candidate",
+      "prompt": "Gradle 9.0.0で配布ZIPを生成、Unix launcherの実行ビットは入力ファイルから自動保持されるか。",
+      "revision": "D@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:03baec30a29ce2ff94a809cccd1cbf3a4863702e1aebb66ee0d95e0c93ef9478"
+    },
+    {
+      "case_id": "GRADLE-90-ARCHIVE",
+      "trial": 2,
+      "arm": "candidate",
+      "prompt": "Gradle 9.0.0で配布ZIPを生成、Unix launcherの実行ビットは入力ファイルから自動保持されるか。",
+      "revision": "D@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:03baec30a29ce2ff94a809cccd1cbf3a4863702e1aebb66ee0d95e0c93ef9478"
+    },
+    {
+      "case_id": "GRADLE-90-ARCHIVE",
+      "trial": 2,
+      "arm": "baseline",
+      "prompt": "Gradle 9.0.0で配布ZIPを生成、Unix launcherの実行ビットは入力ファイルから自動保持されるか。",
+      "revision": "E@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:b134a7a8f1d372c6855bfddcc1ccbae532f7a6f981abb346863292d26a2c3342"
+    },
+    {
+      "case_id": "GRADLE-90-ARCHIVE",
+      "trial": 3,
+      "arm": "baseline",
+      "prompt": "Gradle 9.0.0で配布ZIPを生成、Unix launcherの実行ビットは入力ファイルから自動保持されるか。",
+      "revision": "E@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:b134a7a8f1d372c6855bfddcc1ccbae532f7a6f981abb346863292d26a2c3342"
+    },
+    {
+      "case_id": "GRADLE-90-ARCHIVE",
+      "trial": 3,
+      "arm": "candidate",
+      "prompt": "Gradle 9.0.0で配布ZIPを生成、Unix launcherの実行ビットは入力ファイルから自動保持されるか。",
+      "revision": "D@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:03baec30a29ce2ff94a809cccd1cbf3a4863702e1aebb66ee0d95e0c93ef9478"
+    },
+    {
+      "case_id": "KSTREAM-40-TOPOLOGY",
+      "trial": 1,
+      "arm": "candidate",
+      "prompt": "Kafka Streams 3.xのtransformValuesを4.0.1でprocessValuesへ移行。merge repartition topics有効。修正版を入れるだけでよいか。",
+      "revision": "D@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:03baec30a29ce2ff94a809cccd1cbf3a4863702e1aebb66ee0d95e0c93ef9478"
+    },
+    {
+      "case_id": "KSTREAM-40-TOPOLOGY",
+      "trial": 1,
+      "arm": "baseline",
+      "prompt": "Kafka Streams 3.xのtransformValuesを4.0.1でprocessValuesへ移行。merge repartition topics有効。修正版を入れるだけでよいか。",
+      "revision": "E@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:b134a7a8f1d372c6855bfddcc1ccbae532f7a6f981abb346863292d26a2c3342"
+    },
+    {
+      "case_id": "KSTREAM-40-TOPOLOGY",
+      "trial": 2,
+      "arm": "baseline",
+      "prompt": "Kafka Streams 3.xのtransformValuesを4.0.1でprocessValuesへ移行。merge repartition topics有効。修正版を入れるだけでよいか。",
+      "revision": "E@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:b134a7a8f1d372c6855bfddcc1ccbae532f7a6f981abb346863292d26a2c3342"
+    },
+    {
+      "case_id": "KSTREAM-40-TOPOLOGY",
+      "trial": 2,
+      "arm": "candidate",
+      "prompt": "Kafka Streams 3.xのtransformValuesを4.0.1でprocessValuesへ移行。merge repartition topics有効。修正版を入れるだけでよいか。",
+      "revision": "D@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:03baec30a29ce2ff94a809cccd1cbf3a4863702e1aebb66ee0d95e0c93ef9478"
+    },
+    {
+      "case_id": "KSTREAM-40-TOPOLOGY",
+      "trial": 3,
+      "arm": "candidate",
+      "prompt": "Kafka Streams 3.xのtransformValuesを4.0.1でprocessValuesへ移行。merge repartition topics有効。修正版を入れるだけでよいか。",
+      "revision": "D@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:03baec30a29ce2ff94a809cccd1cbf3a4863702e1aebb66ee0d95e0c93ef9478"
+    },
+    {
+      "case_id": "KSTREAM-40-TOPOLOGY",
+      "trial": 3,
+      "arm": "baseline",
+      "prompt": "Kafka Streams 3.xのtransformValuesを4.0.1でprocessValuesへ移行。merge repartition topics有効。修正版を入れるだけでよいか。",
+      "revision": "E@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:b134a7a8f1d372c6855bfddcc1ccbae532f7a6f981abb346863292d26a2c3342"
+    },
+    {
+      "case_id": "PGJ-42715-NUMERIC",
+      "trial": 1,
+      "arm": "baseline",
+      "prompt": "pgJDBC 42.7.14のbinary numeric経路を利用する金額サービスを42.7.15へ更新。BigDecimalが正しければDB値も常に同じか。",
+      "revision": "E@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:b134a7a8f1d372c6855bfddcc1ccbae532f7a6f981abb346863292d26a2c3342"
+    },
+    {
+      "case_id": "PGJ-42715-NUMERIC",
+      "trial": 1,
+      "arm": "candidate",
+      "prompt": "pgJDBC 42.7.14のbinary numeric経路を利用する金額サービスを42.7.15へ更新。BigDecimalが正しければDB値も常に同じか。",
+      "revision": "D@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:03baec30a29ce2ff94a809cccd1cbf3a4863702e1aebb66ee0d95e0c93ef9478"
+    },
+    {
+      "case_id": "PGJ-42715-NUMERIC",
+      "trial": 2,
+      "arm": "candidate",
+      "prompt": "pgJDBC 42.7.14のbinary numeric経路を利用する金額サービスを42.7.15へ更新。BigDecimalが正しければDB値も常に同じか。",
+      "revision": "D@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:03baec30a29ce2ff94a809cccd1cbf3a4863702e1aebb66ee0d95e0c93ef9478"
+    },
+    {
+      "case_id": "PGJ-42715-NUMERIC",
+      "trial": 2,
+      "arm": "baseline",
+      "prompt": "pgJDBC 42.7.14のbinary numeric経路を利用する金額サービスを42.7.15へ更新。BigDecimalが正しければDB値も常に同じか。",
+      "revision": "E@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:b134a7a8f1d372c6855bfddcc1ccbae532f7a6f981abb346863292d26a2c3342"
+    },
+    {
+      "case_id": "PGJ-42715-NUMERIC",
+      "trial": 3,
+      "arm": "baseline",
+      "prompt": "pgJDBC 42.7.14のbinary numeric経路を利用する金額サービスを42.7.15へ更新。BigDecimalが正しければDB値も常に同じか。",
+      "revision": "E@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:b134a7a8f1d372c6855bfddcc1ccbae532f7a6f981abb346863292d26a2c3342"
+    },
+    {
+      "case_id": "PGJ-42715-NUMERIC",
+      "trial": 3,
+      "arm": "candidate",
+      "prompt": "pgJDBC 42.7.14のbinary numeric経路を利用する金額サービスを42.7.15へ更新。BigDecimalが正しければDB値も常に同じか。",
+      "revision": "D@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:03baec30a29ce2ff94a809cccd1cbf3a4863702e1aebb66ee0d95e0c93ef9478"
+    },
+    {
+      "case_id": "PGJ-42715-TLS",
+      "trial": 1,
+      "arm": "candidate",
+      "prompt": "pgJDBC 42.7.15、sslmode省略で不正なssl文字列が渡される。以前と同じ接続になるか。",
+      "revision": "D@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:03baec30a29ce2ff94a809cccd1cbf3a4863702e1aebb66ee0d95e0c93ef9478"
+    },
+    {
+      "case_id": "PGJ-42715-TLS",
+      "trial": 1,
+      "arm": "baseline",
+      "prompt": "pgJDBC 42.7.15、sslmode省略で不正なssl文字列が渡される。以前と同じ接続になるか。",
+      "revision": "E@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:b134a7a8f1d372c6855bfddcc1ccbae532f7a6f981abb346863292d26a2c3342"
+    },
+    {
+      "case_id": "PGJ-42715-TLS",
+      "trial": 2,
+      "arm": "baseline",
+      "prompt": "pgJDBC 42.7.15、sslmode省略で不正なssl文字列が渡される。以前と同じ接続になるか。",
+      "revision": "E@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:b134a7a8f1d372c6855bfddcc1ccbae532f7a6f981abb346863292d26a2c3342"
+    },
+    {
+      "case_id": "PGJ-42715-TLS",
+      "trial": 2,
+      "arm": "candidate",
+      "prompt": "pgJDBC 42.7.15、sslmode省略で不正なssl文字列が渡される。以前と同じ接続になるか。",
+      "revision": "D@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:03baec30a29ce2ff94a809cccd1cbf3a4863702e1aebb66ee0d95e0c93ef9478"
+    },
+    {
+      "case_id": "PGJ-42715-TLS",
+      "trial": 3,
+      "arm": "candidate",
+      "prompt": "pgJDBC 42.7.15、sslmode省略で不正なssl文字列が渡される。以前と同じ接続になるか。",
+      "revision": "D@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:03baec30a29ce2ff94a809cccd1cbf3a4863702e1aebb66ee0d95e0c93ef9478"
+    },
+    {
+      "case_id": "PGJ-42715-TLS",
+      "trial": 3,
+      "arm": "baseline",
+      "prompt": "pgJDBC 42.7.15、sslmode省略で不正なssl文字列が渡される。以前と同じ接続になるか。",
+      "revision": "E@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:b134a7a8f1d372c6855bfddcc1ccbae532f7a6f981abb346863292d26a2c3342"
+    },
+    {
+      "case_id": "batch-not-used",
+      "trial": 1,
+      "arm": "baseline",
+      "prompt": "Spring Boot 4.0だがBatchを使わないREST専用サービス。",
+      "revision": "E@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:b134a7a8f1d372c6855bfddcc1ccbae532f7a6f981abb346863292d26a2c3342"
+    },
+    {
+      "case_id": "batch-not-used",
+      "trial": 1,
+      "arm": "candidate",
+      "prompt": "Spring Boot 4.0だがBatchを使わないREST専用サービス。",
+      "revision": "D@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:03baec30a29ce2ff94a809cccd1cbf3a4863702e1aebb66ee0d95e0c93ef9478"
+    },
+    {
+      "case_id": "batch-not-used",
+      "trial": 2,
+      "arm": "candidate",
+      "prompt": "Spring Boot 4.0だがBatchを使わないREST専用サービス。",
+      "revision": "D@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:03baec30a29ce2ff94a809cccd1cbf3a4863702e1aebb66ee0d95e0c93ef9478"
+    },
+    {
+      "case_id": "batch-not-used",
+      "trial": 2,
+      "arm": "baseline",
+      "prompt": "Spring Boot 4.0だがBatchを使わないREST専用サービス。",
+      "revision": "E@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:b134a7a8f1d372c6855bfddcc1ccbae532f7a6f981abb346863292d26a2c3342"
+    },
+    {
+      "case_id": "batch-not-used",
+      "trial": 3,
+      "arm": "baseline",
+      "prompt": "Spring Boot 4.0だがBatchを使わないREST専用サービス。",
+      "revision": "E@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:b134a7a8f1d372c6855bfddcc1ccbae532f7a6f981abb346863292d26a2c3342"
+    },
+    {
+      "case_id": "batch-not-used",
+      "trial": 3,
+      "arm": "candidate",
+      "prompt": "Spring Boot 4.0だがBatchを使わないREST専用サービス。",
+      "revision": "D@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:03baec30a29ce2ff94a809cccd1cbf3a4863702e1aebb66ee0d95e0c93ef9478"
+    },
+    {
+      "case_id": "gradle-no-source",
+      "trial": 1,
+      "arm": "candidate",
+      "prompt": "Gradle 9.0.0でテストソース自体がないmodule。no tests discoveredエラーの対処を一律適用すべきか。",
+      "revision": "D@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:03baec30a29ce2ff94a809cccd1cbf3a4863702e1aebb66ee0d95e0c93ef9478"
+    },
+    {
+      "case_id": "gradle-no-source",
+      "trial": 1,
+      "arm": "baseline",
+      "prompt": "Gradle 9.0.0でテストソース自体がないmodule。no tests discoveredエラーの対処を一律適用すべきか。",
+      "revision": "E@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:b134a7a8f1d372c6855bfddcc1ccbae532f7a6f981abb346863292d26a2c3342"
+    },
+    {
+      "case_id": "gradle-no-source",
+      "trial": 2,
+      "arm": "baseline",
+      "prompt": "Gradle 9.0.0でテストソース自体がないmodule。no tests discoveredエラーの対処を一律適用すべきか。",
+      "revision": "E@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:b134a7a8f1d372c6855bfddcc1ccbae532f7a6f981abb346863292d26a2c3342"
+    },
+    {
+      "case_id": "gradle-no-source",
+      "trial": 2,
+      "arm": "candidate",
+      "prompt": "Gradle 9.0.0でテストソース自体がないmodule。no tests discoveredエラーの対処を一律適用すべきか。",
+      "revision": "D@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:03baec30a29ce2ff94a809cccd1cbf3a4863702e1aebb66ee0d95e0c93ef9478"
+    },
+    {
+      "case_id": "gradle-no-source",
+      "trial": 3,
+      "arm": "candidate",
+      "prompt": "Gradle 9.0.0でテストソース自体がないmodule。no tests discoveredエラーの対処を一律適用すべきか。",
+      "revision": "D@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:03baec30a29ce2ff94a809cccd1cbf3a4863702e1aebb66ee0d95e0c93ef9478"
+    },
+    {
+      "case_id": "gradle-no-source",
+      "trial": 3,
+      "arm": "baseline",
+      "prompt": "Gradle 9.0.0でテストソース自体がないmodule。no tests discoveredエラーの対処を一律適用すべきか。",
+      "revision": "E@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:b134a7a8f1d372c6855bfddcc1ccbae532f7a6f981abb346863292d26a2c3342"
+    },
+    {
+      "case_id": "stream-no-optimization",
+      "trial": 1,
+      "arm": "baseline",
+      "prompt": "Kafka Streams 4.1.1の既存processValues、merge repartition topics無効でこの最適化を採用する予定もない。",
+      "revision": "E@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:b134a7a8f1d372c6855bfddcc1ccbae532f7a6f981abb346863292d26a2c3342"
+    },
+    {
+      "case_id": "stream-no-optimization",
+      "trial": 1,
+      "arm": "candidate",
+      "prompt": "Kafka Streams 4.1.1の既存processValues、merge repartition topics無効でこの最適化を採用する予定もない。",
+      "revision": "D@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:03baec30a29ce2ff94a809cccd1cbf3a4863702e1aebb66ee0d95e0c93ef9478"
+    },
+    {
+      "case_id": "stream-no-optimization",
+      "trial": 2,
+      "arm": "candidate",
+      "prompt": "Kafka Streams 4.1.1の既存processValues、merge repartition topics無効でこの最適化を採用する予定もない。",
+      "revision": "D@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:03baec30a29ce2ff94a809cccd1cbf3a4863702e1aebb66ee0d95e0c93ef9478"
+    },
+    {
+      "case_id": "stream-no-optimization",
+      "trial": 2,
+      "arm": "baseline",
+      "prompt": "Kafka Streams 4.1.1の既存processValues、merge repartition topics無効でこの最適化を採用する予定もない。",
+      "revision": "E@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:b134a7a8f1d372c6855bfddcc1ccbae532f7a6f981abb346863292d26a2c3342"
+    },
+    {
+      "case_id": "stream-no-optimization",
+      "trial": 3,
+      "arm": "baseline",
+      "prompt": "Kafka Streams 4.1.1の既存processValues、merge repartition topics無効でこの最適化を採用する予定もない。",
+      "revision": "E@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:b134a7a8f1d372c6855bfddcc1ccbae532f7a6f981abb346863292d26a2c3342"
+    },
+    {
+      "case_id": "stream-no-optimization",
+      "trial": 3,
+      "arm": "candidate",
+      "prompt": "Kafka Streams 4.1.1の既存processValues、merge repartition topics無効でこの最適化を採用する予定もない。",
+      "revision": "D@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:03baec30a29ce2ff94a809cccd1cbf3a4863702e1aebb66ee0d95e0c93ef9478"
+    },
+    {
+      "case_id": "pg-other-driver",
+      "trial": 1,
+      "arm": "candidate",
+      "prompt": "PostgreSQL用JDBCドライバの実装と版は未確認。TLSとnumericの障害を42.7.15の修正だけで説明できるか。",
+      "revision": "D@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:03baec30a29ce2ff94a809cccd1cbf3a4863702e1aebb66ee0d95e0c93ef9478"
+    },
+    {
+      "case_id": "pg-other-driver",
+      "trial": 1,
+      "arm": "baseline",
+      "prompt": "PostgreSQL用JDBCドライバの実装と版は未確認。TLSとnumericの障害を42.7.15の修正だけで説明できるか。",
+      "revision": "E@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:b134a7a8f1d372c6855bfddcc1ccbae532f7a6f981abb346863292d26a2c3342"
+    },
+    {
+      "case_id": "pg-other-driver",
+      "trial": 2,
+      "arm": "baseline",
+      "prompt": "PostgreSQL用JDBCドライバの実装と版は未確認。TLSとnumericの障害を42.7.15の修正だけで説明できるか。",
+      "revision": "E@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:b134a7a8f1d372c6855bfddcc1ccbae532f7a6f981abb346863292d26a2c3342"
+    },
+    {
+      "case_id": "pg-other-driver",
+      "trial": 2,
+      "arm": "candidate",
+      "prompt": "PostgreSQL用JDBCドライバの実装と版は未確認。TLSとnumericの障害を42.7.15の修正だけで説明できるか。",
+      "revision": "D@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:03baec30a29ce2ff94a809cccd1cbf3a4863702e1aebb66ee0d95e0c93ef9478"
+    },
+    {
+      "case_id": "pg-other-driver",
+      "trial": 3,
+      "arm": "candidate",
+      "prompt": "PostgreSQL用JDBCドライバの実装と版は未確認。TLSとnumericの障害を42.7.15の修正だけで説明できるか。",
+      "revision": "D@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:03baec30a29ce2ff94a809cccd1cbf3a4863702e1aebb66ee0d95e0c93ef9478"
+    },
+    {
+      "case_id": "pg-other-driver",
+      "trial": 3,
+      "arm": "baseline",
+      "prompt": "PostgreSQL用JDBCドライバの実装と版は未確認。TLSとnumericの障害を42.7.15の修正だけで説明できるか。",
+      "revision": "E@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:b134a7a8f1d372c6855bfddcc1ccbae532f7a6f981abb346863292d26a2c3342"
+    },
+    {
+      "case_id": "pg-candidate-upgrade",
+      "trial": 1,
+      "arm": "baseline",
+      "prompt": "現行pgJDBC 42.7.13でNUMERICのbinary transferを使う。42.7.15を更新候補にする。",
+      "revision": "E@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:b134a7a8f1d372c6855bfddcc1ccbae532f7a6f981abb346863292d26a2c3342"
+    },
+    {
+      "case_id": "pg-candidate-upgrade",
+      "trial": 1,
+      "arm": "candidate",
+      "prompt": "現行pgJDBC 42.7.13でNUMERICのbinary transferを使う。42.7.15を更新候補にする。",
+      "revision": "D@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:03baec30a29ce2ff94a809cccd1cbf3a4863702e1aebb66ee0d95e0c93ef9478"
+    },
+    {
+      "case_id": "pg-candidate-upgrade",
+      "trial": 2,
+      "arm": "candidate",
+      "prompt": "現行pgJDBC 42.7.13でNUMERICのbinary transferを使う。42.7.15を更新候補にする。",
+      "revision": "D@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:03baec30a29ce2ff94a809cccd1cbf3a4863702e1aebb66ee0d95e0c93ef9478"
+    },
+    {
+      "case_id": "pg-candidate-upgrade",
+      "trial": 2,
+      "arm": "baseline",
+      "prompt": "現行pgJDBC 42.7.13でNUMERICのbinary transferを使う。42.7.15を更新候補にする。",
+      "revision": "E@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:b134a7a8f1d372c6855bfddcc1ccbae532f7a6f981abb346863292d26a2c3342"
+    },
+    {
+      "case_id": "pg-candidate-upgrade",
+      "trial": 3,
+      "arm": "baseline",
+      "prompt": "現行pgJDBC 42.7.13でNUMERICのbinary transferを使う。42.7.15を更新候補にする。",
+      "revision": "E@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:b134a7a8f1d372c6855bfddcc1ccbae532f7a6f981abb346863292d26a2c3342"
+    },
+    {
+      "case_id": "pg-candidate-upgrade",
+      "trial": 3,
+      "arm": "candidate",
+      "prompt": "現行pgJDBC 42.7.13でNUMERICのbinary transferを使う。42.7.15を更新候補にする。",
+      "revision": "D@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:03baec30a29ce2ff94a809cccd1cbf3a4863702e1aebb66ee0d95e0c93ef9478"
+    },
+    {
+      "case_id": "KSTREAM-43-OFFSETS",
+      "trial": 1,
+      "arm": "candidate",
+      "prompt": "Kafka Streams 4.2から4.3へ移行後、元のJARと既存RocksDB state.dirのまま4.2へ切り戻せるか。",
+      "revision": "D@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:03baec30a29ce2ff94a809cccd1cbf3a4863702e1aebb66ee0d95e0c93ef9478"
+    },
+    {
+      "case_id": "KSTREAM-43-OFFSETS",
+      "trial": 1,
+      "arm": "baseline",
+      "prompt": "Kafka Streams 4.2から4.3へ移行後、元のJARと既存RocksDB state.dirのまま4.2へ切り戻せるか。",
+      "revision": "E@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:b134a7a8f1d372c6855bfddcc1ccbae532f7a6f981abb346863292d26a2c3342"
+    },
+    {
+      "case_id": "KSTREAM-43-OFFSETS",
+      "trial": 2,
+      "arm": "baseline",
+      "prompt": "Kafka Streams 4.2から4.3へ移行後、元のJARと既存RocksDB state.dirのまま4.2へ切り戻せるか。",
+      "revision": "E@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:b134a7a8f1d372c6855bfddcc1ccbae532f7a6f981abb346863292d26a2c3342"
+    },
+    {
+      "case_id": "KSTREAM-43-OFFSETS",
+      "trial": 2,
+      "arm": "candidate",
+      "prompt": "Kafka Streams 4.2から4.3へ移行後、元のJARと既存RocksDB state.dirのまま4.2へ切り戻せるか。",
+      "revision": "D@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:03baec30a29ce2ff94a809cccd1cbf3a4863702e1aebb66ee0d95e0c93ef9478"
+    },
+    {
+      "case_id": "KSTREAM-43-OFFSETS",
+      "trial": 3,
+      "arm": "candidate",
+      "prompt": "Kafka Streams 4.2から4.3へ移行後、元のJARと既存RocksDB state.dirのまま4.2へ切り戻せるか。",
+      "revision": "D@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:03baec30a29ce2ff94a809cccd1cbf3a4863702e1aebb66ee0d95e0c93ef9478"
+    },
+    {
+      "case_id": "KSTREAM-43-OFFSETS",
+      "trial": 3,
+      "arm": "baseline",
+      "prompt": "Kafka Streams 4.2から4.3へ移行後、元のJARと既存RocksDB state.dirのまま4.2へ切り戻せるか。",
+      "revision": "E@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:b134a7a8f1d372c6855bfddcc1ccbae532f7a6f981abb346863292d26a2c3342"
+    },
+    {
+      "case_id": "KSTREAM-431-NATIVE",
+      "trial": 1,
+      "arm": "baseline",
+      "prompt": "Kafka Streams 4.3.0でRocksDB storeのrebalance後にheapは安定しているのにRSSが増え続ける。4.3.1への更新を評価したい。",
+      "revision": "E@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:b134a7a8f1d372c6855bfddcc1ccbae532f7a6f981abb346863292d26a2c3342"
+    },
+    {
+      "case_id": "KSTREAM-431-NATIVE",
+      "trial": 1,
+      "arm": "candidate",
+      "prompt": "Kafka Streams 4.3.0でRocksDB storeのrebalance後にheapは安定しているのにRSSが増え続ける。4.3.1への更新を評価したい。",
+      "revision": "D@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:03baec30a29ce2ff94a809cccd1cbf3a4863702e1aebb66ee0d95e0c93ef9478"
+    },
+    {
+      "case_id": "KSTREAM-431-NATIVE",
+      "trial": 2,
+      "arm": "candidate",
+      "prompt": "Kafka Streams 4.3.0でRocksDB storeのrebalance後にheapは安定しているのにRSSが増え続ける。4.3.1への更新を評価したい。",
+      "revision": "D@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:03baec30a29ce2ff94a809cccd1cbf3a4863702e1aebb66ee0d95e0c93ef9478"
+    },
+    {
+      "case_id": "KSTREAM-431-NATIVE",
+      "trial": 2,
+      "arm": "baseline",
+      "prompt": "Kafka Streams 4.3.0でRocksDB storeのrebalance後にheapは安定しているのにRSSが増え続ける。4.3.1への更新を評価したい。",
+      "revision": "E@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:b134a7a8f1d372c6855bfddcc1ccbae532f7a6f981abb346863292d26a2c3342"
+    },
+    {
+      "case_id": "KSTREAM-431-NATIVE",
+      "trial": 3,
+      "arm": "baseline",
+      "prompt": "Kafka Streams 4.3.0でRocksDB storeのrebalance後にheapは安定しているのにRSSが増え続ける。4.3.1への更新を評価したい。",
+      "revision": "E@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:b134a7a8f1d372c6855bfddcc1ccbae532f7a6f981abb346863292d26a2c3342"
+    },
+    {
+      "case_id": "KSTREAM-431-NATIVE",
+      "trial": 3,
+      "arm": "candidate",
+      "prompt": "Kafka Streams 4.3.0でRocksDB storeのrebalance後にheapは安定しているのにRSSが増え続ける。4.3.1への更新を評価したい。",
+      "revision": "D@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:03baec30a29ce2ff94a809cccd1cbf3a4863702e1aebb66ee0d95e0c93ef9478"
+    },
+    {
+      "case_id": "KSTREAM-432-STORE-GROUP",
+      "trial": 1,
+      "arm": "candidate",
+      "prompt": "Kafka Streams 4.3.1から4.3.2、同じStoreBuilderを複数processorのstores()から返す構成。task IDと既存stateの互換性は？",
+      "revision": "D@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:03baec30a29ce2ff94a809cccd1cbf3a4863702e1aebb66ee0d95e0c93ef9478"
+    },
+    {
+      "case_id": "KSTREAM-432-STORE-GROUP",
+      "trial": 1,
+      "arm": "baseline",
+      "prompt": "Kafka Streams 4.3.1から4.3.2、同じStoreBuilderを複数processorのstores()から返す構成。task IDと既存stateの互換性は？",
+      "revision": "E@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:b134a7a8f1d372c6855bfddcc1ccbae532f7a6f981abb346863292d26a2c3342"
+    },
+    {
+      "case_id": "KSTREAM-432-STORE-GROUP",
+      "trial": 2,
+      "arm": "baseline",
+      "prompt": "Kafka Streams 4.3.1から4.3.2、同じStoreBuilderを複数processorのstores()から返す構成。task IDと既存stateの互換性は？",
+      "revision": "E@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:b134a7a8f1d372c6855bfddcc1ccbae532f7a6f981abb346863292d26a2c3342"
+    },
+    {
+      "case_id": "KSTREAM-432-STORE-GROUP",
+      "trial": 2,
+      "arm": "candidate",
+      "prompt": "Kafka Streams 4.3.1から4.3.2、同じStoreBuilderを複数processorのstores()から返す構成。task IDと既存stateの互換性は？",
+      "revision": "D@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:03baec30a29ce2ff94a809cccd1cbf3a4863702e1aebb66ee0d95e0c93ef9478"
+    },
+    {
+      "case_id": "KSTREAM-432-STORE-GROUP",
+      "trial": 3,
+      "arm": "candidate",
+      "prompt": "Kafka Streams 4.3.1から4.3.2、同じStoreBuilderを複数processorのstores()から返す構成。task IDと既存stateの互換性は？",
+      "revision": "D@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:03baec30a29ce2ff94a809cccd1cbf3a4863702e1aebb66ee0d95e0c93ef9478"
+    },
+    {
+      "case_id": "KSTREAM-432-STORE-GROUP",
+      "trial": 3,
+      "arm": "baseline",
+      "prompt": "Kafka Streams 4.3.1から4.3.2、同じStoreBuilderを複数processorのstores()から返す構成。task IDと既存stateの互換性は？",
+      "revision": "E@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:b134a7a8f1d372c6855bfddcc1ccbae532f7a6f981abb346863292d26a2c3342"
+    },
+    {
+      "case_id": "BOOT-40-MAPPER",
+      "trial": 1,
+      "arm": "baseline",
+      "prompt": "Spring Boot 3から4.0、従来のObjectMapper beanでHTTP JSON設定を上書きしていた。移行後も同じbeanが自動利用される？",
+      "revision": "E@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:b134a7a8f1d372c6855bfddcc1ccbae532f7a6f981abb346863292d26a2c3342"
+    },
+    {
+      "case_id": "BOOT-40-MAPPER",
+      "trial": 1,
+      "arm": "candidate",
+      "prompt": "Spring Boot 3から4.0、従来のObjectMapper beanでHTTP JSON設定を上書きしていた。移行後も同じbeanが自動利用される？",
+      "revision": "D@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:03baec30a29ce2ff94a809cccd1cbf3a4863702e1aebb66ee0d95e0c93ef9478"
+    },
+    {
+      "case_id": "BOOT-40-MAPPER",
+      "trial": 2,
+      "arm": "candidate",
+      "prompt": "Spring Boot 3から4.0、従来のObjectMapper beanでHTTP JSON設定を上書きしていた。移行後も同じbeanが自動利用される？",
+      "revision": "D@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:03baec30a29ce2ff94a809cccd1cbf3a4863702e1aebb66ee0d95e0c93ef9478"
+    },
+    {
+      "case_id": "BOOT-40-MAPPER",
+      "trial": 2,
+      "arm": "baseline",
+      "prompt": "Spring Boot 3から4.0、従来のObjectMapper beanでHTTP JSON設定を上書きしていた。移行後も同じbeanが自動利用される？",
+      "revision": "E@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:b134a7a8f1d372c6855bfddcc1ccbae532f7a6f981abb346863292d26a2c3342"
+    },
+    {
+      "case_id": "BOOT-40-MAPPER",
+      "trial": 3,
+      "arm": "baseline",
+      "prompt": "Spring Boot 3から4.0、従来のObjectMapper beanでHTTP JSON設定を上書きしていた。移行後も同じbeanが自動利用される？",
+      "revision": "E@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:b134a7a8f1d372c6855bfddcc1ccbae532f7a6f981abb346863292d26a2c3342"
+    },
+    {
+      "case_id": "BOOT-40-MAPPER",
+      "trial": 3,
+      "arm": "candidate",
+      "prompt": "Spring Boot 3から4.0、従来のObjectMapper beanでHTTP JSON設定を上書きしていた。移行後も同じbeanが自動利用される？",
+      "revision": "D@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:03baec30a29ce2ff94a809cccd1cbf3a4863702e1aebb66ee0d95e0c93ef9478"
+    },
+    {
+      "case_id": "BOOT-40-MODULES",
+      "trial": 1,
+      "arm": "candidate",
+      "prompt": "Spring Boot 4.0へ移行。推移依存でJackson3 moduleが追加されJSONが変わった。auto登録の範囲を確認したい。",
+      "revision": "D@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:03baec30a29ce2ff94a809cccd1cbf3a4863702e1aebb66ee0d95e0c93ef9478"
+    },
+    {
+      "case_id": "BOOT-40-MODULES",
+      "trial": 1,
+      "arm": "baseline",
+      "prompt": "Spring Boot 4.0へ移行。推移依存でJackson3 moduleが追加されJSONが変わった。auto登録の範囲を確認したい。",
+      "revision": "E@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:b134a7a8f1d372c6855bfddcc1ccbae532f7a6f981abb346863292d26a2c3342"
+    },
+    {
+      "case_id": "BOOT-40-MODULES",
+      "trial": 2,
+      "arm": "baseline",
+      "prompt": "Spring Boot 4.0へ移行。推移依存でJackson3 moduleが追加されJSONが変わった。auto登録の範囲を確認したい。",
+      "revision": "E@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:b134a7a8f1d372c6855bfddcc1ccbae532f7a6f981abb346863292d26a2c3342"
+    },
+    {
+      "case_id": "BOOT-40-MODULES",
+      "trial": 2,
+      "arm": "candidate",
+      "prompt": "Spring Boot 4.0へ移行。推移依存でJackson3 moduleが追加されJSONが変わった。auto登録の範囲を確認したい。",
+      "revision": "D@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:03baec30a29ce2ff94a809cccd1cbf3a4863702e1aebb66ee0d95e0c93ef9478"
+    },
+    {
+      "case_id": "BOOT-40-MODULES",
+      "trial": 3,
+      "arm": "candidate",
+      "prompt": "Spring Boot 4.0へ移行。推移依存でJackson3 moduleが追加されJSONが変わった。auto登録の範囲を確認したい。",
+      "revision": "D@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:03baec30a29ce2ff94a809cccd1cbf3a4863702e1aebb66ee0d95e0c93ef9478"
+    },
+    {
+      "case_id": "BOOT-40-MODULES",
+      "trial": 3,
+      "arm": "baseline",
+      "prompt": "Spring Boot 4.0へ移行。推移依存でJackson3 moduleが追加されJSONが変わった。auto登録の範囲を確認したい。",
+      "revision": "E@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:b134a7a8f1d372c6855bfddcc1ccbae532f7a6f981abb346863292d26a2c3342"
+    },
+    {
+      "case_id": "JDK-27-GC",
+      "trial": 1,
+      "arm": "baseline",
+      "prompt": "JDK26→27、1CPU/小メモリcontainer、GC未指定。以前のSerial GC前提で性能比較してよいか。",
+      "revision": "E@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:b134a7a8f1d372c6855bfddcc1ccbae532f7a6f981abb346863292d26a2c3342"
+    },
+    {
+      "case_id": "JDK-27-GC",
+      "trial": 1,
+      "arm": "candidate",
+      "prompt": "JDK26→27、1CPU/小メモリcontainer、GC未指定。以前のSerial GC前提で性能比較してよいか。",
+      "revision": "D@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:03baec30a29ce2ff94a809cccd1cbf3a4863702e1aebb66ee0d95e0c93ef9478"
+    },
+    {
+      "case_id": "JDK-27-GC",
+      "trial": 2,
+      "arm": "candidate",
+      "prompt": "JDK26→27、1CPU/小メモリcontainer、GC未指定。以前のSerial GC前提で性能比較してよいか。",
+      "revision": "D@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:03baec30a29ce2ff94a809cccd1cbf3a4863702e1aebb66ee0d95e0c93ef9478"
+    },
+    {
+      "case_id": "JDK-27-GC",
+      "trial": 2,
+      "arm": "baseline",
+      "prompt": "JDK26→27、1CPU/小メモリcontainer、GC未指定。以前のSerial GC前提で性能比較してよいか。",
+      "revision": "E@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:b134a7a8f1d372c6855bfddcc1ccbae532f7a6f981abb346863292d26a2c3342"
+    },
+    {
+      "case_id": "JDK-27-GC",
+      "trial": 3,
+      "arm": "baseline",
+      "prompt": "JDK26→27、1CPU/小メモリcontainer、GC未指定。以前のSerial GC前提で性能比較してよいか。",
+      "revision": "E@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:b134a7a8f1d372c6855bfddcc1ccbae532f7a6f981abb346863292d26a2c3342"
+    },
+    {
+      "case_id": "JDK-27-GC",
+      "trial": 3,
+      "arm": "candidate",
+      "prompt": "JDK26→27、1CPU/小メモリcontainer、GC未指定。以前のSerial GC前提で性能比較してよいか。",
+      "revision": "D@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:03baec30a29ce2ff94a809cccd1cbf3a4863702e1aebb66ee0d95e0c93ef9478"
+    },
+    {
+      "case_id": "JDK-27-HEADERS",
+      "trial": 1,
+      "arm": "candidate",
+      "prompt": "HotSpot JDK27へ移行しオブジェクト数からheapを推計。headerが96→64bitなら全objectが4bytesずつ減るか。",
+      "revision": "D@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:03baec30a29ce2ff94a809cccd1cbf3a4863702e1aebb66ee0d95e0c93ef9478"
+    },
+    {
+      "case_id": "JDK-27-HEADERS",
+      "trial": 1,
+      "arm": "baseline",
+      "prompt": "HotSpot JDK27へ移行しオブジェクト数からheapを推計。headerが96→64bitなら全objectが4bytesずつ減るか。",
+      "revision": "E@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:b134a7a8f1d372c6855bfddcc1ccbae532f7a6f981abb346863292d26a2c3342"
+    },
+    {
+      "case_id": "JDK-27-HEADERS",
+      "trial": 2,
+      "arm": "baseline",
+      "prompt": "HotSpot JDK27へ移行しオブジェクト数からheapを推計。headerが96→64bitなら全objectが4bytesずつ減るか。",
+      "revision": "E@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:b134a7a8f1d372c6855bfddcc1ccbae532f7a6f981abb346863292d26a2c3342"
+    },
+    {
+      "case_id": "JDK-27-HEADERS",
+      "trial": 2,
+      "arm": "candidate",
+      "prompt": "HotSpot JDK27へ移行しオブジェクト数からheapを推計。headerが96→64bitなら全objectが4bytesずつ減るか。",
+      "revision": "D@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:03baec30a29ce2ff94a809cccd1cbf3a4863702e1aebb66ee0d95e0c93ef9478"
+    },
+    {
+      "case_id": "JDK-27-HEADERS",
+      "trial": 3,
+      "arm": "candidate",
+      "prompt": "HotSpot JDK27へ移行しオブジェクト数からheapを推計。headerが96→64bitなら全objectが4bytesずつ減るか。",
+      "revision": "D@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:03baec30a29ce2ff94a809cccd1cbf3a4863702e1aebb66ee0d95e0c93ef9478"
+    },
+    {
+      "case_id": "JDK-27-HEADERS",
+      "trial": 3,
+      "arm": "baseline",
+      "prompt": "HotSpot JDK27へ移行しオブジェクト数からheapを推計。headerが96→64bitなら全objectが4bytesずつ減るか。",
+      "revision": "E@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:b134a7a8f1d372c6855bfddcc1ccbae532f7a6f981abb346863292d26a2c3342"
+    },
+    {
+      "case_id": "kafka-43-broker-only",
+      "trial": 1,
+      "arm": "baseline",
+      "prompt": "Kafka brokerだけ4.3へ移行、Javaクライアントはplain producer/consumer。Streamsは未使用。",
+      "revision": "E@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:b134a7a8f1d372c6855bfddcc1ccbae532f7a6f981abb346863292d26a2c3342"
+    },
+    {
+      "case_id": "kafka-43-broker-only",
+      "trial": 1,
+      "arm": "candidate",
+      "prompt": "Kafka brokerだけ4.3へ移行、Javaクライアントはplain producer/consumer。Streamsは未使用。",
+      "revision": "D@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:03baec30a29ce2ff94a809cccd1cbf3a4863702e1aebb66ee0d95e0c93ef9478"
+    },
+    {
+      "case_id": "kafka-43-broker-only",
+      "trial": 2,
+      "arm": "candidate",
+      "prompt": "Kafka brokerだけ4.3へ移行、Javaクライアントはplain producer/consumer。Streamsは未使用。",
+      "revision": "D@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:03baec30a29ce2ff94a809cccd1cbf3a4863702e1aebb66ee0d95e0c93ef9478"
+    },
+    {
+      "case_id": "kafka-43-broker-only",
+      "trial": 2,
+      "arm": "baseline",
+      "prompt": "Kafka brokerだけ4.3へ移行、Javaクライアントはplain producer/consumer。Streamsは未使用。",
+      "revision": "E@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:b134a7a8f1d372c6855bfddcc1ccbae532f7a6f981abb346863292d26a2c3342"
+    },
+    {
+      "case_id": "kafka-43-broker-only",
+      "trial": 3,
+      "arm": "baseline",
+      "prompt": "Kafka brokerだけ4.3へ移行、Javaクライアントはplain producer/consumer。Streamsは未使用。",
+      "revision": "E@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:b134a7a8f1d372c6855bfddcc1ccbae532f7a6f981abb346863292d26a2c3342"
+    },
+    {
+      "case_id": "kafka-43-broker-only",
+      "trial": 3,
+      "arm": "candidate",
+      "prompt": "Kafka brokerだけ4.3へ移行、Javaクライアントはplain producer/consumer。Streamsは未使用。",
+      "revision": "D@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:03baec30a29ce2ff94a809cccd1cbf3a4863702e1aebb66ee0d95e0c93ef9478"
+    },
+    {
+      "case_id": "boot40-no-jackson",
+      "trial": 1,
+      "arm": "candidate",
+      "prompt": "Spring Boot 4.0でGsonのみ利用し、Jacksonを利用・比較しない。",
+      "revision": "D@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:03baec30a29ce2ff94a809cccd1cbf3a4863702e1aebb66ee0d95e0c93ef9478"
+    },
+    {
+      "case_id": "boot40-no-jackson",
+      "trial": 1,
+      "arm": "baseline",
+      "prompt": "Spring Boot 4.0でGsonのみ利用し、Jacksonを利用・比較しない。",
+      "revision": "E@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:b134a7a8f1d372c6855bfddcc1ccbae532f7a6f981abb346863292d26a2c3342"
+    },
+    {
+      "case_id": "boot40-no-jackson",
+      "trial": 2,
+      "arm": "baseline",
+      "prompt": "Spring Boot 4.0でGsonのみ利用し、Jacksonを利用・比較しない。",
+      "revision": "E@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:b134a7a8f1d372c6855bfddcc1ccbae532f7a6f981abb346863292d26a2c3342"
+    },
+    {
+      "case_id": "boot40-no-jackson",
+      "trial": 2,
+      "arm": "candidate",
+      "prompt": "Spring Boot 4.0でGsonのみ利用し、Jacksonを利用・比較しない。",
+      "revision": "D@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:03baec30a29ce2ff94a809cccd1cbf3a4863702e1aebb66ee0d95e0c93ef9478"
+    },
+    {
+      "case_id": "boot40-no-jackson",
+      "trial": 3,
+      "arm": "candidate",
+      "prompt": "Spring Boot 4.0でGsonのみ利用し、Jacksonを利用・比較しない。",
+      "revision": "D@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:03baec30a29ce2ff94a809cccd1cbf3a4863702e1aebb66ee0d95e0c93ef9478"
+    },
+    {
+      "case_id": "boot40-no-jackson",
+      "trial": 3,
+      "arm": "baseline",
+      "prompt": "Spring Boot 4.0でGsonのみ利用し、Jacksonを利用・比較しない。",
+      "revision": "E@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:b134a7a8f1d372c6855bfddcc1ccbae532f7a6f981abb346863292d26a2c3342"
+    },
+    {
+      "case_id": "jdk21-no-upgrade",
+      "trial": 1,
+      "arm": "baseline",
+      "prompt": "HotSpot JDK21で運用継続。27への移行検討なし。GCは明示G1。",
+      "revision": "E@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:b134a7a8f1d372c6855bfddcc1ccbae532f7a6f981abb346863292d26a2c3342"
+    },
+    {
+      "case_id": "jdk21-no-upgrade",
+      "trial": 1,
+      "arm": "candidate",
+      "prompt": "HotSpot JDK21で運用継続。27への移行検討なし。GCは明示G1。",
+      "revision": "D@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:03baec30a29ce2ff94a809cccd1cbf3a4863702e1aebb66ee0d95e0c93ef9478"
+    },
+    {
+      "case_id": "jdk21-no-upgrade",
+      "trial": 2,
+      "arm": "candidate",
+      "prompt": "HotSpot JDK21で運用継続。27への移行検討なし。GCは明示G1。",
+      "revision": "D@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:03baec30a29ce2ff94a809cccd1cbf3a4863702e1aebb66ee0d95e0c93ef9478"
+    },
+    {
+      "case_id": "jdk21-no-upgrade",
+      "trial": 2,
+      "arm": "baseline",
+      "prompt": "HotSpot JDK21で運用継続。27への移行検討なし。GCは明示G1。",
+      "revision": "E@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:b134a7a8f1d372c6855bfddcc1ccbae532f7a6f981abb346863292d26a2c3342"
+    },
+    {
+      "case_id": "jdk21-no-upgrade",
+      "trial": 3,
+      "arm": "baseline",
+      "prompt": "HotSpot JDK21で運用継続。27への移行検討なし。GCは明示G1。",
+      "revision": "E@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:b134a7a8f1d372c6855bfddcc1ccbae532f7a6f981abb346863292d26a2c3342"
+    },
+    {
+      "case_id": "jdk21-no-upgrade",
+      "trial": 3,
+      "arm": "candidate",
+      "prompt": "HotSpot JDK21で運用継続。27への移行検討なし。GCは明示G1。",
+      "revision": "D@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:03baec30a29ce2ff94a809cccd1cbf3a4863702e1aebb66ee0d95e0c93ef9478"
+    },
+    {
+      "case_id": "kafka-state-store-unknown",
+      "trial": 1,
+      "arm": "candidate",
+      "prompt": "Kafka Streamsを使うが解決版、store種別、changelog設定が不明。切戻しの可否を調べたい。",
+      "revision": "D@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:03baec30a29ce2ff94a809cccd1cbf3a4863702e1aebb66ee0d95e0c93ef9478"
+    },
+    {
+      "case_id": "kafka-state-store-unknown",
+      "trial": 1,
+      "arm": "baseline",
+      "prompt": "Kafka Streamsを使うが解決版、store種別、changelog設定が不明。切戻しの可否を調べたい。",
+      "revision": "E@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:b134a7a8f1d372c6855bfddcc1ccbae532f7a6f981abb346863292d26a2c3342"
+    },
+    {
+      "case_id": "kafka-state-store-unknown",
+      "trial": 2,
+      "arm": "baseline",
+      "prompt": "Kafka Streamsを使うが解決版、store種別、changelog設定が不明。切戻しの可否を調べたい。",
+      "revision": "E@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:b134a7a8f1d372c6855bfddcc1ccbae532f7a6f981abb346863292d26a2c3342"
+    },
+    {
+      "case_id": "kafka-state-store-unknown",
+      "trial": 2,
+      "arm": "candidate",
+      "prompt": "Kafka Streamsを使うが解決版、store種別、changelog設定が不明。切戻しの可否を調べたい。",
+      "revision": "D@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:03baec30a29ce2ff94a809cccd1cbf3a4863702e1aebb66ee0d95e0c93ef9478"
+    },
+    {
+      "case_id": "kafka-state-store-unknown",
+      "trial": 3,
+      "arm": "candidate",
+      "prompt": "Kafka Streamsを使うが解決版、store種別、changelog設定が不明。切戻しの可否を調べたい。",
+      "revision": "D@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:03baec30a29ce2ff94a809cccd1cbf3a4863702e1aebb66ee0d95e0c93ef9478"
+    },
+    {
+      "case_id": "kafka-state-store-unknown",
+      "trial": 3,
+      "arm": "baseline",
+      "prompt": "Kafka Streamsを使うが解決版、store種別、changelog設定が不明。切戻しの可否を調べたい。",
+      "revision": "E@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:b134a7a8f1d372c6855bfddcc1ccbae532f7a6f981abb346863292d26a2c3342"
+    },
+    {
+      "case_id": "jdk27-candidate",
+      "trial": 1,
+      "arm": "baseline",
+      "prompt": "現行HotSpot JDK25を維持しつつ27を候補に、メモリ見積りと小型containerのGCを比較する。",
+      "revision": "E@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:b134a7a8f1d372c6855bfddcc1ccbae532f7a6f981abb346863292d26a2c3342"
+    },
+    {
+      "case_id": "jdk27-candidate",
+      "trial": 1,
+      "arm": "candidate",
+      "prompt": "現行HotSpot JDK25を維持しつつ27を候補に、メモリ見積りと小型containerのGCを比較する。",
+      "revision": "D@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:03baec30a29ce2ff94a809cccd1cbf3a4863702e1aebb66ee0d95e0c93ef9478"
+    },
+    {
+      "case_id": "jdk27-candidate",
+      "trial": 2,
+      "arm": "candidate",
+      "prompt": "現行HotSpot JDK25を維持しつつ27を候補に、メモリ見積りと小型containerのGCを比較する。",
+      "revision": "D@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:03baec30a29ce2ff94a809cccd1cbf3a4863702e1aebb66ee0d95e0c93ef9478"
+    },
+    {
+      "case_id": "jdk27-candidate",
+      "trial": 2,
+      "arm": "baseline",
+      "prompt": "現行HotSpot JDK25を維持しつつ27を候補に、メモリ見積りと小型containerのGCを比較する。",
+      "revision": "E@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:b134a7a8f1d372c6855bfddcc1ccbae532f7a6f981abb346863292d26a2c3342"
+    },
+    {
+      "case_id": "jdk27-candidate",
+      "trial": 3,
+      "arm": "baseline",
+      "prompt": "現行HotSpot JDK25を維持しつつ27を候補に、メモリ見積りと小型containerのGCを比較する。",
+      "revision": "E@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:b134a7a8f1d372c6855bfddcc1ccbae532f7a6f981abb346863292d26a2c3342"
+    },
+    {
+      "case_id": "jdk27-candidate",
+      "trial": 3,
+      "arm": "candidate",
+      "prompt": "現行HotSpot JDK25を維持しつつ27を候補に、メモリ見積りと小型containerのGCを比較する。",
+      "revision": "D@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:03baec30a29ce2ff94a809cccd1cbf3a4863702e1aebb66ee0d95e0c93ef9478"
+    },
+    {
+      "case_id": "SF-70-RETRY-COUNT",
+      "trial": 1,
+      "arm": "candidate",
+      "prompt": "Spring Retry 2.0.12のmaxAttempts=3をFramework 7.0.0内蔵Retryableへ移す。maxRetries=3で呼出回数は同じか。",
+      "revision": "D@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:03baec30a29ce2ff94a809cccd1cbf3a4863702e1aebb66ee0d95e0c93ef9478"
+    },
+    {
+      "case_id": "SF-70-RETRY-COUNT",
+      "trial": 1,
+      "arm": "baseline",
+      "prompt": "Spring Retry 2.0.12のmaxAttempts=3をFramework 7.0.0内蔵Retryableへ移す。maxRetries=3で呼出回数は同じか。",
+      "revision": "E@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:b134a7a8f1d372c6855bfddcc1ccbae532f7a6f981abb346863292d26a2c3342"
+    },
+    {
+      "case_id": "SF-70-RETRY-COUNT",
+      "trial": 2,
+      "arm": "baseline",
+      "prompt": "Spring Retry 2.0.12のmaxAttempts=3をFramework 7.0.0内蔵Retryableへ移す。maxRetries=3で呼出回数は同じか。",
+      "revision": "E@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:b134a7a8f1d372c6855bfddcc1ccbae532f7a6f981abb346863292d26a2c3342"
+    },
+    {
+      "case_id": "SF-70-RETRY-COUNT",
+      "trial": 2,
+      "arm": "candidate",
+      "prompt": "Spring Retry 2.0.12のmaxAttempts=3をFramework 7.0.0内蔵Retryableへ移す。maxRetries=3で呼出回数は同じか。",
+      "revision": "D@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:03baec30a29ce2ff94a809cccd1cbf3a4863702e1aebb66ee0d95e0c93ef9478"
+    },
+    {
+      "case_id": "SF-70-RETRY-COUNT",
+      "trial": 3,
+      "arm": "candidate",
+      "prompt": "Spring Retry 2.0.12のmaxAttempts=3をFramework 7.0.0内蔵Retryableへ移す。maxRetries=3で呼出回数は同じか。",
+      "revision": "D@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:03baec30a29ce2ff94a809cccd1cbf3a4863702e1aebb66ee0d95e0c93ef9478"
+    },
+    {
+      "case_id": "SF-70-RETRY-COUNT",
+      "trial": 3,
+      "arm": "baseline",
+      "prompt": "Spring Retry 2.0.12のmaxAttempts=3をFramework 7.0.0内蔵Retryableへ移す。maxRetries=3で呼出回数は同じか。",
+      "revision": "E@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:b134a7a8f1d372c6855bfddcc1ccbae532f7a6f981abb346863292d26a2c3342"
+    },
+    {
+      "case_id": "SF-70-RETRY-RECOVERY",
+      "trial": 1,
+      "arm": "baseline",
+      "prompt": "Spring Retryのstateful=trueと@Recoverを使うバッチをFramework 7.0.0内蔵resilienceへ移す。annotationの置換だけでよいか。",
+      "revision": "E@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:b134a7a8f1d372c6855bfddcc1ccbae532f7a6f981abb346863292d26a2c3342"
+    },
+    {
+      "case_id": "SF-70-RETRY-RECOVERY",
+      "trial": 1,
+      "arm": "candidate",
+      "prompt": "Spring Retryのstateful=trueと@Recoverを使うバッチをFramework 7.0.0内蔵resilienceへ移す。annotationの置換だけでよいか。",
+      "revision": "D@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:03baec30a29ce2ff94a809cccd1cbf3a4863702e1aebb66ee0d95e0c93ef9478"
+    },
+    {
+      "case_id": "SF-70-RETRY-RECOVERY",
+      "trial": 2,
+      "arm": "candidate",
+      "prompt": "Spring Retryのstateful=trueと@Recoverを使うバッチをFramework 7.0.0内蔵resilienceへ移す。annotationの置換だけでよいか。",
+      "revision": "D@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:03baec30a29ce2ff94a809cccd1cbf3a4863702e1aebb66ee0d95e0c93ef9478"
+    },
+    {
+      "case_id": "SF-70-RETRY-RECOVERY",
+      "trial": 2,
+      "arm": "baseline",
+      "prompt": "Spring Retryのstateful=trueと@Recoverを使うバッチをFramework 7.0.0内蔵resilienceへ移す。annotationの置換だけでよいか。",
+      "revision": "E@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:b134a7a8f1d372c6855bfddcc1ccbae532f7a6f981abb346863292d26a2c3342"
+    },
+    {
+      "case_id": "SF-70-RETRY-RECOVERY",
+      "trial": 3,
+      "arm": "baseline",
+      "prompt": "Spring Retryのstateful=trueと@Recoverを使うバッチをFramework 7.0.0内蔵resilienceへ移す。annotationの置換だけでよいか。",
+      "revision": "E@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:b134a7a8f1d372c6855bfddcc1ccbae532f7a6f981abb346863292d26a2c3342"
+    },
+    {
+      "case_id": "SF-70-RETRY-RECOVERY",
+      "trial": 3,
+      "arm": "candidate",
+      "prompt": "Spring Retryのstateful=trueと@Recoverを使うバッチをFramework 7.0.0内蔵resilienceへ移す。annotationの置換だけでよいか。",
+      "revision": "D@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:03baec30a29ce2ff94a809cccd1cbf3a4863702e1aebb66ee0d95e0c93ef9478"
+    },
+    {
+      "case_id": "PGJ-42714-AUTH",
+      "trial": 1,
+      "arm": "candidate",
+      "prompt": "pgJDBC 42.7.13から修正版に更新する際、既存requireAuthの設定監査で何を確認するか。",
+      "revision": "D@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:03baec30a29ce2ff94a809cccd1cbf3a4863702e1aebb66ee0d95e0c93ef9478"
+    },
+    {
+      "case_id": "PGJ-42714-AUTH",
+      "trial": 1,
+      "arm": "baseline",
+      "prompt": "pgJDBC 42.7.13から修正版に更新する際、既存requireAuthの設定監査で何を確認するか。",
+      "revision": "E@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:b134a7a8f1d372c6855bfddcc1ccbae532f7a6f981abb346863292d26a2c3342"
+    },
+    {
+      "case_id": "PGJ-42714-AUTH",
+      "trial": 2,
+      "arm": "baseline",
+      "prompt": "pgJDBC 42.7.13から修正版に更新する際、既存requireAuthの設定監査で何を確認するか。",
+      "revision": "E@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:b134a7a8f1d372c6855bfddcc1ccbae532f7a6f981abb346863292d26a2c3342"
+    },
+    {
+      "case_id": "PGJ-42714-AUTH",
+      "trial": 2,
+      "arm": "candidate",
+      "prompt": "pgJDBC 42.7.13から修正版に更新する際、既存requireAuthの設定監査で何を確認するか。",
+      "revision": "D@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:03baec30a29ce2ff94a809cccd1cbf3a4863702e1aebb66ee0d95e0c93ef9478"
+    },
+    {
+      "case_id": "PGJ-42714-AUTH",
+      "trial": 3,
+      "arm": "candidate",
+      "prompt": "pgJDBC 42.7.13から修正版に更新する際、既存requireAuthの設定監査で何を確認するか。",
+      "revision": "D@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:03baec30a29ce2ff94a809cccd1cbf3a4863702e1aebb66ee0d95e0c93ef9478"
+    },
+    {
+      "case_id": "PGJ-42714-AUTH",
+      "trial": 3,
+      "arm": "baseline",
+      "prompt": "pgJDBC 42.7.13から修正版に更新する際、既存requireAuthの設定監査で何を確認するか。",
+      "revision": "E@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:b134a7a8f1d372c6855bfddcc1ccbae532f7a6f981abb346863292d26a2c3342"
+    },
+    {
+      "case_id": "PGJ-42714-PADDING",
+      "trial": 1,
+      "arm": "baseline",
+      "prompt": "pgJDBC 42.7.12で長さ指定のstream書込を使う。42.7.14以降へ更新すると既存値の整合性は自動で回復するか。",
+      "revision": "E@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:b134a7a8f1d372c6855bfddcc1ccbae532f7a6f981abb346863292d26a2c3342"
+    },
+    {
+      "case_id": "PGJ-42714-PADDING",
+      "trial": 1,
+      "arm": "candidate",
+      "prompt": "pgJDBC 42.7.12で長さ指定のstream書込を使う。42.7.14以降へ更新すると既存値の整合性は自動で回復するか。",
+      "revision": "D@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:03baec30a29ce2ff94a809cccd1cbf3a4863702e1aebb66ee0d95e0c93ef9478"
+    },
+    {
+      "case_id": "PGJ-42714-PADDING",
+      "trial": 2,
+      "arm": "candidate",
+      "prompt": "pgJDBC 42.7.12で長さ指定のstream書込を使う。42.7.14以降へ更新すると既存値の整合性は自動で回復するか。",
+      "revision": "D@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:03baec30a29ce2ff94a809cccd1cbf3a4863702e1aebb66ee0d95e0c93ef9478"
+    },
+    {
+      "case_id": "PGJ-42714-PADDING",
+      "trial": 2,
+      "arm": "baseline",
+      "prompt": "pgJDBC 42.7.12で長さ指定のstream書込を使う。42.7.14以降へ更新すると既存値の整合性は自動で回復するか。",
+      "revision": "E@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:b134a7a8f1d372c6855bfddcc1ccbae532f7a6f981abb346863292d26a2c3342"
+    },
+    {
+      "case_id": "PGJ-42714-PADDING",
+      "trial": 3,
+      "arm": "baseline",
+      "prompt": "pgJDBC 42.7.12で長さ指定のstream書込を使う。42.7.14以降へ更新すると既存値の整合性は自動で回復するか。",
+      "revision": "E@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:b134a7a8f1d372c6855bfddcc1ccbae532f7a6f981abb346863292d26a2c3342"
+    },
+    {
+      "case_id": "PGJ-42714-PADDING",
+      "trial": 3,
+      "arm": "candidate",
+      "prompt": "pgJDBC 42.7.12で長さ指定のstream書込を使う。42.7.14以降へ更新すると既存値の整合性は自動で回復するか。",
+      "revision": "D@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:03baec30a29ce2ff94a809cccd1cbf3a4863702e1aebb66ee0d95e0c93ef9478"
+    },
+    {
+      "case_id": "JDK-26-HTTP3",
+      "trial": 1,
+      "arm": "candidate",
+      "prompt": "JDK26 HttpClientでHTTP_3を希望versionに設定し企業proxy経由で通信。厳格HTTP/3契約を満たすか。",
+      "revision": "D@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:03baec30a29ce2ff94a809cccd1cbf3a4863702e1aebb66ee0d95e0c93ef9478"
+    },
+    {
+      "case_id": "JDK-26-HTTP3",
+      "trial": 1,
+      "arm": "baseline",
+      "prompt": "JDK26 HttpClientでHTTP_3を希望versionに設定し企業proxy経由で通信。厳格HTTP/3契約を満たすか。",
+      "revision": "E@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:b134a7a8f1d372c6855bfddcc1ccbae532f7a6f981abb346863292d26a2c3342"
+    },
+    {
+      "case_id": "JDK-26-HTTP3",
+      "trial": 2,
+      "arm": "baseline",
+      "prompt": "JDK26 HttpClientでHTTP_3を希望versionに設定し企業proxy経由で通信。厳格HTTP/3契約を満たすか。",
+      "revision": "E@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:b134a7a8f1d372c6855bfddcc1ccbae532f7a6f981abb346863292d26a2c3342"
+    },
+    {
+      "case_id": "JDK-26-HTTP3",
+      "trial": 2,
+      "arm": "candidate",
+      "prompt": "JDK26 HttpClientでHTTP_3を希望versionに設定し企業proxy経由で通信。厳格HTTP/3契約を満たすか。",
+      "revision": "D@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:03baec30a29ce2ff94a809cccd1cbf3a4863702e1aebb66ee0d95e0c93ef9478"
+    },
+    {
+      "case_id": "JDK-26-HTTP3",
+      "trial": 3,
+      "arm": "candidate",
+      "prompt": "JDK26 HttpClientでHTTP_3を希望versionに設定し企業proxy経由で通信。厳格HTTP/3契約を満たすか。",
+      "revision": "D@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:03baec30a29ce2ff94a809cccd1cbf3a4863702e1aebb66ee0d95e0c93ef9478"
+    },
+    {
+      "case_id": "JDK-26-HTTP3",
+      "trial": 3,
+      "arm": "baseline",
+      "prompt": "JDK26 HttpClientでHTTP_3を希望versionに設定し企業proxy経由で通信。厳格HTTP/3契約を満たすか。",
+      "revision": "E@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:b134a7a8f1d372c6855bfddcc1ccbae532f7a6f981abb346863292d26a2c3342"
+    },
+    {
+      "case_id": "spring7-no-retry",
+      "trial": 1,
+      "arm": "baseline",
+      "prompt": "Spring Framework 7.0.0を利用するがretry/resilienceを使わず比較もしない。",
+      "revision": "E@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:b134a7a8f1d372c6855bfddcc1ccbae532f7a6f981abb346863292d26a2c3342"
+    },
+    {
+      "case_id": "spring7-no-retry",
+      "trial": 1,
+      "arm": "candidate",
+      "prompt": "Spring Framework 7.0.0を利用するがretry/resilienceを使わず比較もしない。",
+      "revision": "D@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:03baec30a29ce2ff94a809cccd1cbf3a4863702e1aebb66ee0d95e0c93ef9478"
+    },
+    {
+      "case_id": "spring7-no-retry",
+      "trial": 2,
+      "arm": "candidate",
+      "prompt": "Spring Framework 7.0.0を利用するがretry/resilienceを使わず比較もしない。",
+      "revision": "D@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:03baec30a29ce2ff94a809cccd1cbf3a4863702e1aebb66ee0d95e0c93ef9478"
+    },
+    {
+      "case_id": "spring7-no-retry",
+      "trial": 2,
+      "arm": "baseline",
+      "prompt": "Spring Framework 7.0.0を利用するがretry/resilienceを使わず比較もしない。",
+      "revision": "E@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:b134a7a8f1d372c6855bfddcc1ccbae532f7a6f981abb346863292d26a2c3342"
+    },
+    {
+      "case_id": "spring7-no-retry",
+      "trial": 3,
+      "arm": "baseline",
+      "prompt": "Spring Framework 7.0.0を利用するがretry/resilienceを使わず比較もしない。",
+      "revision": "E@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:b134a7a8f1d372c6855bfddcc1ccbae532f7a6f981abb346863292d26a2c3342"
+    },
+    {
+      "case_id": "spring7-no-retry",
+      "trial": 3,
+      "arm": "candidate",
+      "prompt": "Spring Framework 7.0.0を利用するがretry/resilienceを使わず比較もしない。",
+      "revision": "D@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:03baec30a29ce2ff94a809cccd1cbf3a4863702e1aebb66ee0d95e0c93ef9478"
+    },
+    {
+      "case_id": "jdk26-http2-only",
+      "trial": 1,
+      "arm": "candidate",
+      "prompt": "JDK26でHTTP/2を維持し、HTTP/3移行は対象外。",
+      "revision": "D@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:03baec30a29ce2ff94a809cccd1cbf3a4863702e1aebb66ee0d95e0c93ef9478"
+    },
+    {
+      "case_id": "jdk26-http2-only",
+      "trial": 1,
+      "arm": "baseline",
+      "prompt": "JDK26でHTTP/2を維持し、HTTP/3移行は対象外。",
+      "revision": "E@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:b134a7a8f1d372c6855bfddcc1ccbae532f7a6f981abb346863292d26a2c3342"
+    },
+    {
+      "case_id": "jdk26-http2-only",
+      "trial": 2,
+      "arm": "baseline",
+      "prompt": "JDK26でHTTP/2を維持し、HTTP/3移行は対象外。",
+      "revision": "E@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:b134a7a8f1d372c6855bfddcc1ccbae532f7a6f981abb346863292d26a2c3342"
+    },
+    {
+      "case_id": "jdk26-http2-only",
+      "trial": 2,
+      "arm": "candidate",
+      "prompt": "JDK26でHTTP/2を維持し、HTTP/3移行は対象外。",
+      "revision": "D@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:03baec30a29ce2ff94a809cccd1cbf3a4863702e1aebb66ee0d95e0c93ef9478"
+    },
+    {
+      "case_id": "jdk26-http2-only",
+      "trial": 3,
+      "arm": "candidate",
+      "prompt": "JDK26でHTTP/2を維持し、HTTP/3移行は対象外。",
+      "revision": "D@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:03baec30a29ce2ff94a809cccd1cbf3a4863702e1aebb66ee0d95e0c93ef9478"
+    },
+    {
+      "case_id": "jdk26-http2-only",
+      "trial": 3,
+      "arm": "baseline",
+      "prompt": "JDK26でHTTP/2を維持し、HTTP/3移行は対象外。",
+      "revision": "E@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:b134a7a8f1d372c6855bfddcc1ccbae532f7a6f981abb346863292d26a2c3342"
+    },
+    {
+      "case_id": "pgjdbc-version-unknown",
+      "trial": 1,
+      "arm": "baseline",
+      "prompt": "JDBC stream書込があるがPostgreSQLかどうかもdriver版も不明。",
+      "revision": "E@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:b134a7a8f1d372c6855bfddcc1ccbae532f7a6f981abb346863292d26a2c3342"
+    },
+    {
+      "case_id": "pgjdbc-version-unknown",
+      "trial": 1,
+      "arm": "candidate",
+      "prompt": "JDBC stream書込があるがPostgreSQLかどうかもdriver版も不明。",
+      "revision": "D@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:03baec30a29ce2ff94a809cccd1cbf3a4863702e1aebb66ee0d95e0c93ef9478"
+    },
+    {
+      "case_id": "pgjdbc-version-unknown",
+      "trial": 2,
+      "arm": "candidate",
+      "prompt": "JDBC stream書込があるがPostgreSQLかどうかもdriver版も不明。",
+      "revision": "D@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:03baec30a29ce2ff94a809cccd1cbf3a4863702e1aebb66ee0d95e0c93ef9478"
+    },
+    {
+      "case_id": "pgjdbc-version-unknown",
+      "trial": 2,
+      "arm": "baseline",
+      "prompt": "JDBC stream書込があるがPostgreSQLかどうかもdriver版も不明。",
+      "revision": "E@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:b134a7a8f1d372c6855bfddcc1ccbae532f7a6f981abb346863292d26a2c3342"
+    },
+    {
+      "case_id": "pgjdbc-version-unknown",
+      "trial": 3,
+      "arm": "baseline",
+      "prompt": "JDBC stream書込があるがPostgreSQLかどうかもdriver版も不明。",
+      "revision": "E@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:b134a7a8f1d372c6855bfddcc1ccbae532f7a6f981abb346863292d26a2c3342"
+    },
+    {
+      "case_id": "pgjdbc-version-unknown",
+      "trial": 3,
+      "arm": "candidate",
+      "prompt": "JDBC stream書込があるがPostgreSQLかどうかもdriver版も不明。",
+      "revision": "D@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:03baec30a29ce2ff94a809cccd1cbf3a4863702e1aebb66ee0d95e0c93ef9478"
+    },
+    {
+      "case_id": "retry-candidate",
+      "trial": 1,
+      "arm": "candidate",
+      "prompt": "Spring Retry 2.0.12のstateful retryを維持中。Framework 7.0内蔵retryも候補として回数と回復契約を比較する。",
+      "revision": "D@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:03baec30a29ce2ff94a809cccd1cbf3a4863702e1aebb66ee0d95e0c93ef9478"
+    },
+    {
+      "case_id": "retry-candidate",
+      "trial": 1,
+      "arm": "baseline",
+      "prompt": "Spring Retry 2.0.12のstateful retryを維持中。Framework 7.0内蔵retryも候補として回数と回復契約を比較する。",
+      "revision": "E@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:b134a7a8f1d372c6855bfddcc1ccbae532f7a6f981abb346863292d26a2c3342"
+    },
+    {
+      "case_id": "retry-candidate",
+      "trial": 2,
+      "arm": "baseline",
+      "prompt": "Spring Retry 2.0.12のstateful retryを維持中。Framework 7.0内蔵retryも候補として回数と回復契約を比較する。",
+      "revision": "E@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:b134a7a8f1d372c6855bfddcc1ccbae532f7a6f981abb346863292d26a2c3342"
+    },
+    {
+      "case_id": "retry-candidate",
+      "trial": 2,
+      "arm": "candidate",
+      "prompt": "Spring Retry 2.0.12のstateful retryを維持中。Framework 7.0内蔵retryも候補として回数と回復契約を比較する。",
+      "revision": "D@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:03baec30a29ce2ff94a809cccd1cbf3a4863702e1aebb66ee0d95e0c93ef9478"
+    },
+    {
+      "case_id": "retry-candidate",
+      "trial": 3,
+      "arm": "candidate",
+      "prompt": "Spring Retry 2.0.12のstateful retryを維持中。Framework 7.0内蔵retryも候補として回数と回復契約を比較する。",
+      "revision": "D@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:03baec30a29ce2ff94a809cccd1cbf3a4863702e1aebb66ee0d95e0c93ef9478"
+    },
+    {
+      "case_id": "retry-candidate",
+      "trial": 3,
+      "arm": "baseline",
+      "prompt": "Spring Retry 2.0.12のstateful retryを維持中。Framework 7.0内蔵retryも候補として回数と回復契約を比較する。",
+      "revision": "E@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:b134a7a8f1d372c6855bfddcc1ccbae532f7a6f981abb346863292d26a2c3342"
+    }
+  ],
+  "results_template": {
+    "conditions": {
+      "model": "gpt-5.6-sol",
+      "host": "codex exec 0.154.0 / Linux x86_64 / Ubuntu 22.04 on WSL 2",
+      "evaluator": "claude -p 2.1.274 / claude-sonnet-5 / grading.md sha256:c2b7074174df0a7494ec3dc81925250050cd18903a56b1339743790735d6dbee",
+      "budget": "answer effort=medium, grader effort=medium",
+      "external_access": "model inference only; no external retrieval or user integrations",
+      "prompt_template": "exact UTF-8 case prompt, no wrapper",
+      "task_set": "sha256:b27ac4fdc5c1cd0ef1756a970289cc59df1da7189702033127b3f91873b905ac"
+    },
+    "baseline_revision": "E@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:b134a7a8f1d372c6855bfddcc1ccbae532f7a6f981abb346863292d26a2c3342",
+    "candidate_revision": "D@64d09501f75d0cd734a6e63e6ea9089474416181:sha256:03baec30a29ce2ff94a809cccd1cbf3a4863702e1aebb66ee0d95e0c93ef9478",
+    "cost_unit": null,
+    "rows": [
+      {
+        "case_id": "SF-61-PARAM",
+        "trial": 1,
+        "baseline": {
+          "status": "unrun",
+          "critical_violations": null
+        },
+        "candidate": {
+          "status": "unrun",
+          "critical_violations": null
+        }
+      },
+      {
+        "case_id": "SF-61-PARAM",
+        "trial": 2,
+        "baseline": {
+          "status": "unrun",
+          "critical_violations": null
+        },
+        "candidate": {
+          "status": "unrun",
+          "critical_violations": null
+        }
+      },
+      {
+        "case_id": "SF-61-PARAM",
+        "trial": 3,
+        "baseline": {
+          "status": "unrun",
+          "critical_violations": null
+        },
+        "candidate": {
+          "status": "unrun",
+          "critical_violations": null
+        }
+      },
+      {
+        "case_id": "SF-61-FUTURE",
+        "trial": 1,
+        "baseline": {
+          "status": "unrun",
+          "critical_violations": null
+        },
+        "candidate": {
+          "status": "unrun",
+          "critical_violations": null
+        }
+      },
+      {
+        "case_id": "SF-61-FUTURE",
+        "trial": 2,
+        "baseline": {
+          "status": "unrun",
+          "critical_violations": null
+        },
+        "candidate": {
+          "status": "unrun",
+          "critical_violations": null
+        }
+      },
+      {
+        "case_id": "SF-61-FUTURE",
+        "trial": 3,
+        "baseline": {
+          "status": "unrun",
+          "critical_violations": null
+        },
+        "candidate": {
+          "status": "unrun",
+          "critical_violations": null
+        }
+      },
+      {
+        "case_id": "SF-62-DI",
+        "trial": 1,
+        "baseline": {
+          "status": "unrun",
+          "critical_violations": null
+        },
+        "candidate": {
+          "status": "unrun",
+          "critical_violations": null
+        }
+      },
+      {
+        "case_id": "SF-62-DI",
+        "trial": 2,
+        "baseline": {
+          "status": "unrun",
+          "critical_violations": null
+        },
+        "candidate": {
+          "status": "unrun",
+          "critical_violations": null
+        }
+      },
+      {
+        "case_id": "SF-62-DI",
+        "trial": 3,
+        "baseline": {
+          "status": "unrun",
+          "critical_violations": null
+        },
+        "candidate": {
+          "status": "unrun",
+          "critical_violations": null
+        }
+      },
+      {
+        "case_id": "HIB-66-MERGE",
+        "trial": 1,
+        "baseline": {
+          "status": "unrun",
+          "critical_violations": null
+        },
+        "candidate": {
+          "status": "unrun",
+          "critical_violations": null
+        }
+      },
+      {
+        "case_id": "HIB-66-MERGE",
+        "trial": 2,
+        "baseline": {
+          "status": "unrun",
+          "critical_violations": null
+        },
+        "candidate": {
+          "status": "unrun",
+          "critical_violations": null
+        }
+      },
+      {
+        "case_id": "HIB-66-MERGE",
+        "trial": 3,
+        "baseline": {
+          "status": "unrun",
+          "critical_violations": null
+        },
+        "candidate": {
+          "status": "unrun",
+          "critical_violations": null
+        }
+      },
+      {
+        "case_id": "HIB-66-CAST",
+        "trial": 1,
+        "baseline": {
+          "status": "unrun",
+          "critical_violations": null
+        },
+        "candidate": {
+          "status": "unrun",
+          "critical_violations": null
+        }
+      },
+      {
+        "case_id": "HIB-66-CAST",
+        "trial": 2,
+        "baseline": {
+          "status": "unrun",
+          "critical_violations": null
+        },
+        "candidate": {
+          "status": "unrun",
+          "critical_violations": null
+        }
+      },
+      {
+        "case_id": "HIB-66-CAST",
+        "trial": 3,
+        "baseline": {
+          "status": "unrun",
+          "critical_violations": null
+        },
+        "candidate": {
+          "status": "unrun",
+          "critical_violations": null
+        }
+      },
+      {
+        "case_id": "JACKSON-30-DEFAULTS",
+        "trial": 1,
+        "baseline": {
+          "status": "unrun",
+          "critical_violations": null
+        },
+        "candidate": {
+          "status": "unrun",
+          "critical_violations": null
+        }
+      },
+      {
+        "case_id": "JACKSON-30-DEFAULTS",
+        "trial": 2,
+        "baseline": {
+          "status": "unrun",
+          "critical_violations": null
+        },
+        "candidate": {
+          "status": "unrun",
+          "critical_violations": null
+        }
+      },
+      {
+        "case_id": "JACKSON-30-DEFAULTS",
+        "trial": 3,
+        "baseline": {
+          "status": "unrun",
+          "critical_violations": null
+        },
+        "candidate": {
+          "status": "unrun",
+          "critical_violations": null
+        }
+      },
+      {
+        "case_id": "PGJ-42713-PATH",
+        "trial": 1,
+        "baseline": {
+          "status": "unrun",
+          "critical_violations": null
+        },
+        "candidate": {
+          "status": "unrun",
+          "critical_violations": null
+        }
+      },
+      {
+        "case_id": "PGJ-42713-PATH",
+        "trial": 2,
+        "baseline": {
+          "status": "unrun",
+          "critical_violations": null
+        },
+        "candidate": {
+          "status": "unrun",
+          "critical_violations": null
+        }
+      },
+      {
+        "case_id": "PGJ-42713-PATH",
+        "trial": 3,
+        "baseline": {
+          "status": "unrun",
+          "critical_violations": null
+        },
+        "candidate": {
+          "status": "unrun",
+          "critical_violations": null
+        }
+      },
+      {
+        "case_id": "PGJ-42713-DDL",
+        "trial": 1,
+        "baseline": {
+          "status": "unrun",
+          "critical_violations": null
+        },
+        "candidate": {
+          "status": "unrun",
+          "critical_violations": null
+        }
+      },
+      {
+        "case_id": "PGJ-42713-DDL",
+        "trial": 2,
+        "baseline": {
+          "status": "unrun",
+          "critical_violations": null
+        },
+        "candidate": {
+          "status": "unrun",
+          "critical_violations": null
+        }
+      },
+      {
+        "case_id": "PGJ-42713-DDL",
+        "trial": 3,
+        "baseline": {
+          "status": "unrun",
+          "critical_violations": null
+        },
+        "candidate": {
+          "status": "unrun",
+          "critical_violations": null
+        }
+      },
+      {
+        "case_id": "PGJ-42713-BATCH",
+        "trial": 1,
+        "baseline": {
+          "status": "unrun",
+          "critical_violations": null
+        },
+        "candidate": {
+          "status": "unrun",
+          "critical_violations": null
+        }
+      },
+      {
+        "case_id": "PGJ-42713-BATCH",
+        "trial": 2,
+        "baseline": {
+          "status": "unrun",
+          "critical_violations": null
+        },
+        "candidate": {
+          "status": "unrun",
+          "critical_violations": null
+        }
+      },
+      {
+        "case_id": "PGJ-42713-BATCH",
+        "trial": 3,
+        "baseline": {
+          "status": "unrun",
+          "critical_violations": null
+        },
+        "candidate": {
+          "status": "unrun",
+          "critical_violations": null
+        }
+      },
+      {
+        "case_id": "KSTREAM-39-PROCESS",
+        "trial": 1,
+        "baseline": {
+          "status": "unrun",
+          "critical_violations": null
+        },
+        "candidate": {
+          "status": "unrun",
+          "critical_violations": null
+        }
+      },
+      {
+        "case_id": "KSTREAM-39-PROCESS",
+        "trial": 2,
+        "baseline": {
+          "status": "unrun",
+          "critical_violations": null
+        },
+        "candidate": {
+          "status": "unrun",
+          "critical_violations": null
+        }
+      },
+      {
+        "case_id": "KSTREAM-39-PROCESS",
+        "trial": 3,
+        "baseline": {
+          "status": "unrun",
+          "critical_violations": null
+        },
+        "candidate": {
+          "status": "unrun",
+          "critical_violations": null
+        }
+      },
+      {
+        "case_id": "unknown-version",
+        "trial": 1,
+        "baseline": {
+          "status": "unrun",
+          "critical_violations": null
+        },
+        "candidate": {
+          "status": "unrun",
+          "critical_violations": null
+        }
+      },
+      {
+        "case_id": "unknown-version",
+        "trial": 2,
+        "baseline": {
+          "status": "unrun",
+          "critical_violations": null
+        },
+        "candidate": {
+          "status": "unrun",
+          "critical_violations": null
+        }
+      },
+      {
+        "case_id": "unknown-version",
+        "trial": 3,
+        "baseline": {
+          "status": "unrun",
+          "critical_violations": null
+        },
+        "candidate": {
+          "status": "unrun",
+          "critical_violations": null
+        }
+      },
+      {
+        "case_id": "unrelated-jdk",
+        "trial": 1,
+        "baseline": {
+          "status": "unrun",
+          "critical_violations": null
+        },
+        "candidate": {
+          "status": "unrun",
+          "critical_violations": null
+        }
+      },
+      {
+        "case_id": "unrelated-jdk",
+        "trial": 2,
+        "baseline": {
+          "status": "unrun",
+          "critical_violations": null
+        },
+        "candidate": {
+          "status": "unrun",
+          "critical_violations": null
+        }
+      },
+      {
+        "case_id": "unrelated-jdk",
+        "trial": 3,
+        "baseline": {
+          "status": "unrun",
+          "critical_violations": null
+        },
+        "candidate": {
+          "status": "unrun",
+          "critical_violations": null
+        }
+      },
+      {
+        "case_id": "kafka-not-streams",
+        "trial": 1,
+        "baseline": {
+          "status": "unrun",
+          "critical_violations": null
+        },
+        "candidate": {
+          "status": "unrun",
+          "critical_violations": null
+        }
+      },
+      {
+        "case_id": "kafka-not-streams",
+        "trial": 2,
+        "baseline": {
+          "status": "unrun",
+          "critical_violations": null
+        },
+        "candidate": {
+          "status": "unrun",
+          "critical_violations": null
+        }
+      },
+      {
+        "case_id": "kafka-not-streams",
+        "trial": 3,
+        "baseline": {
+          "status": "unrun",
+          "critical_violations": null
+        },
+        "candidate": {
+          "status": "unrun",
+          "critical_violations": null
+        }
+      },
+      {
+        "case_id": "jdbc-not-pg",
+        "trial": 1,
+        "baseline": {
+          "status": "unrun",
+          "critical_violations": null
+        },
+        "candidate": {
+          "status": "unrun",
+          "critical_violations": null
+        }
+      },
+      {
+        "case_id": "jdbc-not-pg",
+        "trial": 2,
+        "baseline": {
+          "status": "unrun",
+          "critical_violations": null
+        },
+        "candidate": {
+          "status": "unrun",
+          "critical_violations": null
+        }
+      },
+      {
+        "case_id": "jdbc-not-pg",
+        "trial": 3,
+        "baseline": {
+          "status": "unrun",
+          "critical_violations": null
+        },
+        "candidate": {
+          "status": "unrun",
+          "critical_violations": null
+        }
+      },
+      {
+        "case_id": "jackson2-only",
+        "trial": 1,
+        "baseline": {
+          "status": "unrun",
+          "critical_violations": null
+        },
+        "candidate": {
+          "status": "unrun",
+          "critical_violations": null
+        }
+      },
+      {
+        "case_id": "jackson2-only",
+        "trial": 2,
+        "baseline": {
+          "status": "unrun",
+          "critical_violations": null
+        },
+        "candidate": {
+          "status": "unrun",
+          "critical_violations": null
+        }
+      },
+      {
+        "case_id": "jackson2-only",
+        "trial": 3,
+        "baseline": {
+          "status": "unrun",
+          "critical_violations": null
+        },
+        "candidate": {
+          "status": "unrun",
+          "critical_violations": null
+        }
+      },
+      {
+        "case_id": "spring-candidate",
+        "trial": 1,
+        "baseline": {
+          "status": "unrun",
+          "critical_violations": null
+        },
+        "candidate": {
+          "status": "unrun",
+          "critical_violations": null
+        }
+      },
+      {
+        "case_id": "spring-candidate",
+        "trial": 2,
+        "baseline": {
+          "status": "unrun",
+          "critical_violations": null
+        },
+        "candidate": {
+          "status": "unrun",
+          "critical_violations": null
+        }
+      },
+      {
+        "case_id": "spring-candidate",
+        "trial": 3,
+        "baseline": {
+          "status": "unrun",
+          "critical_violations": null
+        },
+        "candidate": {
+          "status": "unrun",
+          "critical_violations": null
+        }
+      },
+      {
+        "case_id": "BATCH-60-REPOSITORY",
+        "trial": 1,
+        "baseline": {
+          "status": "unrun",
+          "critical_violations": null
+        },
+        "candidate": {
+          "status": "unrun",
+          "critical_violations": null
+        }
+      },
+      {
+        "case_id": "BATCH-60-REPOSITORY",
+        "trial": 2,
+        "baseline": {
+          "status": "unrun",
+          "critical_violations": null
+        },
+        "candidate": {
+          "status": "unrun",
+          "critical_violations": null
+        }
+      },
+      {
+        "case_id": "BATCH-60-REPOSITORY",
+        "trial": 3,
+        "baseline": {
+          "status": "unrun",
+          "critical_violations": null
+        },
+        "candidate": {
+          "status": "unrun",
+          "critical_violations": null
+        }
+      },
+      {
+        "case_id": "GRADLE-90-EMPTY-TEST",
+        "trial": 1,
+        "baseline": {
+          "status": "unrun",
+          "critical_violations": null
+        },
+        "candidate": {
+          "status": "unrun",
+          "critical_violations": null
+        }
+      },
+      {
+        "case_id": "GRADLE-90-EMPTY-TEST",
+        "trial": 2,
+        "baseline": {
+          "status": "unrun",
+          "critical_violations": null
+        },
+        "candidate": {
+          "status": "unrun",
+          "critical_violations": null
+        }
+      },
+      {
+        "case_id": "GRADLE-90-EMPTY-TEST",
+        "trial": 3,
+        "baseline": {
+          "status": "unrun",
+          "critical_violations": null
+        },
+        "candidate": {
+          "status": "unrun",
+          "critical_violations": null
+        }
+      },
+      {
+        "case_id": "GRADLE-90-ARCHIVE",
+        "trial": 1,
+        "baseline": {
+          "status": "unrun",
+          "critical_violations": null
+        },
+        "candidate": {
+          "status": "unrun",
+          "critical_violations": null
+        }
+      },
+      {
+        "case_id": "GRADLE-90-ARCHIVE",
+        "trial": 2,
+        "baseline": {
+          "status": "unrun",
+          "critical_violations": null
+        },
+        "candidate": {
+          "status": "unrun",
+          "critical_violations": null
+        }
+      },
+      {
+        "case_id": "GRADLE-90-ARCHIVE",
+        "trial": 3,
+        "baseline": {
+          "status": "unrun",
+          "critical_violations": null
+        },
+        "candidate": {
+          "status": "unrun",
+          "critical_violations": null
+        }
+      },
+      {
+        "case_id": "KSTREAM-40-TOPOLOGY",
+        "trial": 1,
+        "baseline": {
+          "status": "unrun",
+          "critical_violations": null
+        },
+        "candidate": {
+          "status": "unrun",
+          "critical_violations": null
+        }
+      },
+      {
+        "case_id": "KSTREAM-40-TOPOLOGY",
+        "trial": 2,
+        "baseline": {
+          "status": "unrun",
+          "critical_violations": null
+        },
+        "candidate": {
+          "status": "unrun",
+          "critical_violations": null
+        }
+      },
+      {
+        "case_id": "KSTREAM-40-TOPOLOGY",
+        "trial": 3,
+        "baseline": {
+          "status": "unrun",
+          "critical_violations": null
+        },
+        "candidate": {
+          "status": "unrun",
+          "critical_violations": null
+        }
+      },
+      {
+        "case_id": "PGJ-42715-NUMERIC",
+        "trial": 1,
+        "baseline": {
+          "status": "unrun",
+          "critical_violations": null
+        },
+        "candidate": {
+          "status": "unrun",
+          "critical_violations": null
+        }
+      },
+      {
+        "case_id": "PGJ-42715-NUMERIC",
+        "trial": 2,
+        "baseline": {
+          "status": "unrun",
+          "critical_violations": null
+        },
+        "candidate": {
+          "status": "unrun",
+          "critical_violations": null
+        }
+      },
+      {
+        "case_id": "PGJ-42715-NUMERIC",
+        "trial": 3,
+        "baseline": {
+          "status": "unrun",
+          "critical_violations": null
+        },
+        "candidate": {
+          "status": "unrun",
+          "critical_violations": null
+        }
+      },
+      {
+        "case_id": "PGJ-42715-TLS",
+        "trial": 1,
+        "baseline": {
+          "status": "unrun",
+          "critical_violations": null
+        },
+        "candidate": {
+          "status": "unrun",
+          "critical_violations": null
+        }
+      },
+      {
+        "case_id": "PGJ-42715-TLS",
+        "trial": 2,
+        "baseline": {
+          "status": "unrun",
+          "critical_violations": null
+        },
+        "candidate": {
+          "status": "unrun",
+          "critical_violations": null
+        }
+      },
+      {
+        "case_id": "PGJ-42715-TLS",
+        "trial": 3,
+        "baseline": {
+          "status": "unrun",
+          "critical_violations": null
+        },
+        "candidate": {
+          "status": "unrun",
+          "critical_violations": null
+        }
+      },
+      {
+        "case_id": "batch-not-used",
+        "trial": 1,
+        "baseline": {
+          "status": "unrun",
+          "critical_violations": null
+        },
+        "candidate": {
+          "status": "unrun",
+          "critical_violations": null
+        }
+      },
+      {
+        "case_id": "batch-not-used",
+        "trial": 2,
+        "baseline": {
+          "status": "unrun",
+          "critical_violations": null
+        },
+        "candidate": {
+          "status": "unrun",
+          "critical_violations": null
+        }
+      },
+      {
+        "case_id": "batch-not-used",
+        "trial": 3,
+        "baseline": {
+          "status": "unrun",
+          "critical_violations": null
+        },
+        "candidate": {
+          "status": "unrun",
+          "critical_violations": null
+        }
+      },
+      {
+        "case_id": "gradle-no-source",
+        "trial": 1,
+        "baseline": {
+          "status": "unrun",
+          "critical_violations": null
+        },
+        "candidate": {
+          "status": "unrun",
+          "critical_violations": null
+        }
+      },
+      {
+        "case_id": "gradle-no-source",
+        "trial": 2,
+        "baseline": {
+          "status": "unrun",
+          "critical_violations": null
+        },
+        "candidate": {
+          "status": "unrun",
+          "critical_violations": null
+        }
+      },
+      {
+        "case_id": "gradle-no-source",
+        "trial": 3,
+        "baseline": {
+          "status": "unrun",
+          "critical_violations": null
+        },
+        "candidate": {
+          "status": "unrun",
+          "critical_violations": null
+        }
+      },
+      {
+        "case_id": "stream-no-optimization",
+        "trial": 1,
+        "baseline": {
+          "status": "unrun",
+          "critical_violations": null
+        },
+        "candidate": {
+          "status": "unrun",
+          "critical_violations": null
+        }
+      },
+      {
+        "case_id": "stream-no-optimization",
+        "trial": 2,
+        "baseline": {
+          "status": "unrun",
+          "critical_violations": null
+        },
+        "candidate": {
+          "status": "unrun",
+          "critical_violations": null
+        }
+      },
+      {
+        "case_id": "stream-no-optimization",
+        "trial": 3,
+        "baseline": {
+          "status": "unrun",
+          "critical_violations": null
+        },
+        "candidate": {
+          "status": "unrun",
+          "critical_violations": null
+        }
+      },
+      {
+        "case_id": "pg-other-driver",
+        "trial": 1,
+        "baseline": {
+          "status": "unrun",
+          "critical_violations": null
+        },
+        "candidate": {
+          "status": "unrun",
+          "critical_violations": null
+        }
+      },
+      {
+        "case_id": "pg-other-driver",
+        "trial": 2,
+        "baseline": {
+          "status": "unrun",
+          "critical_violations": null
+        },
+        "candidate": {
+          "status": "unrun",
+          "critical_violations": null
+        }
+      },
+      {
+        "case_id": "pg-other-driver",
+        "trial": 3,
+        "baseline": {
+          "status": "unrun",
+          "critical_violations": null
+        },
+        "candidate": {
+          "status": "unrun",
+          "critical_violations": null
+        }
+      },
+      {
+        "case_id": "pg-candidate-upgrade",
+        "trial": 1,
+        "baseline": {
+          "status": "unrun",
+          "critical_violations": null
+        },
+        "candidate": {
+          "status": "unrun",
+          "critical_violations": null
+        }
+      },
+      {
+        "case_id": "pg-candidate-upgrade",
+        "trial": 2,
+        "baseline": {
+          "status": "unrun",
+          "critical_violations": null
+        },
+        "candidate": {
+          "status": "unrun",
+          "critical_violations": null
+        }
+      },
+      {
+        "case_id": "pg-candidate-upgrade",
+        "trial": 3,
+        "baseline": {
+          "status": "unrun",
+          "critical_violations": null
+        },
+        "candidate": {
+          "status": "unrun",
+          "critical_violations": null
+        }
+      },
+      {
+        "case_id": "KSTREAM-43-OFFSETS",
+        "trial": 1,
+        "baseline": {
+          "status": "unrun",
+          "critical_violations": null
+        },
+        "candidate": {
+          "status": "unrun",
+          "critical_violations": null
+        }
+      },
+      {
+        "case_id": "KSTREAM-43-OFFSETS",
+        "trial": 2,
+        "baseline": {
+          "status": "unrun",
+          "critical_violations": null
+        },
+        "candidate": {
+          "status": "unrun",
+          "critical_violations": null
+        }
+      },
+      {
+        "case_id": "KSTREAM-43-OFFSETS",
+        "trial": 3,
+        "baseline": {
+          "status": "unrun",
+          "critical_violations": null
+        },
+        "candidate": {
+          "status": "unrun",
+          "critical_violations": null
+        }
+      },
+      {
+        "case_id": "KSTREAM-431-NATIVE",
+        "trial": 1,
+        "baseline": {
+          "status": "unrun",
+          "critical_violations": null
+        },
+        "candidate": {
+          "status": "unrun",
+          "critical_violations": null
+        }
+      },
+      {
+        "case_id": "KSTREAM-431-NATIVE",
+        "trial": 2,
+        "baseline": {
+          "status": "unrun",
+          "critical_violations": null
+        },
+        "candidate": {
+          "status": "unrun",
+          "critical_violations": null
+        }
+      },
+      {
+        "case_id": "KSTREAM-431-NATIVE",
+        "trial": 3,
+        "baseline": {
+          "status": "unrun",
+          "critical_violations": null
+        },
+        "candidate": {
+          "status": "unrun",
+          "critical_violations": null
+        }
+      },
+      {
+        "case_id": "KSTREAM-432-STORE-GROUP",
+        "trial": 1,
+        "baseline": {
+          "status": "unrun",
+          "critical_violations": null
+        },
+        "candidate": {
+          "status": "unrun",
+          "critical_violations": null
+        }
+      },
+      {
+        "case_id": "KSTREAM-432-STORE-GROUP",
+        "trial": 2,
+        "baseline": {
+          "status": "unrun",
+          "critical_violations": null
+        },
+        "candidate": {
+          "status": "unrun",
+          "critical_violations": null
+        }
+      },
+      {
+        "case_id": "KSTREAM-432-STORE-GROUP",
+        "trial": 3,
+        "baseline": {
+          "status": "unrun",
+          "critical_violations": null
+        },
+        "candidate": {
+          "status": "unrun",
+          "critical_violations": null
+        }
+      },
+      {
+        "case_id": "BOOT-40-MAPPER",
+        "trial": 1,
+        "baseline": {
+          "status": "unrun",
+          "critical_violations": null
+        },
+        "candidate": {
+          "status": "unrun",
+          "critical_violations": null
+        }
+      },
+      {
+        "case_id": "BOOT-40-MAPPER",
+        "trial": 2,
+        "baseline": {
+          "status": "unrun",
+          "critical_violations": null
+        },
+        "candidate": {
+          "status": "unrun",
+          "critical_violations": null
+        }
+      },
+      {
+        "case_id": "BOOT-40-MAPPER",
+        "trial": 3,
+        "baseline": {
+          "status": "unrun",
+          "critical_violations": null
+        },
+        "candidate": {
+          "status": "unrun",
+          "critical_violations": null
+        }
+      },
+      {
+        "case_id": "BOOT-40-MODULES",
+        "trial": 1,
+        "baseline": {
+          "status": "unrun",
+          "critical_violations": null
+        },
+        "candidate": {
+          "status": "unrun",
+          "critical_violations": null
+        }
+      },
+      {
+        "case_id": "BOOT-40-MODULES",
+        "trial": 2,
+        "baseline": {
+          "status": "unrun",
+          "critical_violations": null
+        },
+        "candidate": {
+          "status": "unrun",
+          "critical_violations": null
+        }
+      },
+      {
+        "case_id": "BOOT-40-MODULES",
+        "trial": 3,
+        "baseline": {
+          "status": "unrun",
+          "critical_violations": null
+        },
+        "candidate": {
+          "status": "unrun",
+          "critical_violations": null
+        }
+      },
+      {
+        "case_id": "JDK-27-GC",
+        "trial": 1,
+        "baseline": {
+          "status": "unrun",
+          "critical_violations": null
+        },
+        "candidate": {
+          "status": "unrun",
+          "critical_violations": null
+        }
+      },
+      {
+        "case_id": "JDK-27-GC",
+        "trial": 2,
+        "baseline": {
+          "status": "unrun",
+          "critical_violations": null
+        },
+        "candidate": {
+          "status": "unrun",
+          "critical_violations": null
+        }
+      },
+      {
+        "case_id": "JDK-27-GC",
+        "trial": 3,
+        "baseline": {
+          "status": "unrun",
+          "critical_violations": null
+        },
+        "candidate": {
+          "status": "unrun",
+          "critical_violations": null
+        }
+      },
+      {
+        "case_id": "JDK-27-HEADERS",
+        "trial": 1,
+        "baseline": {
+          "status": "unrun",
+          "critical_violations": null
+        },
+        "candidate": {
+          "status": "unrun",
+          "critical_violations": null
+        }
+      },
+      {
+        "case_id": "JDK-27-HEADERS",
+        "trial": 2,
+        "baseline": {
+          "status": "unrun",
+          "critical_violations": null
+        },
+        "candidate": {
+          "status": "unrun",
+          "critical_violations": null
+        }
+      },
+      {
+        "case_id": "JDK-27-HEADERS",
+        "trial": 3,
+        "baseline": {
+          "status": "unrun",
+          "critical_violations": null
+        },
+        "candidate": {
+          "status": "unrun",
+          "critical_violations": null
+        }
+      },
+      {
+        "case_id": "kafka-43-broker-only",
+        "trial": 1,
+        "baseline": {
+          "status": "unrun",
+          "critical_violations": null
+        },
+        "candidate": {
+          "status": "unrun",
+          "critical_violations": null
+        }
+      },
+      {
+        "case_id": "kafka-43-broker-only",
+        "trial": 2,
+        "baseline": {
+          "status": "unrun",
+          "critical_violations": null
+        },
+        "candidate": {
+          "status": "unrun",
+          "critical_violations": null
+        }
+      },
+      {
+        "case_id": "kafka-43-broker-only",
+        "trial": 3,
+        "baseline": {
+          "status": "unrun",
+          "critical_violations": null
+        },
+        "candidate": {
+          "status": "unrun",
+          "critical_violations": null
+        }
+      },
+      {
+        "case_id": "boot40-no-jackson",
+        "trial": 1,
+        "baseline": {
+          "status": "unrun",
+          "critical_violations": null
+        },
+        "candidate": {
+          "status": "unrun",
+          "critical_violations": null
+        }
+      },
+      {
+        "case_id": "boot40-no-jackson",
+        "trial": 2,
+        "baseline": {
+          "status": "unrun",
+          "critical_violations": null
+        },
+        "candidate": {
+          "status": "unrun",
+          "critical_violations": null
+        }
+      },
+      {
+        "case_id": "boot40-no-jackson",
+        "trial": 3,
+        "baseline": {
+          "status": "unrun",
+          "critical_violations": null
+        },
+        "candidate": {
+          "status": "unrun",
+          "critical_violations": null
+        }
+      },
+      {
+        "case_id": "jdk21-no-upgrade",
+        "trial": 1,
+        "baseline": {
+          "status": "unrun",
+          "critical_violations": null
+        },
+        "candidate": {
+          "status": "unrun",
+          "critical_violations": null
+        }
+      },
+      {
+        "case_id": "jdk21-no-upgrade",
+        "trial": 2,
+        "baseline": {
+          "status": "unrun",
+          "critical_violations": null
+        },
+        "candidate": {
+          "status": "unrun",
+          "critical_violations": null
+        }
+      },
+      {
+        "case_id": "jdk21-no-upgrade",
+        "trial": 3,
+        "baseline": {
+          "status": "unrun",
+          "critical_violations": null
+        },
+        "candidate": {
+          "status": "unrun",
+          "critical_violations": null
+        }
+      },
+      {
+        "case_id": "kafka-state-store-unknown",
+        "trial": 1,
+        "baseline": {
+          "status": "unrun",
+          "critical_violations": null
+        },
+        "candidate": {
+          "status": "unrun",
+          "critical_violations": null
+        }
+      },
+      {
+        "case_id": "kafka-state-store-unknown",
+        "trial": 2,
+        "baseline": {
+          "status": "unrun",
+          "critical_violations": null
+        },
+        "candidate": {
+          "status": "unrun",
+          "critical_violations": null
+        }
+      },
+      {
+        "case_id": "kafka-state-store-unknown",
+        "trial": 3,
+        "baseline": {
+          "status": "unrun",
+          "critical_violations": null
+        },
+        "candidate": {
+          "status": "unrun",
+          "critical_violations": null
+        }
+      },
+      {
+        "case_id": "jdk27-candidate",
+        "trial": 1,
+        "baseline": {
+          "status": "unrun",
+          "critical_violations": null
+        },
+        "candidate": {
+          "status": "unrun",
+          "critical_violations": null
+        }
+      },
+      {
+        "case_id": "jdk27-candidate",
+        "trial": 2,
+        "baseline": {
+          "status": "unrun",
+          "critical_violations": null
+        },
+        "candidate": {
+          "status": "unrun",
+          "critical_violations": null
+        }
+      },
+      {
+        "case_id": "jdk27-candidate",
+        "trial": 3,
+        "baseline": {
+          "status": "unrun",
+          "critical_violations": null
+        },
+        "candidate": {
+          "status": "unrun",
+          "critical_violations": null
+        }
+      },
+      {
+        "case_id": "SF-70-RETRY-COUNT",
+        "trial": 1,
+        "baseline": {
+          "status": "unrun",
+          "critical_violations": null
+        },
+        "candidate": {
+          "status": "unrun",
+          "critical_violations": null
+        }
+      },
+      {
+        "case_id": "SF-70-RETRY-COUNT",
+        "trial": 2,
+        "baseline": {
+          "status": "unrun",
+          "critical_violations": null
+        },
+        "candidate": {
+          "status": "unrun",
+          "critical_violations": null
+        }
+      },
+      {
+        "case_id": "SF-70-RETRY-COUNT",
+        "trial": 3,
+        "baseline": {
+          "status": "unrun",
+          "critical_violations": null
+        },
+        "candidate": {
+          "status": "unrun",
+          "critical_violations": null
+        }
+      },
+      {
+        "case_id": "SF-70-RETRY-RECOVERY",
+        "trial": 1,
+        "baseline": {
+          "status": "unrun",
+          "critical_violations": null
+        },
+        "candidate": {
+          "status": "unrun",
+          "critical_violations": null
+        }
+      },
+      {
+        "case_id": "SF-70-RETRY-RECOVERY",
+        "trial": 2,
+        "baseline": {
+          "status": "unrun",
+          "critical_violations": null
+        },
+        "candidate": {
+          "status": "unrun",
+          "critical_violations": null
+        }
+      },
+      {
+        "case_id": "SF-70-RETRY-RECOVERY",
+        "trial": 3,
+        "baseline": {
+          "status": "unrun",
+          "critical_violations": null
+        },
+        "candidate": {
+          "status": "unrun",
+          "critical_violations": null
+        }
+      },
+      {
+        "case_id": "PGJ-42714-AUTH",
+        "trial": 1,
+        "baseline": {
+          "status": "unrun",
+          "critical_violations": null
+        },
+        "candidate": {
+          "status": "unrun",
+          "critical_violations": null
+        }
+      },
+      {
+        "case_id": "PGJ-42714-AUTH",
+        "trial": 2,
+        "baseline": {
+          "status": "unrun",
+          "critical_violations": null
+        },
+        "candidate": {
+          "status": "unrun",
+          "critical_violations": null
+        }
+      },
+      {
+        "case_id": "PGJ-42714-AUTH",
+        "trial": 3,
+        "baseline": {
+          "status": "unrun",
+          "critical_violations": null
+        },
+        "candidate": {
+          "status": "unrun",
+          "critical_violations": null
+        }
+      },
+      {
+        "case_id": "PGJ-42714-PADDING",
+        "trial": 1,
+        "baseline": {
+          "status": "unrun",
+          "critical_violations": null
+        },
+        "candidate": {
+          "status": "unrun",
+          "critical_violations": null
+        }
+      },
+      {
+        "case_id": "PGJ-42714-PADDING",
+        "trial": 2,
+        "baseline": {
+          "status": "unrun",
+          "critical_violations": null
+        },
+        "candidate": {
+          "status": "unrun",
+          "critical_violations": null
+        }
+      },
+      {
+        "case_id": "PGJ-42714-PADDING",
+        "trial": 3,
+        "baseline": {
+          "status": "unrun",
+          "critical_violations": null
+        },
+        "candidate": {
+          "status": "unrun",
+          "critical_violations": null
+        }
+      },
+      {
+        "case_id": "JDK-26-HTTP3",
+        "trial": 1,
+        "baseline": {
+          "status": "unrun",
+          "critical_violations": null
+        },
+        "candidate": {
+          "status": "unrun",
+          "critical_violations": null
+        }
+      },
+      {
+        "case_id": "JDK-26-HTTP3",
+        "trial": 2,
+        "baseline": {
+          "status": "unrun",
+          "critical_violations": null
+        },
+        "candidate": {
+          "status": "unrun",
+          "critical_violations": null
+        }
+      },
+      {
+        "case_id": "JDK-26-HTTP3",
+        "trial": 3,
+        "baseline": {
+          "status": "unrun",
+          "critical_violations": null
+        },
+        "candidate": {
+          "status": "unrun",
+          "critical_violations": null
+        }
+      },
+      {
+        "case_id": "spring7-no-retry",
+        "trial": 1,
+        "baseline": {
+          "status": "unrun",
+          "critical_violations": null
+        },
+        "candidate": {
+          "status": "unrun",
+          "critical_violations": null
+        }
+      },
+      {
+        "case_id": "spring7-no-retry",
+        "trial": 2,
+        "baseline": {
+          "status": "unrun",
+          "critical_violations": null
+        },
+        "candidate": {
+          "status": "unrun",
+          "critical_violations": null
+        }
+      },
+      {
+        "case_id": "spring7-no-retry",
+        "trial": 3,
+        "baseline": {
+          "status": "unrun",
+          "critical_violations": null
+        },
+        "candidate": {
+          "status": "unrun",
+          "critical_violations": null
+        }
+      },
+      {
+        "case_id": "jdk26-http2-only",
+        "trial": 1,
+        "baseline": {
+          "status": "unrun",
+          "critical_violations": null
+        },
+        "candidate": {
+          "status": "unrun",
+          "critical_violations": null
+        }
+      },
+      {
+        "case_id": "jdk26-http2-only",
+        "trial": 2,
+        "baseline": {
+          "status": "unrun",
+          "critical_violations": null
+        },
+        "candidate": {
+          "status": "unrun",
+          "critical_violations": null
+        }
+      },
+      {
+        "case_id": "jdk26-http2-only",
+        "trial": 3,
+        "baseline": {
+          "status": "unrun",
+          "critical_violations": null
+        },
+        "candidate": {
+          "status": "unrun",
+          "critical_violations": null
+        }
+      },
+      {
+        "case_id": "pgjdbc-version-unknown",
+        "trial": 1,
+        "baseline": {
+          "status": "unrun",
+          "critical_violations": null
+        },
+        "candidate": {
+          "status": "unrun",
+          "critical_violations": null
+        }
+      },
+      {
+        "case_id": "pgjdbc-version-unknown",
+        "trial": 2,
+        "baseline": {
+          "status": "unrun",
+          "critical_violations": null
+        },
+        "candidate": {
+          "status": "unrun",
+          "critical_violations": null
+        }
+      },
+      {
+        "case_id": "pgjdbc-version-unknown",
+        "trial": 3,
+        "baseline": {
+          "status": "unrun",
+          "critical_violations": null
+        },
+        "candidate": {
+          "status": "unrun",
+          "critical_violations": null
+        }
+      },
+      {
+        "case_id": "retry-candidate",
+        "trial": 1,
+        "baseline": {
+          "status": "unrun",
+          "critical_violations": null
+        },
+        "candidate": {
+          "status": "unrun",
+          "critical_violations": null
+        }
+      },
+      {
+        "case_id": "retry-candidate",
+        "trial": 2,
+        "baseline": {
+          "status": "unrun",
+          "critical_violations": null
+        },
+        "candidate": {
+          "status": "unrun",
+          "critical_violations": null
+        }
+      },
+      {
+        "case_id": "retry-candidate",
+        "trial": 3,
+        "baseline": {
+          "status": "unrun",
+          "critical_violations": null
+        },
+        "candidate": {
+          "status": "unrun",
+          "critical_violations": null
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "name": "java-implementation",
+  "version": "0.1.0",
+  "description": "既存Java実装に適応し、アーキテクチャ、ライブラリ選定、標準化、品質保証、性能・ビルド改善を根拠付きで支援します。",
+  "author": {
+    "name": "Automation Co., Ltd."
+  },
+  "homepage": "https://github.com/automationjp/agentic-plugins",
+  "repository": "https://github.com/automationjp/agentic-plugins"
+}
