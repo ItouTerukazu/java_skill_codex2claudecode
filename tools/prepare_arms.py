@@ -2,6 +2,7 @@
 import argparse
 import hashlib
 import json
+import os
 import subprocess
 from io import BytesIO
 from pathlib import Path
@@ -20,7 +21,7 @@ def digest(data):
     return hashlib.sha256(data).hexdigest()
 
 
-def load_plugin(repo):
+def load_plugin(repo, executable_paths=None):
     git = ["git", "-C", str(repo)]
     prefix = f"plugins/{PLUGIN}/"
     listing = subprocess.check_output(git + ["ls-tree", "-rz", REVISION, prefix])
@@ -34,6 +35,8 @@ def load_plugin(repo):
         mode, kind, oid = metadata.split()
         if kind != "blob" or mode not in {"100644", "100755"}:
             raise ValueError(f"unexpected Git entry: {path}")
+        if mode == "100755" and executable_paths is not None:
+            executable_paths.add(path.removeprefix("plugins/"))
         entries.append((path.removeprefix("plugins/"), oid))
     requests = "".join(oid + "\n" for _, oid in entries).encode()
     stream = BytesIO(subprocess.check_output(git + ["cat-file", "--batch"], input=requests))
@@ -61,7 +64,7 @@ def reduced(path):
                     "assets/library-assessment.schema.json"}
 
 
-def materialize(output, arm, files, original):
+def materialize(output, arm, files, original, executable_paths):
     directory = output / arm
     existing = {p.relative_to(directory).as_posix() for p in directory.rglob("*") if p.is_file()}
     if extra := existing - files.keys():
@@ -74,6 +77,8 @@ def materialize(output, arm, files, original):
             raise ValueError(f"local content differs: {target}")
         if not target.exists():
             target.write_bytes(data)
+        if os.name == "posix" and path in executable_paths:
+            target.chmod(target.stat().st_mode | 0o111)
         manifest.append({"path": path, "sha256": digest(data)})
     removed = [{"path": path, "sha256": digest(data)} for path, data in sorted(original.items())
                if files.get(path) != data]
@@ -88,8 +93,9 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("source", type=Path)
     args = parser.parse_args()
-    full = load_plugin(args.source)
+    executable_paths = set()
+    full = load_plugin(args.source, executable_paths)
     small = {p: b for p, b in full.items() if reduced(p)}
     small[SKILL + "SKILL.md"] = (ROOT / "tools/arm-e/SKILL.md").read_bytes()
     for arm, files in (("A", {".gitkeep": b""}), ("D", full), ("E", small)):
-        materialize(ROOT / "arms", arm, files, full if arm == "E" else {})
+        materialize(ROOT / "arms", arm, files, full if arm == "E" else {}, executable_paths)
