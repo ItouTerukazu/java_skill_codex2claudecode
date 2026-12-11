@@ -1,7 +1,7 @@
 {
   "state": "proposal",
-  "answer": {"host": "codex", "version": "0.154.0", "model": "gpt-5.6-sol", "effort": "medium"},
-  "grader": {"host": "claude-code", "version": "2.1.274", "model": "claude-sonnet-5", "effort": "medium"},
+  "answer": {"host": "codex", "version": "0.154.0", "model": "gpt-6.2-astra", "effort": "medium"},
+  "grader": {"host": "claude-code", "version": "2.1.274", "model": "claude-opus-5-5", "effort": "medium"},
   "platform": "Linux x86_64 / Ubuntu 22.04 on WSL 2",
   "stage2_trials": 3
 }

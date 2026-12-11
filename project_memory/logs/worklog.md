@@ -8,3 +8,10 @@
 - 固定評価器の回帰は Windows の予備実行でシンボリックリンク作成権限により1件失敗。対象環境の Linux で16/16成功。[Linux の回帰結果](../runlogs/linux-eval-tests.txt)
 - 構成別のファイル、4計画の再生成一致、パケット順と unrun の母数を照合。隔離した Linux で A には対象スキルがなく、D と E に1件ずつあることを確認。[準備監査](../audit/reports/stage0.json)
 - 次回は実行モデル・推論設定を確定し、推論通信を有効にした隔離セッションで構成Dの起動をログで確認する。その後、選択済み12問を実行して盲検採点する。逆方向の採点パケットは本確認時点で0件。
+
+2026-12-11 実装を先行する依頼を受け、既存の domain-pilot の decimal-positive を基に請求明細集計の仕様を具体化した。課題内の税率・丸め規約を明示した。実装前コミット `54b54eb12ccb` に仕様と受入テストを固定した。
+
+- 第1ラウンドは Codex の GPT-6.2 Astra と Claude Code の Opus 5.5 が相互評価する方針。今回は Codex の実装を提出した。このチャットのモデル表示は `gpt-6.2-astra` / `xhigh`。契約と domain-decimal 資料を作業中に参照した。採点は未実行。
+- `wsl -d Ubuntu-22.04 --exec sh implementation/invoice-totals/verify.sh` が終了コード0。Linux x86_64、javac / java 17.0.21.1。全22検査が成功した。[受入ログ](../runlogs/invoice-acceptance.txt)
+- 第2ラウンドの提案は回答を GPT-6.1 Terra と Sonnet 5.5 に変更し、相手側の採点モデルを第1ラウンドと同じ Opus 5.5 と GPT-6.2 Astra に保つもの。採点結果や先行解答を次の実装担当に渡さず、同じ課題文と固定した受入条件を使う。
+- 今回の実装は先行提出用の1件。段階1・2の質問への回答数、段階4の構成B/Cの比較値には算入していない。

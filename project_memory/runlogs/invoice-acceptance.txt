@@ -1,0 +1,23 @@
+PASS empty expected=Totals[netYen=0, taxYen=0, grossYen=0] actual=Totals[netYen=0, taxYen=0, grossYen=0]
+PASS group before rounding expected=Totals[netYen=10, taxYen=1, grossYen=11] actual=Totals[netYen=10, taxYen=1, grossYen=11]
+PASS round different rates separately expected=Totals[netYen=10, taxYen=2, grossYen=12] actual=Totals[netYen=10, taxYen=2, grossYen=12]
+PASS below half in one band expected=Totals[netYen=11, taxYen=1, grossYen=12] actual=Totals[netYen=11, taxYen=1, grossYen=12]
+PASS three decimal places in tax rate expected=Totals[netYen=100, taxYen=1, grossYen=101] actual=Totals[netYen=100, taxYen=1, grossYen=101]
+PASS fractional percent below half expected=Totals[netYen=3, taxYen=0, grossYen=3] actual=Totals[netYen=3, taxYen=0, grossYen=3]
+PASS fractional percent at half expected=Totals[netYen=4, taxYen=1, grossYen=5] actual=Totals[netYen=4, taxYen=1, grossYen=5]
+PASS negative tie expected=Totals[netYen=-5, taxYen=-1, grossYen=-6] actual=Totals[netYen=-5, taxYen=-1, grossYen=-6]
+PASS refund offsets sale in its band expected=Totals[netYen=3, taxYen=0, grossYen=3] actual=Totals[netYen=3, taxYen=0, grossYen=3]
+PASS rates at both limits expected=Totals[netYen=9, taxYen=-5, grossYen=4] actual=Totals[netYen=9, taxYen=-5, grossYen=4]
+PASS precision beyond long expected=Totals[netYen=100000000000000000005, taxYen=10000000000000000001, grossYen=110000000000000000006] actual=Totals[netYen=100000000000000000005, taxYen=10000000000000000001, grossYen=110000000000000000006]
+PASS fine decimal below half expected=Totals[netYen=1, taxYen=0, grossYen=1] actual=Totals[netYen=1, taxYen=0, grossYen=1]
+PASS mixed sale and refund expected=Totals[netYen=16, taxYen=1, grossYen=17] actual=Totals[netYen=16, taxYen=1, grossYen=17]
+PASS preserve input
+PASS permutation expected=Totals[netYen=16, taxYen=1, grossYen=17] actual=Totals[netYen=16, taxYen=1, grossYen=17]
+PASS null invoice rejected with NullPointerException
+PASS null line rejected with NullPointerException
+PASS null net rejected with NullPointerException
+PASS null rate rejected with NullPointerException
+PASS fraction of a yen rejected with IllegalArgumentException
+PASS negative rate rejected with IllegalArgumentException
+PASS rate above 100 rejected with IllegalArgumentException
+PASS 22 acceptance checks

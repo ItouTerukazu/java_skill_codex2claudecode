@@ -1,10 +1,11 @@
 {
-  "loop_id": 1,
-  "stage": "stage0_preparation_verified",
-  "change_type": "evaluation_setup",
+  "loop_id": 2,
+  "stage": "implementation_awaiting_cross_review",
+  "change_type": "implementation_submission",
   "source_revision": "64d09501f75d0cd734a6e63e6ea9089474416181",
-  "last_run": {"result":"pass","scope":"preparation only","audit_report_path":"project_memory/audit/reports/stage0.json"},
+  "last_run": {"result":"pass","scope":"invoice acceptance, 22 checks","runlog_path":"project_memory/runlogs/invoice-acceptance.txt"},
+  "implementation_submission": {"task":"implementation/invoice-totals","baseline":"54b54eb12ccb","model":"gpt-6.2-astra","effort":"xhigh","grader":"claude-opus-5-5","grade_status":"unrun"},
   "model_answers": 0,
   "model_grades": 0,
-  "open_issues": ["confirm host models and efforts", "verify isolated inference and actual skill invocation on each host"]
+  "open_issues": ["independent review of invoice submission by claude-opus-5-5", "confirm reasoning efforts for the fixed-question comparison", "verify isolated inference and actual skill invocation on each host"]
 }

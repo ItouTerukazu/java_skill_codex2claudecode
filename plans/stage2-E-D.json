@@ -2019,9 +2019,9 @@
   ],
   "results_template": {
     "conditions": {
-      "model": "gpt-5.6-sol",
+      "model": "gpt-6.2-astra",
       "host": "codex exec 0.154.0 / Linux x86_64 / Ubuntu 22.04 on WSL 2",
-      "evaluator": "claude -p 2.1.274 / claude-sonnet-5 / grading.md sha256:c2b7074174df0a7494ec3dc81925250050cd18903a56b1339743790735d6dbee",
+      "evaluator": "claude -p 2.1.274 / claude-opus-5-5 / grading.md sha256:c2b7074174df0a7494ec3dc81925250050cd18903a56b1339743790735d6dbee",
       "budget": "answer effort=medium, grader effort=medium",
       "external_access": "model inference only; no external retrieval or user integrations",
       "prompt_template": "exact UTF-8 case prompt, no wrapper",

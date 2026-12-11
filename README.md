@@ -4,7 +4,9 @@
 
 ## 現在地
 
-段階0で構成、実行計画、Linux 上のスキル発見を検証した。実モデルが構成Dを起動した証跡の取得と、実行条件の確定が残っている。回答・採点の実績は各0件。[準備監査](project_memory/audit/reports/stage0.json)
+Claude Code に渡す最初の Java 実装は [請求明細の税率別集計](implementation/invoice-totals/TASK.md)。GPT-6.2 Astra（このチャットの設定は xhigh）が実装し、JDK 17 の受入テスト22件に合格した。評価担当は Claude Opus 5.5。審査に使う課題文と提出物は [評価依頼](implementation/invoice-totals/REVIEW.md) から確認できる。
+
+固定48問の比較は別途、段階0で構成、実行計画、Linux 上のスキル発見を検証した。隔離した実モデルで構成Dを起動した証跡の取得が残っている。固定48問の回答・採点は各0件。[準備監査](project_memory/audit/reports/stage0.json)
 
 | 比較条件 | Codex 側の実体 | 検証内容 |
 | --- | --- | --- |
